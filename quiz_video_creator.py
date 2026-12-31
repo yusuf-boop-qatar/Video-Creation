@@ -24,7 +24,7 @@ LOGO_FILE = os.environ.get("LOGO_FILE", os.path.join(BG_FOLDER, "Icon.png"))
 
 # Per-quiz background rotation across bg_1 .. bg_32 in BG_FOLDER (starting at 1)
 START_QUIZ_INDEX = 1          # 1-based start (1 = Quiz #1 / bg_1)
-QUIZZES_COUNT = 200             # Total number of quiz questions to process (1..32)
+QUIZZES_COUNT = 20             # Total number of quiz questions to process (1..32)
 MAX_FOLDER_BG_INDEX = 32
 BG_EXTENSIONS = (".png", ".jpg", ".jpeg", ".webp")
 
@@ -41,7 +41,7 @@ POST_QUIZ_BEEP_SECONDS = 0     # Keep 0 (no long beep tail)
 END_VIDEO_BEEP_SECONDS = 0     # Keep 0 (no 5-minute beep at end)
 
 # Choose one or both: ["9:16", "16:9"], ["16:9"], or ["9:16"]
-EXPORT_FORMATS = ["9:16", "16:9"]
+EXPORT_FORMATS = ["16:9"]
 
 FORMAT_PRESETS = {
     "9:16": {"width": 1080, "height": 1920, "aspect": "9:16", "tag": "9x16"},

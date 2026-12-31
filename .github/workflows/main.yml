@@ -1,0 +1,78 @@
+
+name: Create Tamil Quiz Videos
+
+on:
+  push:
+    paths:
+      - "input/**"
+      - "assets/**"
+      - "quiz_video_creator.py"
+      - "requirements.txt"
+      - ".github/workflows/main.yml"
+
+  workflow_dispatch:
+    inputs:
+      quiz_file:
+        description: "JSON file path"
+        required: true
+        default: "input/quiz.json"
+
+permissions:
+  contents: read
+
+jobs:
+  create-videos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Install Python packages
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          playwright install --with-deps chromium
+
+      - name: Select JSON file
+        id: quiz
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            FILE="${{ inputs.quiz_file }}"
+          else
+            FILE="$(find input -maxdepth 1 -type f -name '*.json' | sort | head -n 1)"
+          fi
+
+          if [ -z "$FILE" ] || [ ! -f "$FILE" ]; then
+            echo "Quiz JSON file not found"
+            exit 1
+          fi
+
+          echo "file=$FILE" >> "$GITHUB_OUTPUT"
+
+      - name: Generate Tamil videos
+        env:
+          QUIZ_JSON_PATH: ${{ steps.quiz.outputs.file }}
+          OUTPUT_DIR: output
+        run: python quiz_video_creator.py
+
+      - name: Upload MP4 videos
+        uses: actions/upload-artifact@v4
+        with:
+          name: tamil-quiz-videos-${{ github.run_number }}
+          path: output/*.mp4
+          if-no-files-found: error
+          retention-days: 14

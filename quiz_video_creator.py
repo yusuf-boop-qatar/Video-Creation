@@ -17,7 +17,7 @@ from gtts import gTTS
 # GitHub Actions / local configuration. Put backgrounds and logo in assets/.
 REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
 BG_FOLDER = os.environ.get("BG_FOLDER", os.path.join(REPO_ROOT, "assets"))
-JSON_FILE = os.environ.get("QUIZ_JSON_PATH", os.path.join(REPO_ROOT, "input", "quiz.json"))
+JSON_FILE = os.environ.get("QUIZ_JSON_PATH") or os.path.join(REPO_ROOT, "quiz.json")
 CSV_FILE = os.environ.get("QUIZ_CSV_PATH", os.path.join(REPO_ROOT, "input", "quiz.csv"))  # Optional fallback
 OUTPUT_DIR = os.environ.get("OUTPUT_DIR", os.path.join(REPO_ROOT, "output"))
 LOGO_FILE = os.environ.get("LOGO_FILE", os.path.join(BG_FOLDER, "Icon.png"))

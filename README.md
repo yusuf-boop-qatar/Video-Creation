@@ -5,7 +5,7 @@ This project adapts the uploaded Python qui-video generator for cloud execution 
 ## What it creates
 
 -   voice-over (Edge Neural   voices, with gTTS fallback).
-- Both video 
+-  video 
 - Question  highlight.
 - MP3 files attached to the completed GitHub Actions run as an artifact.
 

@@ -1,1572 +1,3087 @@
-[
-  {
-    "id": 1,
-    "type": "mcq",
-    "question_en": "What is the name of cork cambium?",
-    "question_ta": "தக்கை கேம்பியத்தின் மறு பெயர் என்ன?",
-    "options": {
-      "A": { "en": "Histogen", "ta": "ஹிஸ்டோஜன்" },
-      "B": { "en": "Tyloses", "ta": "டைலோஸஸ்" },
-      "C": { "en": "Morphins", "ta": "மார்பீன்கள்" },
-      "D": { "en": "Phellogen", "ta": "பெல்லோஜன்" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "தக்கை கேம்பியத்தின் மறு பெயர் என்ன? விருப்பங்கள் ஏ, பி, சி, டி திரையில் உள்ளன.",
-    "tts_en": "What is the name of cork cambium? Options A, B, C, and D are on screen."
-  },
-  {
-    "id": 2,
-    "type": "mcq",
-    "question_en": "Calculate the pH of a 5×10^-3 M solution of barium hydroxide Ba(OH)2 solution at 25°C (log10 5 = 0.6990) (Ba(OH)2 is completely ionised)",
-    "question_ta": "25°C வெப்பநிலையில் 5×10^-3 M செறிவுள்ள பேரியம் ஹைட்ராக்ஸைடு Ba(OH)2 கரைசலின் pH மதிப்பு என்ன? (log10 5 = 0.6990) (Ba(OH)2 முற்றிலும் அயனியாகின்றது)",
-    "options": {
-      "A": { "en": "3", "ta": "3" },
-      "B": { "en": "11", "ta": "11" },
-      "C": { "en": "2.301", "ta": "2.301" },
-      "D": { "en": "12", "ta": "12" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "பேரியம் ஹைட்ராக்ஸைடு கரைசலின் pH மதிப்பு என்ன?",
-    "tts_en": "Calculate the pH of a 5 into 10 to the power minus 3 molar barium hydroxide solution."
-  },
-  {
-    "id": 3,
-    "type": "mcq",
-    "question_en": "Who proposed law of octaves while arranging the elements in the periodic table?",
-    "question_ta": "தனிம வரிசை அட்டவணையில் தனிமங்கள் வரிசைப்படுத்தும் போது எண்ம விதியை முன்மொழிந்தவர் யார்?",
-    "options": {
-      "A": { "en": "Lavoisier", "ta": "இலாவோசியர்" },
-      "B": { "en": "New Land", "ta": "நியு லாண்ட்" },
-      "C": { "en": "Lothar Meyer", "ta": "லோதர் மேயர்" },
-      "D": { "en": "Mendeleev", "ta": "மென்டெலேயேவ்" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "தனிம வரிசை அட்டவணையில் எண்ம விதியை முன்மொழிந்தவர் யார்?",
-    "tts_en": "Who proposed the law of octaves while arranging the elements in the periodic table?"
-  },
-  {
-    "id": 4,
-    "type": "mcq",
-    "question_en": "The downloading speed of 5G enabled network is about",
-    "question_ta": "5G ஏற்பு வலை பதிவிறக்க வேகமானது",
-    "options": {
-      "A": { "en": "2000 mbs", "ta": "2000 mbs" },
-      "B": { "en": "3000 gigabit per second", "ta": "3000 ஜிகாபிட்/விநாடி" },
-      "C": { "en": "20 gigabit per second", "ta": "20 ஜிகாபிட்/விநாடி" },
-      "D": { "en": "200 gigabit per second", "ta": "200 ஜிகாபிட்/விநாடி" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "5G ஏற்பு வலை பதிவிறக்க வேகமானது எவ்வளவு?",
-    "tts_en": "The downloading speed of a 5G enabled network is about?"
-  },
-  {
-    "id": 5,
-    "type": "match",
-    "question_en": "Match the List I with List II and select the correct answer using the codes given below:",
-    "question_ta": "பட்டியல் I மற்றும் பட்டியல் II ஐ பொருத்தி கீழே கொடுக்கப்பட்டுள்ள சரியான விடையை தேர்வு செய்க:",
-    "pairs": [
-      { "left": "(a) Mentor India", "right": "1. To promote innovation and entrepreneurship" },
-      { "left": "(b) PMMVY", "right": "2. To provide banking and insurance services to rural poor" },
-      { "left": "(c) SBGY", "right": "3. For providing free LPG connections to women from BPL households" },
-      { "left": "(d) PMUY", "right": "4. To improve pregnant women health" }
-    ],
-    "options": {
-      "A": "a-4, b-3, c-2, d-1",
-      "B": "a-2, b-4, c-3, d-1",
-      "C": "a-1, b-4, c-2, d-3",
-      "D": "a-3, b-1, c-4, d-2"
-    },
-    "marked_answer": "C",
-    "tts_ta": "பட்டியல் ஒன்று மற்றும் பட்டியல் இரண்டை பொருத்தி சரியான விடையை தேர்வு செய்க.",
-    "tts_en": "Match List I with List II and choose the correct code."
-  },
-  {
-    "id": 6,
-    "type": "mcq",
-    "question_en": "Which one of the following is called as the tallest Gopura in South Asia?",
-    "question_ta": "கீழ்வருவனவற்றுள் தெற்கு ஆசியாவின் மிக உயர்ந்த கோபுரம் என அழைக்கப்படும் ஒன்று எது?",
-    "options": {
-      "A": { "en": "Meenakshi Amman temple Gopura", "ta": "மீனாட்சி அம்மன் கோயில் கோபுரம்" },
-      "B": { "en": "Sri Villiputhur Andal temple Gopura", "ta": "ஸ்ரீ வில்லிபுத்தூர் ஆண்டாள் கோயில் கோபுரம்" },
-      "C": { "en": "Arulmighu Aranganathar temple Gopura", "ta": "அருள்மிகு அரங்கநாதர் கோயில் கோபுரம்" },
-      "D": { "en": "Nellaiappar temple Gopura", "ta": "நெல்லையப்பர் கோயில் கோபுரம்" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "தெற்கு ஆசியாவின் மிக உயர்ந்த கோபுரம் என அழைக்கப்படுவது எது?",
-    "tts_en": "Which one of the following is called the tallest Gopura in South Asia?"
-  },
-  {
-    "id": 7,
-    "type": "mcq",
-    "question_en": "Who is the author of a book 'The Secret Commonwealth'?",
-    "question_ta": "\"காமன்வெல்த் இரகசியம்\" என்ற நூலின் ஆசிரியர் யார்?",
-    "options": {
-      "A": { "en": "Vaishali Shroff", "ta": "வைசாலி ஷெரஃப்" },
-      "B": { "en": "Philip Pullman", "ta": "பிலிப்புல்மேன்" },
-      "C": { "en": "Hans Christian Andersen", "ta": "ஹன்ஸ் கிறிஸ்டியன் ஆண்டர்சன்" },
-      "D": { "en": "Stephen King", "ta": "ஸ்டிபன் கிங்" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "காமன்வெல்த் இரகசியம் என்ற நூலின் ஆசிரியர் யார்?",
-    "tts_en": "Who is the author of the book The Secret Commonwealth?"
-  },
-  {
-    "id": 8,
-    "type": "match",
-    "question_en": "Match the following places with their locations:",
-    "question_ta": "பின்வரும் இடங்களை அவற்றின் அமைவிடத்துடன் பொருத்துக:",
-    "pairs": [
-      { "left": "(a) National park", "right": "1. Nal sarovar" },
-      { "left": "(b) Wildlife sanctuary", "right": "2. Corbett" },
-      { "left": "(c) Bird sanctuary", "right": "3. Sundarbans" },
-      { "left": "(d) Biosphere reserve", "right": "4. Bandhipur" }
-    ],
-    "options": {
-      "A": "a-3, b-4, c-1, d-2",
-      "B": "a-2, b-3, c-4, d-1",
-      "C": "a-2, b-4, c-1, d-3",
-      "D": "a-4, b-1, c-2, d-3"
-    },
-    "marked_answer": "C",
-    "tts_ta": "பின்வரும் இடங்களை அவற்றின் அமைவிடத்துடன் பொருத்துக.",
-    "tts_en": "Match the following places with their locations."
-  },
-  {
-    "id": 9,
-    "type": "mcq",
-    "question_en": "Where do you find Meso Thermal Climate in India?",
-    "question_ta": "இந்தியாவில் இடைநிலை வெப்பமண்டல காலநிலை எங்கு காணப்படுகிறது?",
-    "options": {
-      "A": { "en": "Eastern Ghats", "ta": "கிழக்கு தொடர்ச்சி மலை" },
-      "B": { "en": "Western Ghats", "ta": "மேற்கு தொடர்ச்சி மலை" },
-      "C": { "en": "Gangetic plain", "ta": "கங்கை சமவெளி" },
-      "D": { "en": "Coromandel coast", "ta": "கோரமண்டல கடற்கரை" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "இந்தியாவில் இடைநிலை வெப்பமண்டல காலநிலை எங்கு காணப்படுகிறது?",
-    "tts_en": "Where do you find Meso Thermal Climate in India?"
-  },
-  {
-    "id": 10,
-    "type": "statement",
-    "question_en": "In Indian Constitution 'Secular State' means:",
-    "question_ta": "இந்திய அரசியலமைப்பில் சமய சார்பற்ற வார்த்தையின் அர்த்தம் என்ன?",
-    "statements": [
-      "(1) State protects all religion equally",
-      "(2) State shall not uphold any religion as the State religion",
-      "(3) Secularism is the basic structure of the Indian Constitution",
-      "(4) State neglects all religions"
-    ],
-    "options": {
-      "A": "(1), (2) are correct; (3), (4) are incorrect",
-      "B": "(2), (3) are correct; (1), (4) are incorrect",
-      "C": "(1), (2), (3) are correct; (4) only incorrect",
-      "D": "(4) only correct; (1), (2), (3) are incorrect"
-    },
-    "marked_answer": "C",
-    "tts_ta": "இந்திய அரசியலமைப்பில் சமய சார்பற்ற வார்த்தையின் அர்த்தம் என்ன? கூற்றுகளை சரிபார்க்கவும்.",
-    "tts_en": "In the Indian Constitution, what does Secular State mean? Check the statements on screen."
-  },
-  {
-    "id": 11,
-    "type": "statement",
-    "question_en": "Which one is the correct statement?",
-    "question_ta": "கீழ்கண்ட கூற்றுகளில் சரியானது எது?",
-    "statements": [
-      "1. The relation between the Portuguese and Vijayanagar began in the region of Krishnadevaraya.",
-      "2. Venkata II received a letter from Philip II king of Spain for protection of trade.",
-      "3. Antonio Cabral met Akbar at Surat.",
-      "4. Akbar dispatched an embassy to Philip II and reached Portugal in 1582."
-    ],
-    "options": {
-      "A": "1, 2, 3 are correct; 4 only incorrect",
-      "B": "1, 2 are correct; 3, 4 are incorrect",
-      "C": "2, 3, 4 are correct; 1 is incorrect",
-      "D": "3 only correct; 1, 2, 4 are incorrect"
-    },
-    "marked_answer": "B",
-    "tts_ta": "கீழ்கண்ட கூற்றுகளில் சரியானது எது?",
-    "tts_en": "Which one of the following statements is correct?"
-  },
-  {
-    "id": 12,
-    "type": "mcq",
-    "question_en": "Who was responsible for the security of the village under the Marathas in South India?",
-    "question_ta": "தென்னிந்தியாவில் மராட்டியர் காலத்தில் கிராமத்தினை பாதுகாப்பது யார் பொறுப்பு?",
-    "options": {
-      "A": { "en": "Desmukh", "ta": "தேஷ்முக்" },
-      "B": { "en": "Faujdar", "ta": "பவுஜ்தார்" },
-      "C": { "en": "Kotwal", "ta": "கொத்வால்" },
-      "D": { "en": "Patil", "ta": "பட்டில்" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "தென்னிந்தியாவில் மராட்டியர் காலத்தில் கிராமத்தினை பாதுகாப்பது யார் பொறுப்பு?",
-    "tts_en": "Who was responsible for the security of the village under the Marathas in South India?"
-  },
-  {
-    "id": 13,
-    "type": "mcq",
-    "question_en": "The Election Commission has become a three member body from the year",
-    "question_ta": "தேர்தல் ஆணையம் எந்த ஆண்டிலிருந்து மூன்று அங்கத்தினர் அமைப்பானது?",
-    "options": {
-      "A": { "en": "1991", "ta": "1991" },
-      "B": { "en": "1992", "ta": "1992" },
-      "C": { "en": "1990", "ta": "1990" },
-      "D": { "en": "1993", "ta": "1993" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "தேர்தல் ஆணையம் எந்த ஆண்டிலிருந்து மூன்று அங்கத்தினர் அமைப்பானது?",
-    "tts_en": "The Election Commission became a three-member body from which year?"
-  },
-  {
-    "id": 14,
-    "type": "mcq",
-    "question_en": "National Judicial Appointment Commission act was passed on",
-    "question_ta": "தேசிய நீதித்துறை நியமன ஆணையச் சட்டம் இயற்றப்பட்டது",
-    "options": {
-      "A": { "en": "31st December 2014", "ta": "31 டிசம்பர் 2014" },
-      "B": { "en": "1st December 2014", "ta": "1 டிசம்பர் 2014" },
-      "C": { "en": "2nd December 2014", "ta": "2 டிசம்பர் 2014" },
-      "D": { "en": "3rd December 2014", "ta": "3 டிசம்பர் 2014" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "தேசிய நீதித்துறை நியமன ஆணையச் சட்டம் எப்போது இயற்றப்பட்டது?",
-    "tts_en": "The National Judicial Appointments Commission Act was passed on?"
-  },
-  {
-    "id": 15,
-    "type": "mcq",
-    "question_en": "The Governor of state is appointed by",
-    "question_ta": "மாநில ஆளுநர் நியமனத்தை செய்பவர்",
-    "options": {
-      "A": { "en": "The President", "ta": "குடியரசுத் தலைவர்" },
-      "B": { "en": "Prime Minister", "ta": "பிரதமர்" },
-      "C": { "en": "Chief Minister", "ta": "முதல்வர்" },
-      "D": { "en": "Supreme Court Judge", "ta": "உச்சநீதிமன்ற நீதிபதி" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "மாநில ஆளுநரை நியமனம் செய்பவர் யார்?",
-    "tts_en": "The Governor of a state is appointed by whom?"
-  },
-  {
-    "id": 16,
-    "type": "mcq",
-    "question_en": "The Cabinet Secretariat was created in India in the year",
-    "question_ta": "இந்தியாவில் கேபினட் செயலகம் எந்த ஆண்டு உருவாக்கப்பட்டது?",
-    "options": {
-      "A": { "en": "1947", "ta": "1947" },
-      "B": { "en": "1951", "ta": "1951" },
-      "C": { "en": "1950", "ta": "1950" },
-      "D": { "en": "1952", "ta": "1952" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "இந்தியாவில் கேபினட் செயலகம் எந்த ஆண்டு உருவாக்கப்பட்டது?",
-    "tts_en": "The Cabinet Secretariat was created in India in which year?"
-  },
-  {
-    "id": 17,
-    "type": "mcq",
-    "question_en": "Population density means",
-    "question_ta": "மக்கள் அடர்த்தி என்பது",
-    "options": {
-      "A": { "en": "No. of persons living per sq.km.", "ta": "ஒரு சதுர கி.மீ க்கு எத்தனை நபர்கள் வாழ்கிறார்கள்" },
-      "B": { "en": "No. of persons living per km.", "ta": "ஒரு கி.மீ க்கு எத்தனை நபர்கள் வாழ்கிறார்கள்" },
-      "C": { "en": "No. of persons living below poverty line", "ta": "வறுமைக் கோட்டிற்குக் கீழ் வாழும் நபர்கள் எண்ணிக்கை" },
-      "D": { "en": "No. of persons in a village", "ta": "கிராமத்தில் வாழும் நபர்களின் எண்ணிக்கை" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "மக்கள் அடர்த்தி என்பது என்ன?",
-    "tts_en": "Population density means?"
-  },
-  {
-    "id": 18,
-    "type": "statement",
-    "question_en": "Which of the following measures have been taken to attain the aims of the new industrial policy?",
-    "question_ta": "கீழ்கண்டவற்றுள் புதிய தொழிற்கொள்கையின் நோக்கங்களை அடைவதற்கு மேற்கொள்ளப்பட்ட முறைகள் யாவை?",
-    "statements": [
-      "(1) Industrial Licensing",
-      "(2) Foreign Investment",
-      "(3) Foreign Trade Policy",
-      "(4) Public Sector Management"
-    ],
-    "options": {
-      "A": "(1) and (4) only",
-      "B": "(2) and (3) only",
-      "C": "(1), (2) and (4) only",
-      "D": "(1), (2), (3) and (4)"
-    },
-    "marked_answer": "C",
-    "tts_ta": "புதிய தொழிற்கொள்கையின் நோக்கங்களை அடைய மேற்கொள்ளப்பட்ட முறைகள் யாவை?",
-    "tts_en": "Which of the following measures were taken under the new industrial policy?"
-  },
-  {
-    "id": 19,
-    "type": "statement",
-    "question_en": "The instruments of monetary policy are",
-    "question_ta": "பணக் கொள்கையின் கருவிகள்",
-    "statements": [
-      "I. Bank rate",
-      "II. Tax rate",
-      "III. Cash reserve ratio"
-    ],
-    "options": {
-      "A": "I alone is correct",
-      "B": "I and II are correct",
-      "C": "I and III are correct",
-      "D": "I, II and III are correct"
-    },
-    "marked_answer": "C",
-    "tts_ta": "பணக் கொள்கையின் கருவிகள் எவை?",
-    "tts_en": "Which are the instruments of monetary policy?"
-  },
-  {
-    "id": 20,
-    "type": "statement",
-    "question_en": "Which of the followings denote the meaning of Goods and Services Tax?",
-    "question_ta": "கீழ்கண்டவற்றுள் பொருட்கள் மற்றும் சேவைகள் வரி என்பதன் பொருள் யாவை?",
-    "statements": [
-      "(1) It is a consolidated indirect tax",
-      "(2) It is a single unified tax",
-      "(3) It is imposed only by Central Government",
-      "(4) It is payable at final point of consumption"
-    ],
-    "options": {
-      "A": "(1) and (3) only",
-      "B": "(1), (2) and (3) only",
-      "C": "(2), (3) and (4) only",
-      "D": "(1), (2) and (4) only"
-    },
-    "marked_answer": "D",
-    "tts_ta": "பொருட்கள் மற்றும் சேவைகள் வரி என்பதன் பொருள் யாவை?",
-    "tts_en": "Which of the following denote the meaning of Goods and Services Tax?"
-  },
-  {
-    "id": 21,
-    "type": "mcq",
-    "question_en": "Who was the king of England when Collector Ashe was murdered by Vanchinathan at Maniyachi?",
-    "question_ta": "மணியாச்சியில் வாஞ்சிநாதன், மாவட்ட ஆட்சியர் ஆஷை சுட்டுக் கொன்ற போது, இங்கிலாந்து மன்னராக இருந்தவர் யார்?",
-    "options": {
-      "A": { "en": "George - IV", "ta": "நான்காம் ஜார்ஜ்" },
-      "B": { "en": "George III", "ta": "மூன்றாம் ஜார்ஜ்" },
-      "C": { "en": "George V", "ta": "ஐந்தாம் ஜார்ஜ்" },
-      "D": { "en": "George VI", "ta": "ஆறாம் ஜார்ஜ்" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "மணியாச்சியில் ஆஷ் கொலை செய்யப்பட்ட போது இங்கிலாந்து மன்னராக இருந்தவர் யார்?",
-    "tts_en": "Who was the king of England when Collector Ashe was murdered at Maniyachi?"
-  },
-  {
-    "id": 22,
-    "type": "mcq",
-    "question_en": "Which one of the following was not written by V.O. Chidambaram?",
-    "question_ta": "கீழ்கண்டவைகளில் வ.உ.சிதம்பரம் அவர்களால் எழுதப்படாத ஒன்று எது?",
-    "options": {
-      "A": { "en": "Meyarivu", "ta": "மெய்யறிவு" },
-      "B": { "en": "Meyiaram", "ta": "மெய்யறம்" },
-      "C": { "en": "Padal thirattu", "ta": "பாடல் திரட்டு" },
-      "D": { "en": "Suryodayam", "ta": "சூரியோதயம்" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "வ.உ.சிதம்பரனாரால் எழுதப்படாத நூல் எது?",
-    "tts_en": "Which one of the following was not written by V.O. Chidambaram?"
-  },
-  {
-    "id": 23,
-    "type": "mcq",
-    "question_en": "While Subhas was studying in school, he was influenced by the teachings of",
-    "question_ta": "சுபாஷ் பள்ளியில் படிக்கின்ற காலத்தில் யாருடைய போதனைகளால் அதிகம் கவரப்பட்டார்?",
-    "options": {
-      "A": { "en": "Vivekananda", "ta": "விவேகானந்தர்" },
-      "B": { "en": "Ramakrishna", "ta": "இராமகிருஷ்ணர்" },
-      "C": { "en": "Lord Buddha", "ta": "இறை புத்தர்" },
-      "D": { "en": "Aurobindo Ghosh", "ta": "அரபிந்தோ கோஷ்" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "சுபாஷ் சந்திரபோஸ் பள்ளிப் பருவத்தில் யாருடைய போதனைகளால் கவரப்பட்டார்?",
-    "tts_en": "While Subhas was studying in school, whose teachings influenced him?"
-  },
-  {
-    "id": 24,
-    "type": "mcq",
-    "question_en": "When did Periyar organise the Self-Respect Movement?",
-    "question_ta": "பெரியார் சுயமரியாதை இயக்கத்தை எப்போது தொடங்கினார்?",
-    "options": {
-      "A": { "en": "1925", "ta": "1925" },
-      "B": { "en": "1926", "ta": "1926" },
-      "C": { "en": "1927", "ta": "1927" },
-      "D": { "en": "1928", "ta": "1928" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "பெரியார் சுயமரியாதை இயக்கத்தை எப்போது தொடங்கினார்?",
-    "tts_en": "When did Periyar organise the Self-Respect Movement?"
-  },
-  {
-    "id": 25,
-    "type": "mcq",
-    "question_en": "Where was the Fourth District Self-Respect conference held in 1943?",
-    "question_ta": "சுயமரியாதை இயக்கத்தின் நான்காவது மாவட்ட மாநாடு, 1943-ல் எங்கு நடந்தது?",
-    "options": {
-      "A": { "en": "Erode", "ta": "ஈரோடு" },
-      "B": { "en": "Salem", "ta": "சேலம்" },
-      "C": { "en": "Tirunelveli", "ta": "திருநெல்வேலி" },
-      "D": { "en": "Kumbakonam", "ta": "கும்பகோணம்" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "1943-ல் சுயமரியாதை இயக்கத்தின் நான்காவது மாவட்ட மாநாடு எங்கு நடந்தது?",
-    "tts_en": "Where was the Fourth District Self-Respect conference held in 1943?"
-  },
-  {
-    "id": 26,
-    "type": "mcq",
-    "question_en": "In which year election, the Justice Party secured a majority and formed the ministry for the first time?",
-    "question_ta": "முதன்முதலாக எந்த ஆண்டு நீதிக்கட்சி பெரும்பான்மை வெற்றி பெற்று மந்திரி சபையை அமைத்தது?",
-    "options": {
-      "A": { "en": "1919", "ta": "1919" },
-      "B": { "en": "1920", "ta": "1920" },
-      "C": { "en": "1921", "ta": "1921" },
-      "D": { "en": "1922", "ta": "1922" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "நீதிக்கட்சி முதன்முதலாக எந்த ஆண்டு ஆட்சி அமைத்தது?",
-    "tts_en": "In which year election did the Justice Party first form the ministry?"
-  },
-  {
-    "id": 27,
-    "type": "mcq",
-    "question_en": "Which English General was defeated by Poolithevan?",
-    "question_ta": "பூலித்தேவனால் தோற்கப்பட்ட ஆங்கில தளபதி யார்?",
-    "options": {
-      "A": { "en": "General Alexander Heron", "ta": "ஜெனரல் அலெக்சாண்டர் ஹெரான்" },
-      "B": { "en": "General Shepherd", "ta": "ஜெனரல் ஷெப்பர்டு" },
-      "C": { "en": "General Macaulay", "ta": "ஜெனரல் மெக்காலே" },
-      "D": { "en": "General Watson", "ta": "ஜெனரல் வாட்சன்" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "பூலித்தேவனால் தோற்கப்பட்ட ஆங்கில தளபதி யார்?",
-    "tts_en": "Which English General was defeated by Poolithevan?"
-  },
-  {
-    "id": 28,
-    "type": "mcq",
-    "question_en": "According to Valluvar, in which way should a man speak in day to day life? Which statement is correct?",
-    "question_ta": "எவ்வாறு அன்றாட வாழ்க்கையில் ஒருவன் பேச வேண்டுமென்று வள்ளுவர் கூறுகிறார்? எந்த கூற்று சரியானது?",
-    "options": {
-      "A": { "en": "Sweet speech with cheerful countenance", "ta": "இனிய சொல்லே உள்ளன்புடன் கூறுவதே அறம்" },
-      "B": { "en": "To say disagreeable things when agreeable are at hand, is like eating unripe fruit when there is ripe", "ta": "இன்சொல் பேசாமல் கடுஞ்சொற் கூறுதல் பழத்தைத் தின்னாமல் காயைத் தின்பது போலாகும்" },
-      "C": { "en": "When does he use harsh words who sees the pleasure which sweet speech gives", "ta": "இன்சொல் இன்பத்தைத் தருவதைக் கண்டும் கடுஞ்சொல் பேசுவது ஏன்?" },
-      "D": { "en": "Sweet speech will give pleasure both in this world and in the next", "ta": "இனிய சொற்கள் இருபிறப்பிலும் இன்பந்தரும்" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "அன்றாட வாழ்க்கையில் ஒருவன் எவ்வாறு பேச வேண்டும் என வள்ளுவர் கூறுகிறார்?",
-    "tts_en": "According to Valluvar, which statement about sweet speech is correct?"
-  },
-  {
-    "id": 29,
-    "type": "mcq",
-    "question_en": "In 1912, who translated 'Bhagavad Gita' into Tamil?",
-    "question_ta": "1912ஆம் ஆண்டு பகவத்கீதையை தமிழில் மொழி பெயர்த்து வெளியிட்டவர் யார்?",
-    "options": {
-      "A": { "en": "V. Ramalingam", "ta": "வெ.ராமலிங்கம்" },
-      "B": { "en": "V.O. Chidambaram", "ta": "வ.உ.சிதம்பரம்" },
-      "C": { "en": "Bharathiyar", "ta": "பாரதியார்" },
-      "D": { "en": "Subramania Siva", "ta": "சுப்ரமணிய சிவா" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "1912-ல் பகவத்கீதையை தமிழில் மொழிபெயர்த்தவர் யார்?",
-    "tts_en": "In 1912, who translated the Bhagavad Gita into Tamil?"
-  },
-  {
-    "id": 30,
-    "type": "mcq",
-    "question_en": "St. Ramalingar's concept of Karunai was based on the concept of",
-    "question_ta": "புனித இராமலிங்கரின் கருணை என்ற கோட்பாடு இதனை அடிப்படையாக கொண்டிருந்தது",
-    "options": {
-      "A": { "en": "Idea of peace", "ta": "அமைதி என்ற கருத்து" },
-      "B": { "en": "Service", "ta": "சேவை" },
-      "C": { "en": "Help to others", "ta": "பிறருக்கு உதவுதல்" },
-      "D": { "en": "The unity of mankind", "ta": "ஆன்மநேய ஒருமைப்பாடு" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "வள்ளலாரின் கருணை கோட்பாடு எதனை அடிப்படையாகக் கொண்டது?",
-    "tts_en": "St. Ramalingar's concept of Karunai was based on what?"
-  },
-  {
-    "id": 31,
-    "type": "mcq",
-    "question_en": "When was the Unique Identification Authority of India (UIDAI) established?",
-    "question_ta": "இந்தியாவின் சீரான அடையாளம் காணும் ஆணையம் எப்போது தொடங்கப்பட்டது?",
-    "options": {
-      "A": { "en": "2001", "ta": "2001" },
-      "B": { "en": "2005", "ta": "2005" },
-      "C": { "en": "2008", "ta": "2008" },
-      "D": { "en": "2009", "ta": "2009" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "யு.ஐ.டி.ஏ.ஐ எப்போது தொடங்கப்பட்டது?",
-    "tts_en": "When was the Unique Identification Authority of India established?"
-  },
-  {
-    "id": 32,
-    "type": "mcq",
-    "question_en": "Which of the following magazines has given 4 awards to Tamil Nadu in 2019?",
-    "question_ta": "2019-ஆம் ஆண்டு கீழ்க்கண்ட எந்த இதழ் நான்கு விருதுகளை தமிழ்நாட்டிற்கு வழங்கியது?",
-    "options": {
-      "A": { "en": "Outlook", "ta": "அவுட்லுக்" },
-      "B": { "en": "Frontline", "ta": "பிரான்ட்லைன்" },
-      "C": { "en": "India Today", "ta": "இந்தியா டுடே" },
-      "D": { "en": "Tamilarasu", "ta": "தமிழரசு" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "2019-ல் தமிழ்நாட்டிற்கு நான்கு விருதுகள் வழங்கிய இதழ் எது?",
-    "tts_en": "Which magazine gave 4 awards to Tamil Nadu in 2019?"
-  },
-  {
-    "id": 33,
-    "type": "mcq",
-    "question_en": "How much gold for 'Mangalyam' of unmarried poor women is distributed by Tamil Nadu government?",
-    "question_ta": "திருமணம் ஆகாத ஏழை பெண்களுக்கு தாலிக்காக தமிழ்நாடு அரசாங்கத்தால் வழங்கப்படும் தங்கத்தின் அளவு எவ்வளவு?",
-    "options": {
-      "A": { "en": "4 gm", "ta": "4 கிராம்" },
-      "B": { "en": "8 gm", "ta": "8 கிராம்" },
-      "C": { "en": "10 gm", "ta": "10 கிராம்" },
-      "D": { "en": "12 gm", "ta": "12 கிராம்" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "திருமண உதவித் திட்டத்தில் வழங்கப்படும் தங்கத்தின் அளவு எவ்வளவு?",
-    "tts_en": "How much gold for Mangalyam was provided under the Tamil Nadu scheme?"
-  },
-  {
-    "id": 34,
-    "type": "mcq",
-    "question_en": "Transplant Authority of Tamil Nadu (TRANSTAN) was created in the year",
-    "question_ta": "தமிழ்நாடு மனித உறுப்பு மாற்று ஆணையம் தொடங்கப்பட்ட வருடம்",
-    "options": {
-      "A": { "en": "2014", "ta": "2014" },
-      "B": { "en": "2016", "ta": "2016" },
-      "C": { "en": "2018", "ta": "2018" },
-      "D": { "en": "2019", "ta": "2019" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "தமிழ்நாடு மனித உறுப்பு மாற்று ஆணையம் தொடங்கப்பட்ட வருடம் எது?",
-    "tts_en": "TRANSTAN was created in which year?"
-  },
-  {
-    "id": 35,
-    "type": "mcq",
-    "question_en": "What type of water bodies has the problem of salinity in Tamil Nadu?",
-    "question_ta": "தமிழ்நாட்டில் எந்த வகையான நீர் நிலை உப்புத்தன்மை கொண்ட பிரச்சனையாக கொண்டுள்ளது?",
-    "options": {
-      "A": { "en": "River water", "ta": "நதி நீர்" },
-      "B": { "en": "Canal water", "ta": "கால்வாய் நீர்" },
-      "C": { "en": "Pond water", "ta": "குளம் நீர்" },
-      "D": { "en": "Ground water", "ta": "நிலத்தடி நீர்" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "தமிழ்நாட்டில் எந்த நீர் நிலை உப்புத்தன்மை பிரச்சனையைக் கொண்டுள்ளது?",
-    "tts_en": "Which type of water body has the problem of salinity in Tamil Nadu?"
-  },
-  {
-    "id": 36,
-    "type": "mcq",
-    "question_en": "The Human Development Index is a composite index encompassing three dimensions of human development.",
-    "question_ta": "மனித மேம்பாட்டு அட்டவணை ஒரு கலவை அட்டவணை, மூன்று பரிமாணங்களை உள்ளடக்கியது",
-    "options": {
-      "A": { "en": "Health, Education and Income", "ta": "உடல் நலம், கல்வி மற்றும் வருமானம்" },
-      "B": { "en": "Reproductive Health, Empowerment and labour market", "ta": "இனப்பெருக்க ஆரோக்கியம், அதிகாரமளித்தல் மற்றும் வேலைவாய்ப்பு சந்தை" },
-      "C": { "en": "Health, Education and Poverty", "ta": "ஆரோக்கியம், கல்வி மற்றும் வறுமை" },
-      "D": { "en": "Health, Education and Irrigation", "ta": "ஆரோக்கியம், கல்வி மற்றும் நீர்பாசனம்" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "மனித மேம்பாட்டுக் குறியீட்டின் மூன்று பரிமாணங்கள் யாவை?",
-    "tts_en": "What are the three dimensions of the Human Development Index?"
-  },
-  {
-    "id": 37,
-    "type": "mcq",
-    "question_en": "The value of (1^3 + 2^3 + ... + 15^3) - (1 + 2 + ... + 15)",
-    "question_ta": "(1^3 + 2^3 + ... + 15^3) - (1 + 2 + ... + 15) மதிப்பு என்ன?",
-    "options": {
-      "A": { "en": "14400", "ta": "14400" },
-      "B": { "en": "14200", "ta": "14200" },
-      "C": { "en": "14280", "ta": "14280" },
-      "D": { "en": "14520", "ta": "14520" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "கொடுக்கப்பட்ட கணிதத் தொடரின் மதிப்பைக் காண்க.",
-    "tts_en": "Find the value of the given series expression."
-  },
-  {
-    "id": 38,
-    "type": "mcq",
-    "question_en": "If + stands for x, - stands for ÷, x stands for - and ÷ stands for +, then 25 + 32 - 4 x 12 ÷ 3 =",
-    "question_ta": "+ என்பது x, - என்பது ÷, x என்பது -, ÷ என்பது + குறித்தால் 25 + 32 - 4 x 12 ÷ 3 என்பது",
-    "options": {
-      "A": { "en": "137", "ta": "137" },
-      "B": { "en": "-125", "ta": "-125" },
-      "C": { "en": "191", "ta": "191" },
-      "D": { "en": "-197", "ta": "-197" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "குறியீடுகளை மாற்றி கணக்கீட்டின் விடையைக் காண்க.",
-    "tts_en": "Substitute the operators and evaluate the expression."
-  },
-  {
-    "id": 39,
-    "type": "mcq",
-    "question_en": "If \"NGCH\" stands for \"LEAF\", then \"MPQY\" stands for",
-    "question_ta": "\"NGCH\" என்ற வார்த்தை \"LEAF\" என்ற வார்த்தையை குறித்தால், \"MPQY\" குறிக்கும் சொற்றொடர்",
-    "options": {
-      "A": { "en": "JMNV", "ta": "JMNV" },
-      "B": { "en": "KNOW", "ta": "KNOW" },
-      "C": { "en": "LOPX", "ta": "LOPX" },
-      "D": { "en": "KOWN", "ta": "KOWN" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "NGCH என்பது LEAF எனில் MPQY என்பது எது?",
-    "tts_en": "If NGCH stands for LEAF, then MPQY stands for?"
-  },
-  {
-    "id": 40,
-    "type": "mcq",
-    "question_en": "A and B together can complete a work in 12 days, B and C in 15 days, C and A in 20 days. A, B and C together can complete it in",
-    "question_ta": "A மற்றும் B 12 நாட்களில், B மற்றும் C 15 நாட்களில், C மற்றும் A 20 நாட்களில் முடிப்பர் எனில் மூவரும் சேர்ந்து எத்தனை நாட்களில் முடிப்பர்?",
-    "options": {
-      "A": { "en": "10 days", "ta": "10 நாட்கள்" },
-      "B": { "en": "12 days", "ta": "12 நாட்கள்" },
-      "C": { "en": "14 days", "ta": "14 நாட்கள்" },
-      "D": { "en": "15 days", "ta": "15 நாட்கள்" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "A, B மற்றும் C மூவரும் சேர்ந்து அவ்வேலையை முடிக்க எத்தனை நாட்கள் ஆகும்?",
-    "tts_en": "How many days will A, B, and C together take to complete the work?"
-  },
-  {
-    "id": 41,
-    "type": "mcq",
-    "question_en": "If 9 spiders make 9 webs in 9 days, then 1 spider will make 1 web in how many days?",
-    "question_ta": "9 சிலந்திகள் 9 வலையை 9 நாட்களில் பின்னுகிறது எனில் 1 சிலந்தி 1 வலையை எத்தனை நாளில் பின்னும்?",
-    "options": {
-      "A": { "en": "1 day", "ta": "1 நாள்" },
-      "B": { "en": "9 days", "ta": "9 நாட்கள்" },
-      "C": { "en": "18 days", "ta": "18 நாட்கள்" },
-      "D": { "en": "12 days", "ta": "12 நாட்கள்" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "9 சிலந்திகள் 9 வலையை 9 நாட்களில் பின்னும் எனில் 1 சிலந்தி 1 வலையை எத்தனை நாளில் பின்னும்?",
-    "tts_en": "If 9 spiders make 9 webs in 9 days, how many days does 1 spider take to make 1 web?"
-  },
-  {
-    "id": 42,
-    "type": "mcq",
-    "question_en": "If V is the volume of the cone of radius r and V1 is the volume when the radius is doubled, then",
-    "question_ta": "கூம்பின் ஆரம் r என்றால் அதன் கனஅளவு V. ஆரத்தை இரட்டித்தால் கனஅளவு V1 எனில்",
-    "options": {
-      "A": { "en": "V = 4V1", "ta": "V = 4V1" },
-      "B": { "en": "V = 2V1", "ta": "V = 2V1" },
-      "C": { "en": "V1 = 2V", "ta": "V1 = 2V" },
-      "D": { "en": "V1 = 4V", "ta": "V1 = 4V" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "கூம்பின் ஆரத்தை இரட்டித்தால் புதிய கனஅளவு எவ்வாறு மாறும்?",
-    "tts_en": "If the radius of a cone is doubled, what is the relation between V and V1?"
-  },
-  {
-    "id": 43,
-    "type": "mcq",
-    "question_en": "Base area of the right circular cylinder is 30 sq.cm and its height is 6 cm, then the volume of the cylinder is",
-    "question_ta": "ஒரு நேர் வட்ட உருளையின் அடிப்பரப்பு 30 செ.மீ^2 மற்றும் உயரம் 6 செ.மீ எனில் அதன் கனஅளவு யாது?",
-    "options": {
-      "A": { "en": "60 cu.cm", "ta": "60 க.செ.மீ" },
-      "B": { "en": "90 cu.cm", "ta": "90 க.செ.மீ" },
-      "C": { "en": "120 cu.cm", "ta": "120 க.செ.மீ" },
-      "D": { "en": "180 cu.cm", "ta": "180 க.செ.மீ" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "உருளையின் அடிப்பரப்பு 30 மற்றும் உயரம் 6 எனில் கனஅளவு என்ன?",
-    "tts_en": "Find the volume of a cylinder with base area 30 sq.cm and height 6 cm."
-  },
-  {
-    "id": 44,
-    "type": "mcq",
-    "question_en": "Bacteria grows 5% in 1st hour, decreases 8% in 2nd hour, increases 10% in 3rd hour. From 10,000, find count at end of 3rd hour.",
-    "question_ta": "முதல் மணி 5% வளர்ச்சி, இரண்டாம் மணி 8% குறைவு, மூன்றாம் மணி 10% வளர்ச்சி. தொடக்கம் 10,000 எனில் 3-ம் மணி நேர முடிவில் எண்ணிக்கை?",
-    "options": {
-      "A": { "en": "10626", "ta": "10626" },
-      "B": { "en": "10266", "ta": "10266" },
-      "C": { "en": "10622", "ta": "10622" },
-      "D": { "en": "11626", "ta": "11626" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "மூன்று மணி நேரத்திற்குப் பிறகு பாக்டீரியாவின் எண்ணிக்கையைக் காண்க.",
-    "tts_en": "Find the bacteria count at the end of the 3rd hour."
-  },
-  {
-    "id": 45,
-    "type": "mcq",
-    "question_en": "Find the largest ratio among 4:5, 8:15, 3:10, 1:2",
-    "question_ta": "கீழ்க்காணும் விகிதங்களில் மிகப்பெரியது எது? 4:5, 8:15, 3:10, 1:2",
-    "options": {
-      "A": { "en": "4:5", "ta": "4:5" },
-      "B": { "en": "8:15", "ta": "8:15" },
-      "C": { "en": "3:10", "ta": "3:10" },
-      "D": { "en": "1:2", "ta": "1:2" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "கொடுக்கப்பட்ட விகிதங்களில் மிகப்பெரியது எது?",
-    "tts_en": "Find the largest ratio among 4:5, 8:15, 3:10, and 1:2."
-  },
-  {
-    "id": 46,
-    "type": "mcq",
-    "question_en": "21:x = y:25 = 9:15, value of x, y respectively",
-    "question_ta": "21:x = y:25 = 9:15 எனில் x, y -ன் மதிப்பு முறையே",
-    "options": {
-      "A": { "en": "25, 15", "ta": "25, 15" },
-      "B": { "en": "35, 10", "ta": "35, 10" },
-      "C": { "en": "35, 15", "ta": "35, 15" },
-      "D": { "en": "15, 9", "ta": "15, 9" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "x மற்றும் y-ன் மதிப்புகளைக் காண்க.",
-    "tts_en": "Find the values of x and y respectively."
-  },
-  {
-    "id": 47,
-    "type": "mcq",
-    "question_en": "LCM of two numbers is six times their HCF. If HCF is 12 and one number is 36, find the other number.",
-    "question_ta": "மீ.சி.ம மீ.பெ.கா-வின் 6 மடங்கு. மீ.பொ.கா 12, ஓர் எண் 36 எனில் மற்றொரு எண்?",
-    "options": {
-      "A": { "en": "48", "ta": "48" },
-      "B": { "en": "36", "ta": "36" },
-      "C": { "en": "24", "ta": "24" },
-      "D": { "en": "12", "ta": "12" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "மற்றொரு எண்ணைக் காண்க.",
-    "tts_en": "Find the other number."
-  },
-  {
-    "id": 48,
-    "type": "mcq",
-    "question_en": "If a^2 + b^2 = 234 and ab = 108, find the value of (a+b)/(a-b)",
-    "question_ta": "a^2 + b^2 = 234 மற்றும் ab = 108 எனில் (a+b)/(a-b) மதிப்பு என்ன?",
-    "options": {
-      "A": { "en": "10", "ta": "10" },
-      "B": { "en": "8", "ta": "8" },
-      "C": { "en": "5", "ta": "5" },
-      "D": { "en": "4", "ta": "4" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "கொடுக்கப்பட்ட இயற்கணிதக் கோவையின் மதிப்பைக் காண்க.",
-    "tts_en": "Find the value of (a + b) divided by (a - b)."
-  },
-  {
-    "id": 49,
-    "type": "mcq",
-    "question_en": "8 1/2 metres is what percent of 11 1/3 metres?",
-    "question_ta": "8 1/2 மீட்டர் என்பது 11 1/3 மீட்டரில் எத்தனை சதவீதம்?",
-    "options": {
-      "A": { "en": "60%", "ta": "60%" },
-      "B": { "en": "72%", "ta": "72%" },
-      "C": { "en": "75%", "ta": "75%" },
-      "D": { "en": "68%", "ta": "68%" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "8 அரை மீட்டர் என்பது 11 மூன்றில் ஒரு மீட்டரில் எத்தனை சதவீதம்?",
-    "tts_en": "8 and a half metres is what percent of 11 and one-third metres?"
-  },
-  {
-    "id": 50,
-    "type": "mcq",
-    "question_en": "Where is sex chromatin seen in man?",
-    "question_ta": "மனிதனில் பால்குரோமாட்டின் யாரிடம் காணப்படுகிறது?",
-    "options": {
-      "A": { "en": "Male", "ta": "ஆண்" },
-      "B": { "en": "Female", "ta": "பெண்" },
-      "C": { "en": "Both", "ta": "இருவரிலும்" },
-      "D": { "en": "None", "ta": "எவரிடமும் இல்லை" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "மனிதனில் பால்குரோமாட்டின் யாரிடம் காணப்படுகிறது?",
-    "tts_en": "Where is sex chromatin seen in humans?"
-  },
-  {
-    "id": 51,
-    "type": "mcq",
-    "question_en": "A cross between F1 hybrid and recessive parent is called",
-    "question_ta": "F1 கலப்பினத்தை ஒடுங்கு பெற்றோருடன் கலப்பினம் செய்வது இவ்வாறு அழைக்கப்படுகிறது",
-    "options": {
-      "A": { "en": "Test cross", "ta": "சோதனைக் கலப்பு" },
-      "B": { "en": "Back cross", "ta": "பின் கலப்பு" },
-      "C": { "en": "Monohybrid cross", "ta": "ஒரு பண்புக் கலப்பு" },
-      "D": { "en": "Dihybrid cross", "ta": "இரு பண்புக் கலப்பு" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "F1 கலப்பினத்தை ஒடுங்கு பெற்றோருடன் கலப்பினம் செய்வது எது?",
-    "tts_en": "A cross between F1 hybrid and recessive parent is called?"
-  },
-  {
-    "id": 52,
-    "type": "mcq",
-    "question_en": "Match the correct pair",
-    "question_ta": "பின்வருபவனவற்றுள் சரியான ஜோடியை தேர்வு செய்க",
-    "options": {
-      "A": { "en": "Lichen - Euglena", "ta": "லைக்கென் - யூக்ளினா" },
-      "B": { "en": "Algae - Penicillium", "ta": "ஆல்கா - பெனிசிலியம்" },
-      "C": { "en": "Gymnosperm - Anthoceros", "ta": "ஜிம்னோஸ்பெர்ம் - ஆந்தோசெராஸ்" },
-      "D": { "en": "Virus - Hepatitis-B", "ta": "வைரஸ் - ஹெப்பாட்டிடிஸ்- B" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "சரியான ஜோடியைத் தேர்வு செய்க.",
-    "tts_en": "Select the correctly matched pair."
-  },
-  {
-    "id": 53,
-    "type": "mcq",
-    "question_en": "When detergent is mixed with water, dirt from clothes is easily removed due to",
-    "question_ta": "நீருடன் சலவைத்தூள் கலந்து துவைத்தால் அழுக்கு எளிதில் அகற்றப்படுவதற்கு காரணம்",
-    "options": {
-      "A": { "en": "Pressure", "ta": "அழுத்தம்" },
-      "B": { "en": "Viscosity", "ta": "பாகியல்" },
-      "C": { "en": "Surface tension", "ta": "பரப்பு இழுவிசை" },
-      "D": { "en": "Force", "ta": "விசை" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "துணியில் அழுக்கு எளிதில் அகற்றப்பட காரணம் என்ன?",
-    "tts_en": "Detergent removes dirt from clothes easily due to?"
-  },
-  {
-    "id": 54,
-    "type": "mcq",
-    "question_en": "The value of acceleration due to gravity from equator to the pole",
-    "question_ta": "புவி ஈர்ப்பின் முடுக்கம் நிலநடுக்கோட்டுப் பகுதிகளிலிருந்து துருவப் பகுதிகளில்",
-    "options": {
-      "A": { "en": "Increases", "ta": "கூடும்" },
-      "B": { "en": "Decreases", "ta": "குறையும்" },
-      "C": { "en": "Constant", "ta": "மாறாது" },
-      "D": { "en": "Zero", "ta": "பூஜ்ஜியம்" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "நிலநடுக்கோட்டிலிருந்து துருவத்திற்கு செல்லும்போது புவி ஈர்ப்பு முடுக்கம் என்னவாகும்?",
-    "tts_en": "From equator to pole, acceleration due to gravity?"
-  },
-  {
-    "id": 55,
-    "type": "mcq",
-    "question_en": "The operating system used in WhatsApp is",
-    "question_ta": "வாட்ஸ் ஆப்-ல் பயன்படுத்தப்படும் இயக்கும் மென்பொருள்",
-    "options": {
-      "A": { "en": "Window", "ta": "வின்டோ" },
-      "B": { "en": "Free BSD", "ta": "Free BSD" },
-      "C": { "en": "BEAM", "ta": "BEAM" },
-      "D": { "en": "Erlang", "ta": "Erlang" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "வாட்ஸ் ஆப்பில் பயன்படுத்தப்படும் இயக்கும் அமைப்பு எது?",
-    "tts_en": "Which operating system is used in WhatsApp?"
-  },
-  {
-    "id": 56,
-    "type": "match",
-    "question_en": "Match List I with List II:",
-    "question_ta": "பட்டியல் I மற்றும் பட்டியல் II ஐ பொருத்துக:",
-    "pairs": [
-      { "left": "(a) GATT", "right": "1. Managing balance of payments" },
-      { "left": "(b) IMF", "right": "2. Development Finance" },
-      { "left": "(c) IBRD", "right": "3. Free trade" },
-      { "left": "(d) UNO", "right": "4. Maintenance of peace among nations" }
-    ],
-    "options": {
-      "A": "a-2, b-1, c-4, d-3",
-      "B": "a-3, b-1, c-2, d-4",
-      "C": "a-2, b-3, c-1, d-4",
-      "D": "a-4, b-1, c-3, d-2"
-    },
-    "marked_answer": "B",
-    "tts_ta": "சர்வதேச அமைப்புகளை அவற்றின் நோக்கங்களுடன் பொருத்துக.",
-    "tts_en": "Match the international bodies with their functions."
-  },
-  {
-    "id": 57,
-    "type": "mcq",
-    "question_en": "Which sector has the maximum level of disguised unemployment in India?",
-    "question_ta": "இந்தியாவில் அதிக அளவு மறைமுக வேலையின்மை நிலவும் துறை எது?",
-    "options": {
-      "A": { "en": "Agriculture", "ta": "வேளாண்மை" },
-      "B": { "en": "Industry", "ta": "தொழில்" },
-      "C": { "en": "Trade", "ta": "வாணிபம்" },
-      "D": { "en": "Transport", "ta": "போக்குவரத்து" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "இந்தியாவில் அதிக மறைமுக வேலையின்மை நிலவும் துறை எது?",
-    "tts_en": "Which sector has the highest disguised unemployment in India?"
-  },
-  {
-    "id": 58,
-    "type": "mcq",
-    "question_en": "Out of the following, which group does not fall under the Dravidian family?",
-    "question_ta": "பின்வருவனவற்றுள் எந்த குழு திராவிடக் குடும்பத்தின் கீழ் வராது?",
-    "options": {
-      "A": { "en": "Yarava", "ta": "யாரவா" },
-      "B": { "en": "Kota", "ta": "கோட்டா" },
-      "C": { "en": "Badaga", "ta": "படாகா" },
-      "D": { "en": "Kanauri", "ta": "கனவுரி" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "திராவிடக் குடும்பத்தின் கீழ் வராத குழு எது?",
-    "tts_en": "Which group does not fall under the Dravidian family?"
-  },
-  {
-    "id": 59,
-    "type": "statement",
-    "question_en": "The 760 km long Konkan railway passes through which states?",
-    "question_ta": "760 கி.மீ நீளமுடைய கொங்கன் ரயில் கீழ்கண்ட எந்த மாநிலங்களை கடக்கிறது?",
-    "statements": [
-      "(i) Kerala",
-      "(ii) Karnataka",
-      "(iii) Goa",
-      "(iv) Maharashtra"
-    ],
-    "options": {
-      "A": "(i), (ii), (iii) and (iv)",
-      "B": "(i) and (ii)",
-      "C": "(i) and (iii)",
-      "D": "(i), (ii) and (iii) are correct"
-    },
-    "marked_answer": "A",
-    "tts_ta": "கொங்கன் ரயில் எந்த மாநிலங்களை கடக்கிறது?",
-    "tts_en": "Which states does the Konkan railway pass through?"
-  },
-  {
-    "id": 60,
-    "type": "match",
-    "question_en": "Match plateaus in Column A with rivers in Column B:",
-    "question_ta": "நெடுவரிசை A பீடபூமிகளை நெடுவரிசை B நதிகளுடன் பொருத்துக:",
-    "pairs": [
-      { "left": "(a) Malwa plateau", "right": "1. Damodar" },
-      { "left": "(b) Chotanagpur plateau", "right": "2. Tapti" },
-      { "left": "(c) Meghalaya plateau", "right": "3. Chambal" },
-      { "left": "(d) Maharashtra plateau", "right": "4. Yamuna" }
-    ],
-    "options": {
-      "A": "a-2, b-3, c-4, d-1",
-      "B": "a-3, b-1, c-4, d-2",
-      "C": "a-4, b-3, c-1, d-2",
-      "D": "a-3, b-2, c-4, d-1"
-    },
-    "marked_answer": "B",
-    "tts_ta": "பீடபூமிகளையும் நதிகளையும் சரியாகப் பொருத்துக.",
-    "tts_en": "Match the plateaus with their draining rivers."
-  },
-  {
-    "id": 61,
-    "type": "mcq",
-    "question_en": "What is the ideology of oriental despotism?",
-    "question_ta": "கீழைத்தேய வல்லாட்சி என்பதன் கருத்தியல் என்ன?",
-    "options": {
-      "A": { "en": "Changing society", "ta": "மாறும் சமூகம்" },
-      "B": { "en": "Democracy", "ta": "மக்களாட்சி" },
-      "C": { "en": "Oligarchy", "ta": "குழு ஆட்சி" },
-      "D": { "en": "Unchanging society", "ta": "மாறாத சமூகம்" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "கீழைத்தேய வல்லாட்சியின் கருத்தியல் என்ன?",
-    "tts_en": "What is the ideology of oriental despotism?"
-  },
-  {
-    "id": 62,
-    "type": "mcq",
-    "question_en": "Which society transmitted Indian culture to Europe?",
-    "question_ta": "எந்த சமூகம் இந்தியப் பண்பாட்டினை ஐரோப்பாவிற்கு பரவச் செய்தது?",
-    "options": {
-      "A": { "en": "Afghani", "ta": "ஆப்கானியர்" },
-      "B": { "en": "Gujarati", "ta": "குஜராத்தியர்" },
-      "C": { "en": "Parsi", "ta": "பார்சியர்" },
-      "D": { "en": "Sindhi", "ta": "சிந்தியர்" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "இந்தியப் பண்பாட்டை ஐரோப்பாவிற்கு பரப்பிய சமூகம் எது?",
-    "tts_en": "Which society transmitted Indian culture to Europe?"
-  },
-  {
-    "id": 63,
-    "type": "mcq",
-    "question_en": "Which was the primary factor for Buddhism to become popular?",
-    "question_ta": "பௌத்தம் புகழ்பெறுவதற்கு முதன்மை காரணியாய் அமைந்த கருத்து எது?",
-    "options": {
-      "A": { "en": "It boosted cattle wealth", "ta": "அது மேழிச்செல்வத்தைப் போற்றியது" },
-      "B": { "en": "It emphasised non-violence", "ta": "அது அஹிம்சையைப் போற்றியது" },
-      "C": { "en": "It created the field of intellect and culture", "ta": "அது அறிவுசார் பண்பாட்டை உருவாக்கியது" },
-      "D": { "en": "It was inclusive of women and lower section of society", "ta": "அது பெண்களையும் அடித்தட்டு சமூகத்தினரையும் சேர்த்துக்கொண்டது" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "பௌத்தம் புகழ்பெற முதன்மைக் காரணம் எது?",
-    "tts_en": "What was the primary factor behind Buddhism's popularity?"
-  },
-  {
-    "id": 64,
-    "type": "mcq",
-    "question_en": "Which statement is incorrect regarding the Guptas?",
-    "question_ta": "குப்தர்களை பற்றிய கூற்றுகளில் தவறான வாக்கியம் எது?",
-    "options": {
-      "A": { "en": "Coins depict Chandragupta and Kumaradevi", "ta": "நாணயங்களில் சந்திரகுப்தர் குமாரதேவி உருவங்கள் உள்ளன" },
-      "B": { "en": "Harisena was an important officer of Chandragupta", "ta": "ஹரிசேனர் சந்திரகுப்தரின் முக்கிய அலுவலர் ஆவார்" },
-      "C": { "en": "Samudragupta inscription is on Allahabad Ashoka Pillar", "ta": "சமுத்திர குப்தரின் கல்வெட்டு அலகாபாத் தூணில் உள்ளது" },
-      "D": { "en": "Inscription from Iran reveals Samudragupta", "ta": "ஈரான் கல்வெட்டு சமுத்திரகுப்தரைப் பற்றி தெரிவிக்கிறது" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "குப்தர்கள் பற்றிய தவறான கூற்று எது?",
-    "tts_en": "Which statement is incorrect regarding the Guptas?"
-  },
-  {
-    "id": 65,
-    "type": "mcq",
-    "question_en": "Dilmun has commonly been identified with",
-    "question_ta": "தில்மன் என்ற பகுதி பொதுவாக அடையாளம் காணப்படும் இடம்",
-    "options": {
-      "A": { "en": "Afghanistan", "ta": "ஆப்கானிஸ்தான்" },
-      "B": { "en": "Island of Bahrain", "ta": "பக்ரைனின் தீவு" },
-      "C": { "en": "Khorasan", "ta": "கோரோசன்" },
-      "D": { "en": "Rajasthan", "ta": "ராஜஸ்தான்" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "தில்மன் என அடையாளம் காணப்படும் இடம் எது?",
-    "tts_en": "Dilmun is commonly identified with which place?"
-  },
-  {
-    "id": 66,
-    "type": "mcq",
-    "question_en": "Who coined the term 'Lok Pal'?",
-    "question_ta": "'லோக் பால்' எனும் சொல்லை முதன்முதலில் உருவாக்கியவர் யார்?",
-    "options": {
-      "A": { "en": "Laxmi Mall Singhvi", "ta": "லெஷ்மி மால் சிங்வி" },
-      "B": { "en": "Gandhi", "ta": "காந்தி" },
-      "C": { "en": "Jawaharlal Nehru", "ta": "ஜவஹர்லால் நேரு" },
-      "D": { "en": "Pylee", "ta": "பைலி" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "லோக் பால் சொல்லை உருவாக்கியவர் யார்?",
-    "tts_en": "Who coined the term Lok Pal?"
-  },
-  {
-    "id": 67,
-    "type": "mcq",
-    "question_en": "According to which article is free and compulsory education for children up to 14 years provided?",
-    "question_ta": "14 வயதுக்குட்பட்ட குழந்தைகளுக்கு இலவச கட்டாயக் கல்வி வழங்கும் ஷரத்து எது?",
-    "options": {
-      "A": { "en": "Article 25", "ta": "ஷரத்து 25" },
-      "B": { "en": "Article 14", "ta": "ஷரத்து 14" },
-      "C": { "en": "Article 40", "ta": "ஷரத்து 40" },
-      "D": { "en": "Article 45", "ta": "ஷரத்து 45" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "14 வயதுக்குட்பட்ட குழந்தைகளுக்கு கல்வி வழங்கும் அரசியலமைப்பு ஷரத்து எது?",
-    "tts_en": "Which article provides free and compulsory education up to age 14?"
-  },
-  {
-    "id": 68,
-    "type": "mcq",
-    "question_en": "Which part of Indian Constitution contains Fundamental Rights?",
-    "question_ta": "இந்திய அரசியலமைப்பின் எந்தப் பகுதியில் அடிப்படை உரிமைகள் உள்ளன?",
-    "options": {
-      "A": { "en": "Part I", "ta": "பகுதி I" },
-      "B": { "en": "Part II", "ta": "பகுதி II" },
-      "C": { "en": "Part III", "ta": "பகுதி III" },
-      "D": { "en": "Part IV", "ta": "பகுதி IV" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "அடிப்படை உரிமைகள் அரசியலமைப்பின் எந்தப் பகுதியில் உள்ளன?",
-    "tts_en": "Which part of the Indian Constitution contains Fundamental Rights?"
-  },
-  {
-    "id": 69,
-    "type": "mcq",
-    "question_en": "It took _____ to draft and enact the Indian Constitution.",
-    "question_ta": "இந்திய அரசியலமைப்பு இயற்றப்பட எடுத்துக் கொள்ளப்பட்ட காலம்",
-    "options": {
-      "A": { "en": "2 years, 11 months, 17 days", "ta": "2 ஆண்டுகள், 11 மாதங்கள், 17 நாட்கள்" },
-      "B": { "en": "2 years, 9 months, 15 days", "ta": "2 ஆண்டுகள், 9 மாதங்கள், 15 நாட்கள்" },
-      "C": { "en": "2 years, 8 months, 10 days", "ta": "2 ஆண்டுகள், 8 மாதங்கள், 10 நாட்கள்" },
-      "D": { "en": "2 years, 7 months, 8 days", "ta": "2 ஆண்டுகள், 7 மாதங்கள், 8 நாட்கள்" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "இந்திய அரசியலமைப்பு உருவாக்க எவ்வளவு காலம் ஆனது?",
-    "tts_en": "How long did it take to draft and enact the Indian Constitution?"
-  },
-  {
-    "id": 70,
-    "type": "statement",
-    "question_en": "What knowledge can a farmer gain from Farmers' Field School?",
-    "question_ta": "விவசாயிகள் களப் பள்ளி மூலம் ஒரு விவசாயி பெறும் அறிவு எது?",
-    "statements": [
-      "(a) Methods and practices for soil, fertilizer and crop management",
-      "(b) How to get bank loans",
-      "(c) Understand deficiency symptoms of soil nutrients"
-    ],
-    "options": {
-      "A": "Only (a)",
-      "B": "Only (b)",
-      "C": "Only (c)",
-      "D": "Both (a) and (c)"
-    },
-    "marked_answer": "D",
-    "tts_ta": "விவசாயிகள் களப் பள்ளி மூலம் கிடைக்கும் அறிவு எது?",
-    "tts_en": "What can a farmer gain from Farmers' Field School?"
-  },
-  {
-    "id": 71,
-    "type": "mcq",
-    "question_en": "In which year did all tax revenues of the Centre become shareable between Centre and States?",
-    "question_ta": "எந்த ஆண்டில் அனைத்து வரி வருவாயும் மையம் மற்றும் மாநிலங்களிடையே பகிரக்கூடியதாகியது?",
-    "options": {
-      "A": { "en": "2000 AD", "ta": "2000 AD" },
-      "B": { "en": "2003 AD", "ta": "2003 AD" },
-      "C": { "en": "2007 AD", "ta": "2007 AD" },
-      "D": { "en": "1998 AD", "ta": "1998 AD" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "அனைத்து வரி வருவாயும் பகிரக்கூடியதாக மாறிய ஆண்டு எது?",
-    "tts_en": "In which year did all central tax revenues become shareable with states?"
-  },
-  {
-    "id": 72,
-    "type": "mcq",
-    "question_en": "Tenth Five Year Plan period was",
-    "question_ta": "பத்தாவது ஐந்தாண்டு திட்டக் காலம்",
-    "options": {
-      "A": { "en": "1992-1997", "ta": "1992-1997" },
-      "B": { "en": "2002-2007", "ta": "2002-2007" },
-      "C": { "en": "2007-2012", "ta": "2007-2012" },
-      "D": { "en": "1997-2002", "ta": "1997-2002" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "பத்தாவது ஐந்தாண்டு திட்டக் காலம் எது?",
-    "tts_en": "What was the Tenth Five Year Plan period?"
-  },
-  {
-    "id": 73,
-    "type": "mcq",
-    "question_en": "In March 1947, Mountbatten replaced _____ as Viceroy of India.",
-    "question_ta": "1947 மார்ச்-ல் மவுண்ட்பேட்டன் யாருக்கு மாற்றாக வைசிராயாகப் பொறுப்பேற்றார்?",
-    "options": {
-      "A": { "en": "Irwin", "ta": "இர்வின்" },
-      "B": { "en": "Attlee", "ta": "அட்லி" },
-      "C": { "en": "Wavell", "ta": "வேவல்" },
-      "D": { "en": "Cripps", "ta": "கிரிப்ஸ்" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "மவுண்ட்பேட்டன் யாருக்கு மாற்றாக வைசிராயாகப் பொறுப்பேற்றார்?",
-    "tts_en": "Mountbatten replaced which Viceroy in March 1947?"
-  },
-  {
-    "id": 74,
-    "type": "mcq",
-    "question_en": "What event was mainly responsible for Nehru to participate in active/extreme politics?",
-    "question_ta": "நேரு தீவிர அரசியலில் ஈடுபட காரணமான முக்கிய நிகழ்ச்சி எது?",
-    "options": {
-      "A": { "en": "Chauri Chaura incident", "ta": "சௌரி-சௌரா நிகழ்ச்சி" },
-      "B": { "en": "Swadeshi movement", "ta": "சுதேசி இயக்கம்" },
-      "C": { "en": "Non-Co-operation movement", "ta": "ஒத்துழையாமை இயக்கம்" },
-      "D": { "en": "Jallianwala Bagh tragedy", "ta": "ஜாலியன் வாலாபாக் துயரம்" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "நேரு தீவிர அரசியலில் ஈடுபட காரணமான நிகழ்வு எது?",
-    "tts_en": "Which event mainly influenced Nehru to enter active politics?"
-  },
-  {
-    "id": 75,
-    "type": "mcq",
-    "question_en": "Which one was welcomed by the moderates as Magna Carta of India?",
-    "question_ta": "இந்தியாவின் மாக்ன கார்ட்டா என மிதவாதிகளால் வரவேற்கப்பட்டது எது?",
-    "options": {
-      "A": { "en": "August Declaration, 1917", "ta": "ஆகஸ்ட் பிரகடனம், 1917" },
-      "B": { "en": "Indian Councils Act, 1909", "ta": "இந்திய கவுன்சில் சட்டம், 1909" },
-      "C": { "en": "Government of India Act, 1919", "ta": "இந்திய அரசாங்க சட்டம், 1919" },
-      "D": { "en": "Government of India Act, 1935", "ta": "இந்திய அரசாங்கச் சட்டம், 1935" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "இந்தியாவின் மாக்ன கார்ட்டா என வரவேற்கப்பட்டது எது?",
-    "tts_en": "Which was welcomed as the Magna Carta of India?"
-  },
-  {
-    "id": 76,
-    "type": "statement",
-    "question_en": "Give the correct chronological order:",
-    "question_ta": "சரியான கால வரிசையை தருக:",
-    "statements": [
-      "I. Revolt of Mangal Pandey",
-      "II. Vellore Mutiny",
-      "III. Defeat of Jhansi Rani",
-      "IV. Mutiny at Meerut"
-    ],
-    "options": {
-      "A": "IV, I, II, III",
-      "B": "II, IV, I, III",
-      "C": "I, IV, III, II",
-      "D": "II, I, IV, III"
-    },
-    "marked_answer": "D",
-    "tts_ta": "நிகழ்வுகளின் சரியான கால வரிசையைத் தேர்வு செய்க.",
-    "tts_en": "Arrange the events in correct chronological order."
-  },
-  {
-    "id": 77,
-    "type": "mcq",
-    "question_en": "The war of Noses took place during the reign of",
-    "question_ta": "மூக்கறுப்பு போர் யாருடைய ஆட்சி காலத்தில் நடைபெற்றது?",
-    "options": {
-      "A": { "en": "Sevappa Nayak", "ta": "சேவப்ப நாயக்கர்" },
-      "B": { "en": "Thirumalai Nayak", "ta": "திருமலை நாயக்கர்" },
-      "C": { "en": "Chokkanatha Nayak", "ta": "சொக்கநாத நாயக்கர்" },
-      "D": { "en": "Rani Mangammal", "ta": "ராணிமங்கம்மாள்" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "மூக்கறுப்பு போர் யாருடைய ஆட்சியில் நடந்தது?",
-    "tts_en": "During whose reign did the War of Noses take place?"
-  },
-  {
-    "id": 78,
-    "type": "mcq",
-    "question_en": "Who became the Chief Minister of Madras in the first ministry from 1937 to 1939?",
-    "question_ta": "1937 முதல் 1939 வரை மெட்ராஸின் முதல் அமைச்சரவையின் முதலமைச்சர் யார்?",
-    "options": {
-      "A": { "en": "C. Rajaji", "ta": "சி. ராஜாஜி" },
-      "B": { "en": "S. Srinivasa", "ta": "எஸ். சீனிவாசா" },
-      "C": { "en": "P. Subbarayan", "ta": "பி. சுப்பராயன்" },
-      "D": { "en": "P.S. Kumaraswami Raja", "ta": "பி.எஸ். குமாரசாமி ராஜா" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "1937-ல் மெட்ராஸ் மாகாண முதலமைச்சராகப் பொறுப்பேற்றவர் யார்?",
-    "tts_en": "Who became Chief Minister of Madras in 1937?"
-  },
-  {
-    "id": 79,
-    "type": "mcq",
-    "question_en": "Periyar was imprisoned by which Govt. for Vaikom Satyagraha in 1924?",
-    "question_ta": "1924 வைக்கம் சத்யாகிரகத்திற்காக பெரியாரை கைது செய்த அரசு எது?",
-    "options": {
-      "A": { "en": "Hyderabad Nizam Govt.", "ta": "ஹைதராபாத் நிஜாம் அரசு" },
-      "B": { "en": "Mysore Govt.", "ta": "மைசூர் அரசு" },
-      "C": { "en": "Travancore Govt.", "ta": "திருவாங்கூர் அரசு" },
-      "D": { "en": "Mangalore Govt.", "ta": "மங்களூர் அரசு" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "வைக்கம் சத்யாகிரகத்தில் பெரியாரை சிறைப்படுத்திய அரசு எது?",
-    "tts_en": "Which government imprisoned Periyar during the Vaikom Satyagraha?"
-  },
-  {
-    "id": 80,
-    "type": "mcq",
-    "question_en": "The ryotwari system of revenue collection was an innovation of",
-    "question_ta": "ராயத்வாரி வரிவசூல் முறையை புகுத்தியவர்",
-    "options": {
-      "A": { "en": "Sir Thomas Munro", "ta": "சர் தாமஸ் மன்ரோ" },
-      "B": { "en": "Wellesley", "ta": "வெல்லெஸ்லி" },
-      "C": { "en": "Lord Curzon", "ta": "பிரபு கர்சன்" },
-      "D": { "en": "William Bentinck", "ta": "வில்லியம் பென்டிங்" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "ராயத்வாரி முறையை அறிமுகப்படுத்தியவர் யார்?",
-    "tts_en": "The ryotwari system was introduced by whom?"
-  },
-  {
-    "id": 81,
-    "type": "mcq",
-    "question_en": "Which councils assisted the Sangam rulers?",
-    "question_ta": "சங்க கால மன்னர்களுக்கு உதவிய அவைகள் யாவை?",
-    "options": {
-      "A": { "en": "Sabha and Samithi", "ta": "சபா மற்றும் சமிதி" },
-      "B": { "en": "Aimperum Kuzhu and Enperayam", "ta": "ஐம்பெருங்குழு மற்றும் எண்பேராயம்" },
-      "C": { "en": "Ashtadiggajas and Ashtapradhans", "ta": "அஷ்டதிக்கஜங்கள் மற்றும் அஷ்டபிரதான்" },
-      "D": { "en": "Ur and Mantram", "ta": "ஊர் மற்றும் மன்றம்" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "சங்க கால மன்னர்களுக்கு உதவிய அவைகள் எவை?",
-    "tts_en": "Which councils assisted the Sangam rulers?"
-  },
-  {
-    "id": 82,
-    "type": "mcq",
-    "question_en": "The garland of the Cheras was",
-    "question_ta": "சேரர்களின் அடையாள மாலை",
-    "options": {
-      "A": { "en": "Fig flower", "ta": "அத்திப்பூ" },
-      "B": { "en": "Palmyra flower", "ta": "பனம்பூ" },
-      "C": { "en": "Margosa flower", "ta": "வேப்பம்பூ" },
-      "D": { "en": "Leucas flower", "ta": "தும்பைப்பூ" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "சேரர்களின் அடையாள மாலை எது?",
-    "tts_en": "What was the garland of the Cheras?"
-  },
-  {
-    "id": 83,
-    "type": "mcq",
-    "question_en": "During the Sangam age, in which place were Roman coins found/minted?",
-    "question_ta": "சங்க காலத்தில் ரோமானிய நாணயங்கள் கண்டுபிடிக்கப்பட்ட இடம் எது?",
-    "options": {
-      "A": { "en": "Adichanallur", "ta": "ஆதிச்சநல்லூர்" },
-      "B": { "en": "Arikamedu", "ta": "அரிக்கமேடு" },
-      "C": { "en": "Korkai", "ta": "கொற்கை" },
-      "D": { "en": "Puhar", "ta": "புகார்" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "சங்க காலத்தில் ரோமானிய நாணயங்கள் கிடைத்த இடம் எது?",
-    "tts_en": "Where were Roman coins found during the Sangam age?"
-  },
-  {
-    "id": 84,
-    "type": "mcq",
-    "question_en": "Where was the Dravida Sangha of Deccan founded in 470 A.D.?",
-    "question_ta": "கி.பி. 470-ல் தக்காண திராவிட சங்கம் எங்கு நிறுவப்பட்டது?",
-    "options": {
-      "A": { "en": "Kanchipuram", "ta": "காஞ்சிபுரம்" },
-      "B": { "en": "Brahmagiri", "ta": "பிரம்ம கிரி" },
-      "C": { "en": "Mysore", "ta": "மைசூர்" },
-      "D": { "en": "Madurai", "ta": "மதுரை" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "தக்காண திராவிட சங்கம் எங்கு நிறுவப்பட்டது?",
-    "tts_en": "Where was the Dravida Sangha of Deccan founded in 470 AD?"
-  },
-  {
-    "id": 85,
-    "type": "mcq",
-    "question_en": "Theppakkadu is famous for",
-    "question_ta": "தெப்பக்காடு எதற்கு புகழ்பெற்றது?",
-    "options": {
-      "A": { "en": "Deer camp", "ta": "மான்கள் முகாம்" },
-      "B": { "en": "Elephant camp", "ta": "யானைகள் முகாம்" },
-      "C": { "en": "Tiger camp", "ta": "புலிகள் முகாம்" },
-      "D": { "en": "Wild Dog camp", "ta": "காட்டு நாய்கள் முகாம்" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "தெப்பக்காடு எதற்குப் புகழ்பெற்றது?",
-    "tts_en": "Theppakkadu is famous for what?"
-  },
-  {
-    "id": 86,
-    "type": "mcq",
-    "question_en": "In ASI (2011-12), which state occupied first position in registered manufacturing industries?",
-    "question_ta": "வருடாந்திர தொழில் அறிக்கை 2011-12 படி பதிவு செய்யப்பட்ட தொழிற்சாலைகளில் முதலிடம் பிடித்த மாநிலம் எது?",
-    "options": {
-      "A": { "en": "Maharashtra", "ta": "மகாராஷ்டிரா" },
-      "B": { "en": "West Bengal", "ta": "மேற்கு வங்கம்" },
-      "C": { "en": "Karnataka", "ta": "கர்நாடகா" },
-      "D": { "en": "Tamil Nadu", "ta": "தமிழ் நாடு" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "பதிவு செய்யப்பட்ட தொழிற்சாலைகளில் முதலிடம் வகித்த மாநிலம் எது?",
-    "tts_en": "Which state ranked first in registered manufacturing units in ASI 2011-12?"
-  },
-  {
-    "id": 87,
-    "type": "mcq",
-    "question_en": "In 2012-13, Tamil Nadu's share in all-India cement production was",
-    "question_ta": "2012-13 ஆம் ஆண்டில் இந்திய சிமெண்ட் உற்பத்தியில் தமிழ்நாட்டின் பங்கு",
-    "options": {
-      "A": { "en": "10.00 percent", "ta": "10 சதவிகிதம்" },
-      "B": { "en": "15.00 percent", "ta": "15 சதவிகிதம்" },
-      "C": { "en": "11.00 percent", "ta": "11 சதவிகிதம்" },
-      "D": { "en": "09.00 percent", "ta": "9 சதவிகிதம்" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "இந்திய சிமெண்ட் உற்பத்தியில் தமிழ்நாட்டின் பங்கு எவ்வளவு?",
-    "tts_en": "What was Tamil Nadu's share in all-India cement production in 2012-13?"
-  },
-  {
-    "id": 88,
-    "type": "mcq",
-    "question_en": "Density of population is measured as",
-    "question_ta": "மக்கள் தொகை அடர்த்தி என்பது",
-    "options": {
-      "A": { "en": "Land area / Total population", "ta": "நிலத்தின் அளவு / மக்கள் தொகை" },
-      "B": { "en": "Land area / Employment", "ta": "நிலத்தின் அளவு / வேலை வாய்ப்பு" },
-      "C": { "en": "Total Population / Land area of the region", "ta": "மக்கள் தொகை / குறிப்பிட்ட நில அளவு" },
-      "D": { "en": "Total Population / Employment", "ta": "மக்கள் தொகை / வேலை வாய்ப்பு" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "மக்கள் தொகை அடர்த்தி எவ்வாறு கணக்கிடப்படுகிறது?",
-    "tts_en": "How is population density measured?"
-  },
-  {
-    "id": 89,
-    "type": "mcq",
-    "question_en": "What is the 8th term of a G.P. whose 6th term is 972 and common ratio is 3?",
-    "question_ta": "6-வது உறுப்பு 972 மற்றும் பொது விகிதம் 3 கொண்ட G.P.-ன் 8-வது உறுப்பு என்ன?",
-    "options": {
-      "A": { "en": "2916", "ta": "2916" },
-      "B": { "en": "3888", "ta": "3888" },
-      "C": { "en": "5832", "ta": "5832" },
-      "D": { "en": "8748", "ta": "8748" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "பெருக்குத் தொடர்வரிசையின் 8-வது உறுப்பைக் காண்க.",
-    "tts_en": "Find the 8th term of the geometric progression."
-  },
-  {
-    "id": 90,
-    "type": "mcq",
-    "question_en": "Find the missing number in 2^2, 3^2, 5^2, 7^2, ____, 13^2",
-    "question_ta": "தொடர் வரிசையில் விடுபட்ட எண்ணைக் காண்க: 2^2, 3^2, 5^2, 7^2, ____, 13^2",
-    "options": {
-      "A": { "en": "9^2", "ta": "9^2" },
-      "B": { "en": "10^2", "ta": "10^2" },
-      "C": { "en": "11^2", "ta": "11^2" },
-      "D": { "en": "84", "ta": "84" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "தொடரில் விடுபட்ட எண்ணைக் காண்க.",
-    "tts_en": "Find the missing number in the sequence."
-  },
-  {
-    "id": 91,
-    "type": "mcq",
-    "question_en": "If CLASSIC is written as XOZHHRX, then CHILD is written as",
-    "question_ta": "CLASSIC என்பது XOZHHRX எனில் CHILD எவ்வாறு எழுதப்படும்?",
-    "options": {
-      "A": { "en": "XSROW", "ta": "XSROW" },
-      "B": { "en": "XSROV", "ta": "XSROV" },
-      "C": { "en": "XSROU", "ta": "XSROU" },
-      "D": { "en": "SXROW", "ta": "SXROW" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "CLASSIC என்பது XOZHHRX எனில் CHILD என்பது எது?",
-    "tts_en": "If CLASSIC is coded as XOZHHRX, what is CHILD?"
-  },
-  {
-    "id": 92,
-    "type": "mcq",
-    "question_en": "If total surface area of a cube is 486 cm^2, find lateral surface area and volume respectively.",
-    "question_ta": "கனச்சதுரத்தின் மொத்தப் புறப்பரப்பு 486 செ.மீ^2 எனில் பக்கப் பரப்பும் கன அளவும் முறையே",
-    "options": {
-      "A": { "en": "729 cm^2, 324 cm^3", "ta": "729 செ.மீ^2, 324 செ.மீ^3" },
-      "B": { "en": "324 cm^3, 729 cm^2", "ta": "324 செ.மீ^3, 729 செ.மீ^2" },
-      "C": { "en": "324 cm^2, 729 cm^3", "ta": "324 செ.மீ^2, 729 செ.மீ^3" },
-      "D": { "en": "729 cm^3, 324 cm^2", "ta": "729 செ.மீ^3, 324 செ.மீ^2" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "கனச்சதுரத்தின் பக்கப் பரப்பையும் கன அளவையும் காண்க.",
-    "tts_en": "Find the lateral surface area and volume of the cube."
-  },
-  {
-    "id": 93,
-    "type": "mcq",
-    "question_en": "Ratio of radii of two spheres is 4:7, then ratio of their volumes is",
-    "question_ta": "இரு கோளங்களின் ஆரங்களின் விகிதம் 4:7 எனில் கன அளவுகளின் விகிதம்",
-    "options": {
-      "A": { "en": "4:7", "ta": "4:7" },
-      "B": { "en": "64:49", "ta": "64:49" },
-      "C": { "en": "16:49", "ta": "16:49" },
-      "D": { "en": "64:343", "ta": "64:343" }
-    },
-    "marked_answer": "D",
-    "tts_ta": "இரு கோளங்களின் கன அளவுகளின் விகிதத்தைக் காண்க.",
-    "tts_en": "Find the ratio of the volumes of the two spheres."
-  },
-  {
-    "id": 94,
-    "type": "mcq",
-    "question_en": "Compound interest amounts to Rs. 800 in 3 yrs and Rs. 840 in 4 yrs. Rate of interest per annum?",
-    "question_ta": "கூட்டு வட்டியில் 3 ஆண்டில் ரூ. 800, 4 ஆண்டில் ரூ. 840 எனில் ஆண்டு வட்டி வீதம்?",
-    "options": {
-      "A": { "en": "2 1/2%", "ta": "2 1/2%" },
-      "B": { "en": "4%", "ta": "4%" },
-      "C": { "en": "5%", "ta": "5%" },
-      "D": { "en": "6 2/3%", "ta": "6 2/3%" }
-    },
-    "marked_answer": "C",
-    "tts_ta": "ஆண்டு கூட்டு வட்டி வீதத்தைக் காண்க.",
-    "tts_en": "Find the annual rate of compound interest."
-  },
-  {
-    "id": 95,
-    "type": "mcq",
-    "question_en": "Find principal if difference between CI and SI at 15% for 3 years is Rs. 1134.",
-    "question_ta": "15% வட்டியில் 3 ஆண்டுகளுக்கு CI மற்றும் SI வித்தியாசம் 1134 எனில் அசல் எவ்வளவு?",
-    "options": {
-      "A": { "en": "12,000", "ta": "12,000" },
-      "B": { "en": "16,000", "ta": "16,000" },
-      "C": { "en": "8,000", "ta": "8,000" },
-      "D": { "en": "6,000", "ta": "6,000" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "கொடுக்கப்பட்ட விவரங்களிலிருந்து அசலைக் காண்க.",
-    "tts_en": "Find the principal amount."
-  },
-  {
-    "id": 96,
-    "type": "mcq",
-    "question_en": "What will be the duplicate ratio of 2:7?",
-    "question_ta": "2:7-ன் இருபடி விகிதம் என்னவாக இருக்கும்?",
-    "options": {
-      "A": { "en": "4:49", "ta": "4:49" },
-      "B": { "en": "49:4", "ta": "49:4" },
-      "C": { "en": "4:14", "ta": "4:14" },
-      "D": { "en": "8:343", "ta": "8:343" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "2:7-ன் இருபடி விகிதம் எது?",
-    "tts_en": "What is the duplicate ratio of 2:7?"
-  },
-  {
-    "id": 97,
-    "type": "mcq",
-    "question_en": "HCF and LCM are 2 and 154. Difference is 8. Find the sum of the two numbers.",
-    "question_ta": "மீ.பொ.கா 2, மீ.சி.ம 154, வேறுபாடு 8 எனில் இரு எண்களின் கூடுதல் என்ன?",
-    "options": {
-      "A": { "en": "36", "ta": "36" },
-      "B": { "en": "26", "ta": "26" },
-      "C": { "en": "56", "ta": "56" },
-      "D": { "en": "46", "ta": "46" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "இரு எண்களின் கூடுதலைக் காண்க.",
-    "tts_en": "Find the sum of the two numbers."
-  },
-  {
-    "id": 98,
-    "type": "mcq",
-    "question_en": "Multiply (a^3 + b^3)/(a^2 + 2ab + b^2) by (a^2 - b^2)/(a - b)",
-    "question_ta": "(a^3 + b^3)/(a^2 + 2ab + b^2) ஐ (a^2 - b^2)/(a - b) ஆல் பெருக்கக் கிடைப்பது",
-    "options": {
-      "A": { "en": "a^2 - ab + b^2", "ta": "a^2 - ab + b^2" },
-      "B": { "en": "a^3 + b^3", "ta": "a^3 + b^3" },
-      "C": { "en": "a^2 + ab + b^2", "ta": "a^2 + ab + b^2" },
-      "D": { "en": "a^3 - b^3", "ta": "a^3 - b^3" }
-    },
-    "marked_answer": "A",
-    "tts_ta": "இயற்கணிதக் கோவைகளைப் பெருக்கிக் கிடைக்கும் விடை எது?",
-    "tts_en": "Simplify the algebraic product."
-  },
-  {
-    "id": 99,
-    "type": "mcq",
-    "question_en": "By selling 5 articles, a man gains the CP of 1 article. Gain percentage is",
-    "question_ta": "5 பொருட்களை விற்பதால் 1 பொருளின் அடக்க விலை இலாபம் எனில் இலாப சதவீதம்",
-    "options": {
-      "A": { "en": "25%", "ta": "25%" },
-      "B": { "en": "20%", "ta": "20%" },
-      "C": { "en": "50%", "ta": "50%" },
-      "D": { "en": "5%", "ta": "5%" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "இலாப சதவீதத்தைக் காண்க.",
-    "tts_en": "Find the gain percentage."
-  },
-  {
-    "id": 100,
-    "type": "mcq",
-    "question_en": "The sum of a number and its reciprocal is 65/8, then the number is",
-    "question_ta": "ஒரு எண் மற்றும் அதன் தலைகீழியின் கூடுதல் 65/8 எனில் அந்த எண் யாது?",
-    "options": {
-      "A": { "en": "6", "ta": "6" },
-      "B": { "en": "8", "ta": "8" },
-      "C": { "en": "9", "ta": "9" },
-      "D": { "en": "65", "ta": "65" }
-    },
-    "marked_answer": "B",
-    "tts_ta": "அந்த எண்ணைக் காண்க.",
-    "tts_en": "Find the number."
-  }
-]
+{
+  "title": "தமிழ் மொழி மற்றும் இலக்கியம் (2020)",
+  "question_booklet_code": "AAA",
+  "reference": "ARTL/2020",
+  "total_questions_in_paper": 200,
+  "questions_included": 200,
+  "note": "Answer fields are set to null because checkmarks in the scanned PDF may reflect user markings rather than an official answer key.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "தற்சமம் என்பது எதனைக் குறிக்கும்?",
+      "options": {
+        "A": "வடமொழிக்கேயுரிய சிறப்பெழுத்தைக் குறிப்பது",
+        "B": "தமிழுக்கேயுரிய சிறப்பெழுத்தைக் குறிப்பது",
+        "C": "வடமொழிக்கும் தமிழுக்கும் உரிய பொது எழுத்தைக் குறிப்பது",
+        "D": "பிறமொழிகளைக் குறிப்பது"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 2,
+      "question": "திராவிட மொழிகளுள் அதிக மக்களால் பேசப்படும் மொழி",
+      "options": {
+        "A": "தமிழ்",
+        "B": "கன்னடம்",
+        "C": "தெலுங்கு",
+        "D": "மலையாளம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 3,
+      "question": "குவி மொழியும் திராவிட மொழிக் குடும்பத்தைச் சேர்ந்தது என்று அறிவித்தவர் யார்?",
+      "options": {
+        "A": "பிட்ஜெரால்டு",
+        "B": "கால்டுவெல்",
+        "C": "ஜூல்ஸ் பிளாக்",
+        "D": "எமனோ"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 4,
+      "question": "பொருத்துக:",
+      "options": {
+        "A": "(a) 4, (b) 1, (c) 2, (d) 3",
+        "B": "(a) 2, (b) 3, (c) 4, (d) 1",
+        "C": "(a) 3, (b) 4, (c) 2, (d) 1",
+        "D": "(a) 3, (b) 4, (c) 1, (d) 2"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "(a) என்னாண்ட (என்னிடம்)",
+          "right": "1. மத்திய கிளை மொழி"
+        },
+        {
+          "left": "(b) மல்லாட்டை (மணிலா)",
+          "right": "2. தெற்குக் கிளை மொழி"
+        },
+        {
+          "left": "(c) பட்டி (நாய்)",
+          "right": "3. மேற்குக் கிளை மொழி"
+        },
+        {
+          "left": "(d) ஏனுங்க (விளி)",
+          "right": "4. வடக்குக் கிளை மொழி"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 5,
+      "question": "தென்னிந்திய மொழிகளை 'திராவிடி' என்ற பெயரால் அழைத்தவர்",
+      "options": {
+        "A": "பேராசிரியர் பாபு இராஜேந்திரலால்",
+        "B": "டாக்டர். கால்டுவெல்",
+        "C": "பேராசிரியர் பிரான்சிஸ் ஒயிட் எல்லீஸ்",
+        "D": "பேராசிரியர் ஜுல்ஸ் பிளாக்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 6,
+      "question": "துளு மொழிக்கு இலக்கணம் எழுதியவர் யார்?",
+      "options": {
+        "A": "மாமன்னர். A",
+        "B": "A.C. பர்னல்",
+        "C": "R.A. கோல்",
+        "D": "J. பிரிகல்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 7,
+      "question": "“செந்தமிழ் ஆகித் திரியாதியார்க்கும் தம்பொருள் விளக்குந் தன்மை உடையது”",
+      "options": {
+        "A": "இயற்சொல்",
+        "B": "திரிசொல்",
+        "C": "திசைச்சொல்",
+        "D": "வடசொல்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 8,
+      "question": "கால்டுவெல் திராவிட மொழிகளை எவ்வாறு பகுத்து விளக்குகிறார்?",
+      "options": {
+        "A": "வளர்ந்த மற்றும் வளராத மொழிகள்",
+        "B": "திருந்திய மற்றும் திருந்தா மொழிகள்",
+        "C": "கலப்பு மற்றும் கலப்பல்லாத மொழிகள்",
+        "D": "கட்டு மற்றும் கட்டற்ற மொழிகள்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 9,
+      "question": "'திராவிட மொழிகளின் அடிச்சொல் அகராதி'யைத் தயாரித்தவர்கள்",
+      "options": {
+        "A": "வில்லியம் ஜோன்ஸ், பாப்",
+        "B": "ராஸ்க், கிரிம்",
+        "C": "கால்டுவெல், வில்லியம் கேரி",
+        "D": "பரோ, எமனோ"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 10,
+      "question": "பஞ்சாபி மொழியை எழுத எந்த வகை எழுத்துக்கள் பயன்படுகின்றன?",
+      "options": {
+        "A": "தேவநாகரி",
+        "B": "சரதா",
+        "C": "குர்முகி",
+        "D": "வட்டெழுத்து"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 11,
+      "question": "'தொன்மைத் தமிழ் எழுத்து' என்று கூறப்படுவது",
+      "options": {
+        "A": "வட்டெழுத்து",
+        "B": "தமிழி",
+        "C": "நாகரி",
+        "D": "கிரந்தம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 12,
+      "question": "“பேச்சுமொழி ஓடும் ஆறுபோன்றது என்றும் எழுத்து மொழி அந்த ஆற்றில் மிதக்கும் பனிக்கட்டி போன்றது” என்றும் கூறியவர் யார்?",
+      "options": {
+        "A": "மாக்ஸ் முல்லர்",
+        "B": "வெண்ட்ரியே",
+        "C": "டாலிராண்ட்",
+        "D": "பிரீல்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 13,
+      "question": "கொடைப் பொருளைத் தரும் வேற்றுமை",
+      "options": {
+        "A": "ஐந்தாம் வேற்றுமை",
+        "B": "நான்காம் வேற்றுமை",
+        "C": "மூன்றாம் வேற்றுமை",
+        "D": "எட்டாம் வேற்றுமை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 14,
+      "question": "பெயர்ச்சொல்லின் இறுதியில் வந்து அதன் பொருளை வேறுபடுத்திக் காட்டுவன",
+      "options": {
+        "A": "உவம உருபுகள்",
+        "B": "வேற்றுமை உருபுகள்",
+        "C": "பெயரெச்சங்கள்",
+        "D": "வினையெச்சங்கள்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 15,
+      "question": "செயப்படுபொருள் வேற்றுமையென அழைக்கப்படுவது",
+      "options": {
+        "A": "மூன்றாம் வேற்றுமையே",
+        "B": "ஐந்தாம் வேற்றுமையே",
+        "C": "இரண்டாம் வேற்றுமையே",
+        "D": "எட்டாம் வேற்றுமையே"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 16,
+      "question": "கரியன் என்ற பெயர்ச் சொல்லின் வகையினை அறிக",
+      "options": {
+        "A": "சினைப்பெயர்",
+        "B": "பொருட்பெயர்",
+        "C": "பண்புப்பெயர்",
+        "D": "தொழிற்பெயர்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 17,
+      "question": "தமிழ்ச் சொற்களின் பாகுபாடு",
+      "options": {
+        "A": "மூன்று",
+        "B": "நான்கு",
+        "C": "ஐந்து",
+        "D": "எட்டு"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 18,
+      "question": "ஐம்பால், மூவிடங்கட்கும் பொதுவாக வருதலைக் குறிப்பிட்டவர், பெயரும் நூலும்",
+      "options": {
+        "A": "அகத்தியர், அகத்தியம்",
+        "B": "தொல்காப்பியர், தொல்காப்பியம்",
+        "C": "பாணினி, அஸ்டாத்தியாயி",
+        "D": "பவணந்தி முனிவர், நன்னூல்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 19,
+      "question": "ஆய்தத்தை 'நடு ஆய்தம்' என்று அழைத்தவர் யார்?",
+      "options": {
+        "A": "புத்தமித்தரனார்",
+        "B": "தொல்காப்பியர்",
+        "C": "நன்னூலார்",
+        "D": "கால்டுவெல்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 20,
+      "question": "முதலெழுத்து எனத் தொல்காப்பியர் குறிப்பிடுவது",
+      "options": {
+        "A": "முதலில் உள்ள எழுத்து",
+        "B": "உயிரெழுத்தும் மெய்யெழுத்தும் சேர்த்து முப்பதும்",
+        "C": "மெய்யெழுத்தும் சார்பெழுத்தும்",
+        "D": "இவை எவற்றையும் குறிக்காது"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 21,
+      "question": "\"பிறவிப் பெருங்கடல் நீந்துவர் நீந்தார் இறைவன் அடிசேரா தார்\" - இக்குறட்பாவில் பயின்று வந்துள்ள அணி",
+      "options": {
+        "A": "இரட்டுற மொழிதல் அணி",
+        "B": "மடக்கணி",
+        "C": "நிரனிறை அணி",
+        "D": "ஏகதேச உருவக அணி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 22,
+      "question": "கீழ்க்கண்ட பாடலில் இடம் பெற்றுள்ள அணி: 'அங்கை மலரும் அடிதளிரும் கண்வண்டும் கொங்கை முகிழும் குழற்காரும் - தாங்கியதோர் மாதர்க் கொடி உளதாம் நண்பா'",
+      "options": {
+        "A": "உவமை அணி",
+        "B": "தன்மையணி",
+        "C": "உருவக அணி",
+        "D": "தற்குறிப்பேற்ற அணி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 23,
+      "question": "“நெருநல் உளன்ஒருவன் இன்றில்லை என்னும் பெருமை உடைத்துஇவ் வுலகு” - இக்குறளில் இடம் பெற்றுள்ள பொருள்கோள்",
+      "options": {
+        "A": "பூட்டுவிற் பொருள்கோள்",
+        "B": "கொண்டுகூட்டுப் பொருள்கோள்",
+        "C": "தாப்பிசைப் பொருள்கோள்",
+        "D": "நிரல்நிறைப் பொருள்கோள்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 24,
+      "question": "வஞ்சப்புகழ்ச்சி அணி",
+      "options": {
+        "A": "பழிப்பினால் புகழ்ச்சி தோன்றல், புகழ்ச்சியால் பழிப்புத் தோன்றல், புகழ்ச்சியால் புகழ்ச்சி தோன்றல்",
+        "B": "பழிப்பினால் மகிழ்ச்சி தோன்றல், இகழ்ச்சி தோன்றல், புகழ்ச்சி தோன்றல்",
+        "C": "இகழ்ச்சியால் மகிழ்ச்சி தோன்றல், புகழ்ச்சி தோன்றல், இகழ்ச்சி தோன்றல்",
+        "D": "தளர்ச்சியால் இகழ்ச்சி தோன்றல், மகிழ்ச்சி குறைதல், இகழ்ச்சி மறைதல்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 25,
+      "question": "அகவலோசையை உடைய 'பா' எது?",
+      "options": {
+        "A": "வெண்பா",
+        "B": "கலிப்பா",
+        "C": "ஆசிரியப்பா",
+        "D": "வஞ்சிப்பா"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 26,
+      "question": "'எற்பாடு' என்பது",
+      "options": {
+        "A": "பகற்பொழுதின் பிற்பகுதி",
+        "B": "இரவுப்பொழுதின் முற்பகுதி",
+        "C": "பகற்பொழுதின் நடுப்பகுதி",
+        "D": "இரவுப்பொழுதின் பிற்பகுதி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 27,
+      "question": "அறத்தொடு நிற்றல் வரையறைகளுள் எது பொருத்தமானது? 1. தலைவி தோழிக்கும் தோழி செவிலிக்கும் செவிலி நற்றாய்க்கும் நற்றாய் தந்தை தன்னையர்க்கும் முறையே அறத்தொடு நிற்பர். 2. தலைவி தோழியிடம் அறத்தொடு நிற்குமாறு கூறினாலன்றித் தோழி தானாக அறத்தொடு நிற்றல் மரபு இல்லை. 3. அறத்தொடு நிற்றல் எட்டு வகைப்படும். 4. உடன்போக்குச் சூழலில் அறத்தொடு நிற்றல் நிகழும்.",
+      "options": {
+        "A": "1, 2 சரி 3, 4 தவறானவை",
+        "B": "1, 2, 4 சரி 3 தவறு",
+        "C": "1, 2, 3, 4",
+        "D": "1, 4 சரி 2, 3 தவறானவை"
+      },
+      "answer": null,
+      "type": "statement",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 28,
+      "question": "கீழ்க்காணும் பெரும் பொழுதுகளை, அவற்றுக்குரிய மாதங்களோடு பொருத்துக:",
+      "options": {
+        "A": "(a) 4, (b) 3, (c) 1, (d) 2",
+        "B": "(a) 3, (b) 2, (c) 1, (d) 4",
+        "C": "(a) 2, (b) 1, (c) 4, (d) 3",
+        "D": "(a) 2, (b) 4, (c) 3, (d) 1"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "(a) கார்காலம்",
+          "right": "1. மார்கழி, தை"
+        },
+        {
+          "left": "(b) முன்பனிக் காலம்",
+          "right": "2. ஆவணி, புரட்டாசி"
+        },
+        {
+          "left": "(c) முதுவேனிற் காலம்",
+          "right": "3. ஐப்பசி, கார்த்திகை"
+        },
+        {
+          "left": "(d) கூதிர் காலம்",
+          "right": "4. ஆனி, ஆடி"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 29,
+      "question": "நிலத்தையும் சிறுபொழுதையும் பொருத்துக:",
+      "options": {
+        "A": "(a) 2, (b) 4, (c) 1, (d) 3",
+        "B": "(a) 3, (b) 2, (c) 4, (d) 1",
+        "C": "(a) 4, (b) 3, (c) 2, (d) 1",
+        "D": "(a) 1, (b) 3, (c) 2, (d) 4"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "(a) குறிஞ்சி",
+          "right": "1. எற்பாடு"
+        },
+        {
+          "left": "(b) முல்லை",
+          "right": "2. யாமம்"
+        },
+        {
+          "left": "(c) நெய்தல்",
+          "right": "3. நண்பகல்"
+        },
+        {
+          "left": "(d) பாலை",
+          "right": "4. மாலை"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 30,
+      "question": "'மாராயம் பெற்ற நெடுமொழி' - என்பதன் பொருள்",
+      "options": {
+        "A": "பகைமேற்கொண்டு சென்று பெற்ற வெற்றி",
+        "B": "வேந்தனால் பெருஞ் சிறப்பு பெற்ற வேந்தன் தன்னைத்தானே புகழ்ந்து கூறும் மொழி",
+        "C": "பகைவரை ஒரு பொருளாகக் கருதாது படையைச் செலுத்திய பேராண்மைப் பகுதி",
+        "D": "விரைந்து வரும் நீர்ப்பெருக்கைத் தடுத்து நிற்கும் கல்லணை போல் எதிர்த்து வரும் வீரர்களைத்தான் ஒருவனாகி எதிர்த்து நிற்றல்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 31,
+      "question": "'உழபுல வஞ்சி' என்பது",
+      "options": {
+        "A": "பகைவர் நாட்டைத் தீயிடுவது",
+        "B": "பகைவர் நாட்டைக் கொள்ளையிடுவது",
+        "C": "வஞ்சி மன்னரைப் புலவர் புகழ்வது",
+        "D": "பகைவர் நாட்டை உழுது வித்திடுவது"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 32,
+      "question": "சரியானப் பொருத்தத்தைத் தேர்ந்தெடுத்து எழுதுக :",
+      "options": {
+        "A": "ஒரு வழித்தணத்தல் - களவொழுக்கப் பிரிவு",
+        "B": "சாக்காடு - உயிரோடு இருத்தல்",
+        "C": "இயற்கைப் புணர்ச்சி - செயற்கையாக நடப்பது",
+        "D": "உடன்போக்கு - திருமணம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 33,
+      "question": "கீழ்வருவனவற்றுள் எது தவறாகப் பொருந்துகிறது?",
+      "options": {
+        "A": "இலர் - மலர்",
+        "B": "நீர் - நாள்",
+        "C": "பேறு - காசு",
+        "D": "உலகு - நாள்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 34,
+      "question": "'நேமிநாதம்' நூலின் ஆசிரியர்?",
+      "options": {
+        "A": "மயிலைநாதர்",
+        "B": "குணவீர பண்டிதர்",
+        "C": "பண்டிதமணி கதிரேச செட்டியார்",
+        "D": "தொல்காப்பியர்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 35,
+      "question": "ஈற்றயலடி முச்சீரான் அமைந்து வரும் ஆசிரியப்பாவின் பெயர் என்ன?",
+      "options": {
+        "A": "இணைக்குறள் ஆசிரியப்பா",
+        "B": "நிலைமண்டில ஆசிரியப்பா",
+        "C": "நேரிசை ஆசிரியப்பா",
+        "D": "அடிமறிமண்டில ஆசிரியப்பா"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 36,
+      "question": "'சின்னூல்' என அழைக்கப்படும் நூலின் பெயர் யாது?",
+      "options": {
+        "A": "வீரசோழியம்",
+        "B": "இலக்கண விளக்கம்",
+        "C": "புறப்பொருள் வெண்பாமாலை",
+        "D": "நேமிநாதம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 37,
+      "question": "பெண்களின் மறப்பண்பினைச் சிறப்பித்துப் பாடும் துறை எது?",
+      "options": {
+        "A": "மூதின் முல்லை",
+        "B": "வல்லாண் முல்லை",
+        "C": "ஏறாண் முல்லை",
+        "D": "மற முல்லை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 38,
+      "question": "பொருத்துக:",
+      "options": {
+        "A": "(a) 1, (b) 2, (c) 3, (d) 4",
+        "B": "(a) 4, (b) 3, (c) 2, (d) 1",
+        "C": "(a) 1, (b) 3, (c) 4, (d) 2",
+        "D": "(a) 1, (b) 2, (c) 4, (d) 3"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "(a) ஆநிரை மீட்டல்",
+          "right": "1. கரந்தை"
+        },
+        {
+          "left": "(b) பிறர் நாட்டைக் கைப்பற்றுதல்",
+          "right": "2. வஞ்சி"
+        },
+        {
+          "left": "(c) மதில் காத்தல்",
+          "right": "3. நொச்சி"
+        },
+        {
+          "left": "(d) போரிடல்",
+          "right": "4. தும்பை"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 39,
+      "question": "'பாதாதிகேசமும், கேசாதி பாதமும்' என்ற இருவகைப் பிரபந்தங்களையும் பாடுவதற்கு ஏற்ற யாப்பு",
+      "options": {
+        "A": "கலித்தாழிசை",
+        "B": "கலிவெண்பா",
+        "C": "வெண்கலிப்பா",
+        "D": "நேரிசைக் கலிவெண்பா"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 40,
+      "question": "'தனிநிலை' என்று குறிக்கப்பெறும் எழுத்து எது?",
+      "options": {
+        "A": "ஐகாரக் குறுக்கம்",
+        "B": "குற்றெழுத்து",
+        "C": "ஆய்த எழுத்து",
+        "D": "சார்பெழுத்து"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 41,
+      "question": "தரவு, தாழிசை போன்ற உறுப்புகளைப் பெற்று வரும் பா எது?",
+      "options": {
+        "A": "வெண்பா",
+        "B": "ஆசிரியப்பா",
+        "C": "கலிப்பா",
+        "D": "வஞ்சிப்பா"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 42,
+      "question": "குற்றியோ? மகனோ? என்பது எவ்வகை வினா?",
+      "options": {
+        "A": "அறிவினா",
+        "B": "அறியா வினா",
+        "C": "ஐய வினா",
+        "D": "கொடை வினா"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 43,
+      "question": "அறம்பொருள் இன்பம் வீடடைதல்",
+      "options": {
+        "A": "நூற்பயனே",
+        "B": "நூற்கடனே",
+        "C": "நூற்பொருளே",
+        "D": "நூற்திறனே"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 44,
+      "question": "பின்வரும் இலக்கண நூல்களைக் கால வரிசைப்படுத்தி எழுதுக.",
+      "options": {
+        "A": "நன்னூல், தொல்காப்பியம், வீரசோழியம், அகத்தியம்",
+        "B": "தொல்காப்பியம், அகத்தியம், வீரசோழியம், நன்னூல்",
+        "C": "வீரசோழியம், நன்னூல், தொல்காப்பியம், அகத்தியம்",
+        "D": "அகத்தியம், தொல்காப்பியம், நன்னூல், வீரசோழியம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 45,
+      "question": "கீழ்க்கண்டவைகளில் தவறான இணை எது? நன்னூல் ஆசிரியர் பவணந்தி முனிவர்",
+      "options": {
+        "A": "ஊர் - சனகை",
+        "B": "காலம் - சீயகங்கன் காலம்",
+        "C": "சமயம் - சமணம்",
+        "D": "பல்கலைக்குரிசில் பவணந்தியார் – மயிலைநாதர்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 46,
+      "question": "சுற்றுப்புறச் சூழலை விளக்கும் தொல்காப்பியப் பொருண்மை",
+      "options": {
+        "A": "உரிப்பொருள்",
+        "B": "கருப்பொருள்",
+        "C": "முதற்பொருள்",
+        "D": "நிலப்பொருள்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 47,
+      "question": "தொல்காப்பியத்திலுள்ள மொத்த நூற்பாக்கள்",
+      "options": {
+        "A": "1610",
+        "B": "1160",
+        "C": "1760",
+        "D": "1810"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 48,
+      "question": "'தொல்காப்பியம்' முழுமைக்கும் முதலில் உரைகண்டவர்",
+      "options": {
+        "A": "இளம்பூரணர்",
+        "B": "சேனாவரையர்",
+        "C": "பேராசிரியர்",
+        "D": "நச்சினார்க்கினியர்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 49,
+      "question": "'சங்கத் தமிழ்' எனும் சொல் இடம் பெற்ற நூல் எது?",
+      "options": {
+        "A": "பெரிய திருமொழி",
+        "B": "திருக்கோவை",
+        "C": "திருவெம்பாவை",
+        "D": "திருப்பாவை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 50,
+      "question": "தனியொரு அரசனுடைய பெயரைக் குறிப்பிடாமல் சேர, சோழ, பாண்டிய மன்னர்கள் மீது பாடப்பட்ட நூல்",
+      "options": {
+        "A": "முத்தொள்ளாயிரம்",
+        "B": "நாலடியார்",
+        "C": "மணிமேகலை",
+        "D": "நெடுநல்வாடை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 51,
+      "question": "முதற்சங்க இலக்கண நூலாகக் கருதப்படுவது?",
+      "options": {
+        "A": "பஞ்ச மரபு",
+        "B": "தொல்காப்பியம்",
+        "C": "இந்திர காளியம்",
+        "D": "அகத்தியம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 52,
+      "question": "அகநானூற்றில் முதல் நூற்றிருபது பாடல்கள் இவ்வகைப் பகுப்பில் அடங்குகின்றன?",
+      "options": {
+        "A": "களிற்றியானை நிரை",
+        "B": "நித்திலக் கோவை",
+        "C": "பெருந்தொகை",
+        "D": "மணிமிடைப் பவளம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 53,
+      "question": "புலன் அழுக்கற்ற அந்தணாளன்-யார்?",
+      "options": {
+        "A": "கபிலர்",
+        "B": "பரணர்",
+        "C": "பாரி",
+        "D": ""
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 54,
+      "question": "பத்துப்பாட்டு நூல்களுள் 583 அடிகளைக் கொண்ட நூல் எது?",
+      "options": {
+        "A": "மலைபடுகடாம்",
+        "B": "பட்டினப்பாலை",
+        "C": "மதுரைக்காஞ்சி",
+        "D": "பெரும்பாணாற்றுப்படை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 55,
+      "question": "பதிற்றுப்பத்தில் பாலைக் கௌதமனாரால் பாடப்பட்ட மன்னன்?",
+      "options": {
+        "A": "செல்வக் கடுங்கோ வாழியாதன்",
+        "B": "ஆடு கோட்பாட்டுச் சேரலாதன்",
+        "C": "பெருஞ்சேரல் இரும்பொறை",
+        "D": "பல்யானைச் செல்கெழுகுட்டுவன்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 56,
+      "question": "வரலாற்றுச் செய்திகளை அதிகளவில் எடுத்துரைக்கும் சங்கப் புலவர்",
+      "options": {
+        "A": "பரணர்",
+        "B": "கபிலர்",
+        "C": "நக்கீரர்",
+        "D": "ஔவையார்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 57,
+      "question": "குளத்தின் காட்சிகளை வருணித்த காரணத்தினால் இப்படி அழைக்கப்பட்டவர்",
+      "options": {
+        "A": "கல்பொருசிறுநுரையார்",
+        "B": "செம்புலபெயல்நீரார்",
+        "C": "கயமனார்",
+        "D": "தேய்புரிப்பழங்கயிற்றனார்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 58,
+      "question": "குறுந்தொகை நூலின் அடிவரையறை யாது?",
+      "options": {
+        "A": "4 அடிகள் முதல் 8 அடிகள் வரை",
+        "B": "3 அடிகள் முதல் 6 அடிகள் வரை",
+        "C": "9 அடிகள் முதல் 12 அடிகள் வரை",
+        "D": "13 அடிகள் முதல் 31 அடிகள் வரை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 59,
+      "question": "இளந்திரையன் பெருமையை உருத்திரங் கண்ணனார் பாடிய நூல்",
+      "options": {
+        "A": "மலைபடுகடாம்",
+        "B": "சிறுபாணாற்றுப்படை",
+        "C": "பெரும்பாணாற்றுப்படை",
+        "D": "பொருநராற்றுப்படை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 60,
+      "question": "முதன் முதலில் 'புதிய ஆத்திசூடி'யைப் பாடியவர்",
+      "options": {
+        "A": "பாரதியார்",
+        "B": "பாரதிதாசன்",
+        "C": "வாணிதாசன்",
+        "D": "மு.வரதராசன்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 61,
+      "question": "'செல்வம் என்பது சிந்தையின் நிறைவே அல்கா நல்குரவு அவாவெனப் படுமே' - என்று கூறியவர்",
+      "options": {
+        "A": "திருவள்ளுவர்",
+        "B": "கபிலர்",
+        "C": "குமரகுருபரர்",
+        "D": "சிவப்பிரகாசர்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 62,
+      "question": "'யௌவனம் காத்தல் செய்' - என்ற வரி இடம் பெறும் நூல்",
+      "options": {
+        "A": "புதிய ஆத்திசூடி",
+        "B": "ஆத்திசூடி",
+        "C": "வாக்குண்டாம்",
+        "D": "நன்னெறி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 63,
+      "question": "\"கல்வியின் ஊங்கில்லை சிற்றுயிர்க்கு உற்ற துணை\" என்று கல்வியின் மேன்மையைச் சுட்டியவர்?",
+      "options": {
+        "A": "ஔவையார்",
+        "B": "குமரகுருபரர்",
+        "C": "கபிலர்",
+        "D": "திருவள்ளுவர்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 64,
+      "question": "செல்வி அருமையும் பாரார் அவமதிப்பும் கொள்ளார்; கருமமே கண்ணாயினார் - பாடல் வரிகள் இடம் பெறும் நூல்",
+      "options": {
+        "A": "அறநெறிச் சாரம்",
+        "B": "மூதுரை",
+        "C": "நல்வழி",
+        "D": "நீதிநெறி விளக்கம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 65,
+      "question": "ஒளவையார் இயற்றிய நூல்கள்",
+      "options": {
+        "A": "ஆத்திசூடி, அருங்கலச் செப்பு",
+        "B": "நல்வழி, மூதுரை",
+        "C": "கொன்றைவேந்தன், வெற்றி வேற்கை",
+        "D": "நன்னெறி, அறநெறிச் சாரம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 66,
+      "question": "\"அகடுற யார்மாட்டும் நில்லாது செல்வம்' இவ்வடி இடம்பெறும் நூல்",
+      "options": {
+        "A": "நாலடியார்",
+        "B": "கொன்றை வேந்தன்",
+        "C": "மூதுரை",
+        "D": "நீதிநெறி விளக்கம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 67,
+      "question": "திருக்குறளின் பாயிரவியலில் உள்ள அதிகாரங்கள்",
+      "options": {
+        "A": "இல்வாழ்க்கை, வாழ்க்கைத் துணைநலம், மக்கட்பேறு, அன்புடைமை",
+        "B": "விருந்தோம்புதல், இனியவைகூறல், செய்ந்நன்றியறிதல், நடுவுநிலைமை",
+        "C": "கடவுள் வாழ்த்து, வான்சிறப்பு, நீத்தார்பெருமை, அறன்வலியுறுத்தல்",
+        "D": "அடக்கமுடைமை, ஒழுக்கமுடைமை, பிறனில்விழையாமை, பொறையுடைமை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 68,
+      "question": "'வாழும் வள்ளுவம்' என்னும் நூலின் ஆசிரியர்",
+      "options": {
+        "A": "தண்டபாணி தேசிகர்",
+        "B": "புலவர் குழந்தை",
+        "C": "வ.சுப.மாணிக்கம்",
+        "D": "வா.செ.குழந்தை சாமி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 69,
+      "question": "திருக்குறளுக்கு உரை எழுதியவர்களில் ஒருவர்",
+      "options": {
+        "A": "மணக்குடவர்",
+        "B": "இளம்பூரணர்",
+        "C": "நச்சினார்க்கினியர்",
+        "D": "சேனாவரையர்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 70,
+      "question": "நாலடியாரில் வரும் காமத்துப்பால் எத்தனை இயல்களைக் கொண்டது?",
+      "options": {
+        "A": "நான்கு",
+        "B": "மூன்று",
+        "C": "ஏழு",
+        "D": "பதினெட்டு"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 71,
+      "question": "உழுவார் உலகத்தார்க்கு _______ அஃதாற்றா தெழுவாரை எல்லாம் பொறுத்து.",
+      "options": {
+        "A": "ஆணி",
+        "B": "தலை",
+        "C": "தோணி",
+        "D": "ஏணி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 72,
+      "question": "சீறாப்புராணத்தில் இடம்பெறாத காண்டம்",
+      "options": {
+        "A": "நுபுவத்து காண்டம்",
+        "B": "சீரத் காண்டம்",
+        "C": "விலாதத்து காண்டம்",
+        "D": "ஹிஜரத்து காண்டம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 73,
+      "question": "தேம்பாவணிகாப்பியத்தின் ஆசிரியர் யார்?",
+      "options": {
+        "A": "வேதநாயகம்பிள்ளை",
+        "B": "H.A. கிருஷ்ணப்பிள்ளை",
+        "C": "திருத்தக்கத்தேவர்",
+        "D": "வீரமாமுனிவர்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 74,
+      "question": "தமிழ்நாட்டில் சைவசமயம் பற்றி எழுந்த முதல் காப்பியம்?",
+      "options": {
+        "A": "திருவிளையாடல் புராணம்",
+        "B": "கந்த புராணம்",
+        "C": "பெரிய புராணம்",
+        "D": "கருட புராணம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 75,
+      "question": "கூற்று (A): பெரியபுராணம் பிள்ளை பாதி; புராணம் பாதி எனப்படுகிறது. காரணம் (R): பிள்ளை என்பது திருநாவுக்கரசரைக் குறிக்கும்.",
+      "options": {
+        "A": "(A) மற்றும் (R) இரண்டும் சரி",
+        "B": "(A) சரி ஆனால் (R) தவறு",
+        "C": "(A) சரி (R) என்பது (A) விற்குரிய விளக்கம்",
+        "D": "(A) தவறு (R) சரி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 76,
+      "question": "சுந்தரர் காலத்து நாயன்மார் அல்லாதவர்",
+      "options": {
+        "A": "சடையர்",
+        "B": "இசைஞானியார்",
+        "C": "கோட்புலியார்",
+        "D": "அப்பூதியடிகள்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 77,
+      "question": "“கம்பராமாயணம் நிகரற்ற வாழ்க்கை அனுபவக் கருவூலம். வால்மீகியே இதனைப் படிக்க நேர்ந்தால் ஒரு புதுமைக் காப்பியத்தின் தழுவல் என ஒப்பார்\" என்று கூறியவர்",
+      "options": {
+        "A": "தமிழண்ணல்",
+        "B": "மா. இராசமாணிக்கனார்",
+        "C": "டாக்டர் மு.வ",
+        "D": "கா. சுப்பிரமணியப்பிள்ளை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 78,
+      "question": "'அரைசியல் பிழைத்தோர்க்கு அறம் கூற்றாகும்'- என்ற உண்மைக்குச் சொந்தமான நூல் எது?",
+      "options": {
+        "A": "சிலப்பதிகாரம்",
+        "B": "மணிமேகலை",
+        "C": "சீவகசிந்தாமணி",
+        "D": "குண்டலகேசி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 79,
+      "question": "மணிமேகலைக்கு பெயரைச் சூட்டியவர்",
+      "options": {
+        "A": "மாதவி",
+        "B": "சித்ராபதி",
+        "C": "கோவலன்",
+        "D": "கண்ணகி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 80,
+      "question": "பொருத்துக:",
+      "options": {
+        "A": "(a) 4, (b) 3, (c) 2, (d) 1",
+        "B": "(a) 1, (b) 2, (c) 3, (d) 4",
+        "C": "(a) 4, (b) 2, (c) 3, (d) 1",
+        "D": "(a) 4, (b) 1, (c) 2, (d) 3"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "(a) அசலன்",
+          "right": "1. நரி"
+        },
+        {
+          "left": "(b) சிருங்கி",
+          "right": "2. புலி"
+        },
+        {
+          "left": "(c) விரிஞ்சி",
+          "right": "3. மான்"
+        },
+        {
+          "left": "(d) கேசகம்பளன்",
+          "right": "4. பசு"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 81,
+      "question": "பொருத்துக:",
+      "options": {
+        "A": "(a) 4, (b) 3, (c) 1, (d) 2",
+        "B": "(a) 2, (b) 3, (c) 1, (d) 4",
+        "C": "(a) 1, (b) 3, (c) 4, (d) 2",
+        "D": "(a) 2, (b) 3, (c) 4, (d) 1"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "(a) உதயண குமாரகாவியம்",
+          "right": "1. பதுமாவதி"
+        },
+        {
+          "left": "(b) நீலகேசி",
+          "right": "2. சுயம்பிரபை"
+        },
+        {
+          "left": "(c) யசோதரகாவியம்",
+          "right": "3. காமலேகை"
+        },
+        {
+          "left": "(d) சூளாமணி",
+          "right": "4. அமிழ்தமதி"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 82,
+      "question": "அரிக்கமேட்டு அகழ்வாராய்ச்சியில் கிடைத்த நாணயங்கள் எந்த நாட்டு நாணயங்கள்?",
+      "options": {
+        "A": "கிரேக்கம்",
+        "B": "சீனம்",
+        "C": "சிங்களம்",
+        "D": "ரோமாபுரி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 83,
+      "question": "பஞ்சாப், ஹரியானா மற்றும் வடமேற்கு மாகாணங்களில் எவ்வகைச் சின்னம் பொறித்த நாணயங்கள் (முத்திரை) கிடைத்துள்ளன?",
+      "options": {
+        "A": "சேவல்",
+        "B": "காளை",
+        "C": "பசு",
+        "D": "புலி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 84,
+      "question": "சோழர் கால ஆட்சியில் வழக்கத்திலிருந்த பொற்காசு",
+      "options": {
+        "A": "வெள்ளிக்காசு",
+        "B": "ஓட்டக்காசு",
+        "C": "காளைக்காசு",
+        "D": "நீலிக்காசு"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 85,
+      "question": "வெள்ளி நாணயங்களை வெளியிட்ட குப்த மன்னர்",
+      "options": {
+        "A": "முதலாம் சந்திரகுப்தர்",
+        "B": "இரண்டாம் சந்திரகுப்தர்",
+        "C": "சமுத்திர குப்தர்",
+        "D": "குமாரகுப்தர்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 86,
+      "question": "வட்டெழுத்து வளர்ச்சி குறித்த கருத்தினை உற்று நோக்குக: I. முதல் நிலை - அறச்சலூர், அரசலா புரம், இந்தளூர். II. இரண்டாம் நிலை - திருநாதர் குன்று, பாறையன்பட்டு. III. மூன்றாம் நிலை - மதுரை, வேள்விக்குடி செப்பேடு, அயோ சமுத்திரம்.",
+      "options": {
+        "A": "I, II, III",
+        "B": "II, III, I",
+        "C": "III தவறு, I, II சரி",
+        "D": "I, II, III மூன்றும் சரியானது"
+      },
+      "answer": null,
+      "type": "statement",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 87,
+      "question": "சேர அரசர்களின் மரபு வழியைத் தெரிவிக்கும் கல்வெட்டு",
+      "options": {
+        "A": "பூலாங்குறிச்சி கல்வெட்டு",
+        "B": "அறச்சலூர் கல்வெட்டு",
+        "C": "பட்டிபுரோலு கல்வெட்டு",
+        "D": "புகழூர் கல்வெட்டு"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 88,
+      "question": "கூற்று (A): குகைகளில் கண்டெடுக்கப்பட்டதால் இக்கல்வெட்டுகளைக் குகைக் கல்வெட்டுகள் என்பர். காரணம் (R): பிராமி எழுத்துகளில் எழுதப்பட்டிருப்பதால் பிராமிக் கல்வெட்டுகள் என்பர்.",
+      "options": {
+        "A": "(A) மற்றும் (R) சரி. (A) விற்கான சரியான விளக்கம் (R)",
+        "B": "(A) சரி ஆனால் (R) தவறு",
+        "C": "(A) சரி ஆனால் (A) விற்கான விளக்கம் (R) என்பது தவறு",
+        "D": "(A) தவறு (R) சரி"
+      },
+      "answer": null,
+      "type": "statement",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 89,
+      "question": "தமிழ்ப் பிராமிக் கல்வெட்டுகளில் இடம்பெறும் பெயர்களைப் பொருத்துக:",
+      "options": {
+        "A": "(a) 2, (b) 4, (c) 3, (d) 1",
+        "B": "(a) 3, (b) 2, (c) 4, (d) 1",
+        "C": "(a) 3, (b) 1, (c) 4, (d) 2",
+        "D": "(a) 2, (b) 3, (c) 1, (d) 4"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "(a) அரிக்கமேடு",
+          "right": "1. நெடுஞ்சாத்தன்"
+        },
+        {
+          "left": "(b) திருப்பரங்குன்றம்",
+          "right": "2. நெடிஞ்சாழியான்"
+        },
+        {
+          "left": "(c) புகழூர்",
+          "right": "3. அகல்"
+        },
+        {
+          "left": "(d) கழுகுமலை",
+          "right": "4. பிடந்தை"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 90,
+      "question": "பெருங்கற் புதை குழிகள் அமைந்துள்ள பகுதிகளை அதன் முக்கிய நகரங்களுடன் பொருத்துக:",
+      "options": {
+        "A": "(a) 3, (b) 2, (c) 1, (d) 4",
+        "B": "(a) 4, (b) 3, (c) 2, (d) 1",
+        "C": "(a) 2, (b) 4, (c) 3, (d) 1",
+        "D": "(a) 1, (b) 3, (c) 4, (d) 2"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "(a) கொடுமணம்",
+          "right": "1. செங்கல்பட்டு"
+        },
+        {
+          "left": "(b) ஆதிச்சநல்லூர்",
+          "right": "2. தென்னார்க்காடு"
+        },
+        {
+          "left": "(c) சங்கமேடு",
+          "right": "3. திருநெல்வேலி"
+        },
+        {
+          "left": "(d) அமிர்த மங்கலம்",
+          "right": "4. ஈரோடு"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 91,
+      "question": "புதுக்கோட்டைப் பகுதியில் பெருங்கற்காலச் சின்னங்களைக் குரக்குப் பட்டடை என்பர். இதில் 'குரக்கு' என்பதன் பொருள் என்ன?",
+      "options": {
+        "A": "பாதுகாத்தல்",
+        "B": "விளையாடுதல்",
+        "C": "மண்ணைத் தோண்டுதல்",
+        "D": "மண்ணை மூடுதல்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 92,
+      "question": "மலைக் குகைகளிலும் மரப்பொந்துகளிலும் வாழ்ந்தவர்கள்",
+      "options": {
+        "A": "பழைய கற்கால மக்கள்",
+        "B": "நுண்கற் கருவிக்கால மக்கள்",
+        "C": "புதிய கற்கால மக்கள்",
+        "D": "பெருங்கற்கால மக்கள்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 93,
+      "question": "பெருங்கற் புதை குழிகள் கீழ்க்காணும் வடிவங்களில் அமைக்கப்பட்டிருந்தன: 1. குழிவட்டங்கள், 2. குகைவட்டங்கள், 3. சதுரம், 4. செவ்வகம்",
+      "options": {
+        "A": "4 மட்டும் சரி",
+        "B": "3 மட்டும் சரி",
+        "C": "1, 2",
+        "D": "3, 4"
+      },
+      "answer": null,
+      "type": "statement",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 94,
+      "question": "மத்திய பழங்கற்காலம் _______ ஆண்டில் தொடங்கி _______ ஆண்டளவில் முடிவுற்றது.",
+      "options": {
+        "A": "20,000 - 50,000",
+        "B": "30,000 - 40,000",
+        "C": "45,000 - 55,000",
+        "D": "35,000 - 45,000"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 95,
+      "question": "பழங்காலக் கருவிகள் செய்யப்பட்ட தொழிற்கூடமாக அகழாய்வில் கண்டறியப்பட்ட இடம்",
+      "options": {
+        "A": "அத்திரம்பாக்கம்",
+        "B": "குடியம்",
+        "C": "நெய்வேலி",
+        "D": "வட மதுரை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 96,
+      "question": "அரிக்கமேடு அகழ்வாராய்ச்சியில் கண்டெடுக்கப்பட்ட மட்பாண்டங்கள் எந்த நூற்றாண்டைச் சார்ந்தவை?",
+      "options": {
+        "A": "கி.பி. நான்காம், ஐந்தாம் நூற்றாண்டைச் சார்ந்தவை",
+        "B": "கி.பி. முதலாம், இரண்டாம் நூற்றாண்டைச் சார்ந்தவை",
+        "C": "கி.பி. ஆறாம், ஏழாம் நூற்றாண்டைச் சார்ந்தவை",
+        "D": "கி.பி. ஒன்பதாம், பத்தாம் நூற்றாண்டைச் சார்ந்தவை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 97,
+      "question": "தொல்பொருள்கள் மற்றும் கலைக் கருவூலங்கள் சட்டம் 1972, பிரிவு 19 இன் படிக் கட்டாயமாக ஈட்டப்பட்ட தொல் பொருள்களுக்கும் கலைக்கருவூலங்களுக்கும் சரியீட்டுத் தொகை வழங்குவதில் உடன்பாடு ஏற்படாத போது இவரைப் பொதுவராக அமர்த்தலாம்",
+      "options": {
+        "A": "அவ்வூர் சட்டமன்ற உறுப்பினர்",
+        "B": "அவ்வூர் பாராளுமன்ற உறுப்பினர்",
+        "C": "உயர்நீதி மன்ற நீதிபதி",
+        "D": "மாவட்ட நீதிபதி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 98,
+      "question": "பல தொல் சின்னங்களைக் கண்டுபிடித்த பள்ளி ஆசிரியர்களின் அமைப்பு",
+      "options": {
+        "A": "நகர் அமைப்பு",
+        "B": "இலக்கியப் பேரவை",
+        "C": "தகடூர் வரலாற்றுப் பேரவை",
+        "D": "வாலியர் இருப்பு"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 99,
+      "question": "பூம்புகார் அகழ்வாராய்ச்சியில் கிடைத்த நினைவுச் சின்னம் எது?",
+      "options": {
+        "A": "புத்த விகாரத்தின் அடித்தளம்",
+        "B": "கல்வெட்டு",
+        "C": "நாண்யம்",
+        "D": "மட்பாண்டம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 100,
+      "question": "இந்திய தொல் பொருள்துறையில் யாருடைய பங்களிப்பு முக்கியமானதாகக் கருதப்படுகிறது?",
+      "options": {
+        "A": "டாக்டர் ஜான் சாமுவேல்",
+        "B": "சர் ராபர்ட் சேம்பர்ஸ்",
+        "C": "ஜேம்ஸ் பிரின்ஸ்பெட்",
+        "D": "J.H. ஹாரிங்டன்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 101,
+      "question": "இரும்புக்கால வாழிடமும் ஈமச் சின்னங்களும் அருகருகே அமைந்துள்ள இடம் எது?",
+      "options": {
+        "A": "அத்திரம்பாக்கம்",
+        "B": "குடியம்",
+        "C": "கீழடி",
+        "D": "பையம் பள்ளி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 102,
+      "question": "கீழ்க்கண்டவற்றில் அகழாய்வு நடத்தப் பெறாத இடத்தை எழுதுக.",
+      "options": {
+        "A": "கங்கை கொண்ட சோழபுரம் - கோட்டைமேடு",
+        "B": "வட சென்னை - பெரிய மேடு",
+        "C": "காஞ்சி - பல்லவமேடு",
+        "D": "விழுப்புரம் - செங்கமேடு"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 103,
+      "question": "பிற மொழிகளில் கலந்துள்ள தமிழ்ச் சொற்களைப் பொருத்துக:",
+      "options": {
+        "A": "(a) 3, (b) 4, (c) 2, (d) 1",
+        "B": "(a) 2, (b) 1, (c) 4, (d) 3",
+        "C": "(a) 4, (b) 3, (c) 1, (d) 2",
+        "D": "(a) 2, (b) 3, (c) 1, (d) 4"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "(a) வடமொழி",
+          "right": "1. தேக்கு"
+        },
+        {
+          "left": "(b) கிரேக்கம்",
+          "right": "2. தோகை"
+        },
+        {
+          "left": "(c) ஆங்கிலம்",
+          "right": "3. அரிசி"
+        },
+        {
+          "left": "(d) ஹீப்ரு",
+          "right": "4. மயில்"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 104,
+      "question": "தமிழிற் கலந்துள்ள பிறமொழிச் சொற்களின் மொழியைத் தொடர்புபடுத்துக:",
+      "options": {
+        "A": "(a) 3, (b) 4, (c) 1, (d) 2",
+        "B": "(a) 2, (b) 4, (c) 1, (d) 3",
+        "C": "(a) 2, (b) 3, (c) 4, (d) 1",
+        "D": "(a) 4, (b) 2, (c) 1, (d) 3"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "(a) கில்லாடி",
+          "right": "1. சீனம்"
+        },
+        {
+          "left": "(b) வெள்ளம்",
+          "right": "2. மராத்தி"
+        },
+        {
+          "left": "(c) பீங்கான்",
+          "right": "3. அரபி"
+        },
+        {
+          "left": "(d) வசூல்",
+          "right": "4. மலையாளம்"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 105,
+      "question": "கூற்று (A): ஆழ்வார், நாயன்மார், சோழர் ஆட்சிக் காலத்தில் வடமொழிச் செல்வாக்கு மிகுந்திருந்தது. காரணம் (R): பவணந்தியார் பதவியல் என்ற இயலில் வடமொழியாக்கம் பற்றிப் பேசுகிறார்.",
+      "options": {
+        "A": "(A) சரி ஆனால் (R) தவறு",
+        "B": "(A) மற்றும் (R) இரண்டும் சரி, மேலும் (R) என்பது (A) விற்கு சரியான விளக்கம்",
+        "C": "(A) தவறு ஆனால் (R) சரி",
+        "D": "(A) மற்றும் (R) இரண்டும் சரி ஆனால் (R) என்பது (A) விற்கு சரியான விளக்கமல்ல"
+      },
+      "answer": null,
+      "type": "statement",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 106,
+      "question": "திரவிட, திரமிட என்ற இரு சொற்களும் முதலில் எவ்விரு மொழிகளைக் குறிக்கும் சொற்களாக இருந்தன",
+      "options": {
+        "A": "தமிழ், மலையாளம்",
+        "B": "தமிழ், கன்னடம்",
+        "C": "மலையாளம், துளு",
+        "D": "கன்னடம், மலையாளம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 107,
+      "question": "கூற்று (A): கிளைமொழிகள் என்பவை ஒரு மொழியின் பல்வேறு பிரிவுகள் அல்ல. காரணம் (R): இடம், தொழில், நாகரிகம் முதலியவற்றின் வேறுபாடுகளுக்கு ஏற்ப ஒரு மொழியே சிறிது வேறுபட்டு நிற்கும்.",
+      "options": {
+        "A": "(A) தவறு ஆனால் (R) சரி",
+        "B": "(A) சரி ஆனால் (R) தவறு",
+        "C": "(A) மற்றும் (R) இரண்டும் சரி ஆனால் (R) என்பது (A)-விற்கு சரியான விளக்கமன்று",
+        "D": "(A) மற்றும் (R) இரண்டும் சரி மேலும், (R) என்பது (A)-விற்கு சரியான விளக்கம்"
+      },
+      "answer": null,
+      "type": "statement",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 108,
+      "question": "கீழ்க்காண்பனவற்றுள் ஒன்று நடுத்திராவிட மொழியில்லை",
+      "options": {
+        "A": "தெலுங்கு",
+        "B": "கோண்டி",
+        "C": "மலையாளம்",
+        "D": "மண்டா"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 109,
+      "question": "திராவிட மொழிகளின் ஒற்றுமைக் கூறுகளை மிகவும் விளக்கப் பயன்படுவது",
+      "options": {
+        "A": "பண்புப் பெயர்கள்",
+        "B": "மூவிடப் பெயர்கள்",
+        "C": "பெயரொட்டுகள்",
+        "D": "வினையடிகள்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 110,
+      "question": "திரிபு அடையாத பெயராக வரும் வேற்றுமை",
+      "options": {
+        "A": "எழுவாய் வேற்றுமை",
+        "B": "மூன்றாம் வேற்றுமை",
+        "C": "எட்டாம் வேற்றுமை",
+        "D": "விளி வேற்றுமை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 111,
+      "question": "பழங் கன்னடத்தில் ஏவல் பன்மை விகுதி எது?",
+      "options": {
+        "A": "உம்",
+        "B": "எம்",
+        "C": "இம்",
+        "D": "ஏம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 112,
+      "question": "பேச்சு மொழி ஒருவரின் உடல் போன்றது என்றால் எழுத்து மொழியை இவ்வாறு கூறலாம்",
+      "options": {
+        "A": "அவருடைய தலை",
+        "B": "அவருடைய படம்",
+        "C": "அவருடைய கைகள்",
+        "D": "அவருடைய கால்கள்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 113,
+      "question": "பொருளைக் குறிக்க மரபாக ஏற்பட்ட குறியீடுகளின் ஒழுங்குபட்ட அமைப்பு",
+      "options": {
+        "A": "கருத்து",
+        "B": "மொழி",
+        "C": "பொருள்",
+        "D": "வடிவம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 114,
+      "question": "முன்னும் பின்னும் வரும் உயிரொலிகளும் மூக்கின ஒலிகளுமே வல்லொலியின் வன்மையைக் குறைத்து மென்மையாக்குகின்றன என்றவர் யார்?",
+      "options": {
+        "A": "தெ.பொ.மீ.",
+        "B": "கால்டுவெல்",
+        "C": "நைடா",
+        "D": "புளூம்பீல்டு"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 115,
+      "question": "உடைமைப் பொருளில் வரும் வேற்றுமை எது?",
+      "options": {
+        "A": "இரண்டாம் வேற்றுமை",
+        "B": "நான்காம் வேற்றுமை",
+        "C": "ஆறாம் வேற்றுமை",
+        "D": "எட்டாம் வேற்றுமை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 116,
+      "question": "வினைச் சொல்லுக்கான வரையறைகளுள் எது பொருத்தமானது? 1. வேற்றுமை கொள்ளும், 2. காலம் காட்டும், 3. வேற்றுமை கொள்ளாது, 4. காலம் காட்டாது",
+      "options": {
+        "A": "1, 4 சரி 2, 3 சரி அல்ல",
+        "B": "2, 3 சரி 1, 4 சரி அல்ல",
+        "C": "1, 2 சரி 3, 4 சரி அல்ல",
+        "D": "3, 4 சரி 1, 2 சரி அல்ல"
+      },
+      "answer": null,
+      "type": "statement",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 117,
+      "question": "சொல்லில் பொருள் சிறந்து நிற்கும் பகுதி",
+      "options": {
+        "A": "வேர்",
+        "B": "அடி",
+        "C": "விகுதி",
+        "D": "சந்தி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 118,
+      "question": "\"கெடுப்பதூஉம் கெட்டார்க்குச் சார்வாய் மற்றாங்கே எடுப்பதூஉம் எல்லாம் மழை\" - இக்குறளில் வரும் 'கெடுப்பதூஉம்' 'எடுப்பதூஉம்' என்ற சொற்களில் காணப்படும் அளபெடை",
+      "options": {
+        "A": "இன்னிசையளபெடை",
+        "B": "சொல்லிசையளபெடை",
+        "C": "இசைநிறையளபெடை",
+        "D": "செய்யுளிசை அளபெடை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 119,
+      "question": "கூற்று (A): 'ஆ' என்பது ஓர் ஒலியன். காரணம் (R): 'ஆ' என்பது பொருள் தரும் மிகச்சிறிய ஒலியக் கூறு.",
+      "options": {
+        "A": "(A) சரி, (R) தவறு",
+        "B": "(A) மற்றும் (R) சரி மேலும் (R) என்பது (A)-விற்கு சரியான விளக்கம்",
+        "C": "(R) சரி ஆனால் (A) தவறு",
+        "D": "(A) மற்றும் (R) தவறு"
+      },
+      "answer": null,
+      "type": "statement",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 120,
+      "question": "நல்லவர்க்கு + யாது - சேர்த்தெழுதுக.",
+      "options": {
+        "A": "நல்லவர்க்குயாது",
+        "B": "நல்லவர்க்கியாது",
+        "C": "நல்லவர்க்கும்யாது",
+        "D": "நல்லவருடையதுயாது"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 121,
+      "question": "கூற்று (A): தமிழில் 'அணி' என்பதும் 'ஆணி' என்பதும் வேறுவேறு பொருள் கொண்ட சொற்கள். காரணம் (R): சூழலுக்கு ஏற்பத் திரிபடைந்து ஒலிக்கும் ஒலி மாற்றொலி என்று பெயர் பெறும்.",
+      "options": {
+        "A": "(A) சரி ஆனால் (R) தவறு",
+        "B": "(A) தவறு ஆனால் (R) சரி",
+        "C": "(A) சரி ஆனால் (R) என்பது (A) விற்குரிய விளக்கமன்று",
+        "D": "(A) மற்றும் (R) இரண்டும் தவறு"
+      },
+      "answer": null,
+      "type": "statement",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 122,
+      "question": "சந்தியக்கர எழுத்துக்கள் என்பவை",
+      "options": {
+        "A": "அ, ஆ",
+        "B": "ஐ, ஔ",
+        "C": "இ, எ",
+        "D": "உ, ஒ"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 123,
+      "question": "'நசைஇ' என்பது",
+      "options": {
+        "A": "செய்யுளிசை அளபெடை",
+        "B": "இன்னிசை அளபெடை",
+        "C": "சொல்லிசை அளபெடை",
+        "D": "ஒற்றளபெடை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 124,
+      "question": "\"கொடிகுவளை கொட்டை நுசுப்புண்கண்மேனி மதிபவள முத்த முகம்வாய் முறுவல் பிடிபிணை மஞ்ஞை நடைநோக்குச் சாயல் வடிவினளே வஞ்சி மகள்\" இப்பாடலைப் பொருள் கொள்வதற்குரிய பொருள்கோள்",
+      "options": {
+        "A": "நிரனிறைப் பொருள்கோள்",
+        "B": "மொழிமாற்றுப் பொருள்கோள்",
+        "C": "யாற்றுநீர்ப் பொருள்கோள்",
+        "D": "தாப்பிசைப் பொருள்கோள்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 125,
+      "question": "\"உண்ணாமை உள்ள துயிர்நிலை ஊன் உண்ண அண்ணாத்தல் செய்யா தளறு\" இக்குறட்பாவினுள் பயின்று வந்துள்ள பொருள்கோள்",
+      "options": {
+        "A": "மொழிமாற்றுப் பொருள்கோள்",
+        "B": "நிரல்நிறைப் பொருள்கோள்",
+        "C": "விற்பூட்டுப் பொருள்கோள்",
+        "D": "தாப்பிசைப் பொருள்கோள்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 126,
+      "question": "'சுரையாழ அம்மி மிதப்ப வரையனைய' - இவ்வடியில் பயின்று வந்துள்ள பொருள்கோள் எது?",
+      "options": {
+        "A": "மொழிமாற்றுப் பொருள்கோள்",
+        "B": "தாப்பிசைப் பொருள்கோள்",
+        "C": "அடிமறி மாற்றுப் பொருள்கோள்",
+        "D": "நிரல்நிரைப் பொருள்கோள்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 127,
+      "question": "நேரிசை ஒத்தாழிசைக் கலிப்பாவின் உறுப்புகளை வரிசைப்படுத்துக: 1. தாழிசை, 2. தரவு, 3. சுரிதகம், 4. தனிச்சொல்",
+      "options": {
+        "A": "1-2-3-4",
+        "B": "2-1-4-3",
+        "C": "2-1-3-4",
+        "D": "1-2-4-3"
+      },
+      "answer": null,
+      "type": "statement",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 128,
+      "question": "குறளடி வஞ்சிப்பாவில்: (i) இருசீரடிகள் வரும், (ii) தூங்கலோசை பயிலும், (iii) முதலடியும் ஈற்றடியும் அளவடியாய் வரும், (iv) வெண்பா சுரிதகத்தால் முடிவுறும்",
+      "options": {
+        "A": "(iii), (iv)",
+        "B": "(i), (ii)",
+        "C": "(i), (ii), (iii)",
+        "D": "(i), (iv)"
+      },
+      "answer": null,
+      "type": "statement",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 129,
+      "question": "பொருத்துக: குறிஞ்சி, முல்லை, மருதம், பாலை, நெய்தல்",
+      "options": {
+        "A": "குறிஞ்சி - காடும் காடு சார்ந்த இடமும்; முல்லை - வயலும் வயல் சார்ந்த இடமும்; மருதம் - மலையும் மலை சார்ந்த இடமும்; பாலை - கடலும் கடல் சார்ந்த இடமும்; நெய்தல் - மணலும் மணல் சார்ந்த இடமும்",
+        "B": "குறிஞ்சி - கடலும் கடல் சார்ந்த இடமும்; முல்லை - வயலும் வயல் சார்ந்த இடமும்; மருதம் - மலையும் மலை சார்ந்த இடமும்; பாலை - காடும் காடு சார்ந்த இடமும்; நெய்தல் - மணலும் மணல் சார்ந்த இடமும்",
+        "C": "குறிஞ்சி - மலையும் மலை சார்ந்த இடமும்; முல்லை - காடும் காடு சார்ந்த இடமும்; மருதம் - வயலும் வயல் சார்ந்த இடமும்; பாலை - மணலும் மணல் சார்ந்த இடமும்; நெய்தல் - கடலும் கடல் சார்ந்த இடமும்",
+        "D": "குறிஞ்சி - மணலும் மணல் சார்ந்த இடமும்; முல்லை - வயலும் வயல் சார்ந்த இடமும்; மருதம் - காடும் காடு சார்ந்த இடமும்; பாலை - கடலும் கடல் சார்ந்த இடமும்; நெய்தல் - மலையும் மலை சார்ந்த இடமும்"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "குறிஞ்சி",
+          "right": "மலையும் மலை சார்ந்த இடமும்"
+        },
+        {
+          "left": "முல்லை",
+          "right": "காடும் காடு சார்ந்த இடமும்"
+        },
+        {
+          "left": "மருதம்",
+          "right": "வயலும் வயல் சார்ந்த இடமும்"
+        },
+        {
+          "left": "பாலை",
+          "right": "மணலும் மணல் சார்ந்த இடமும்"
+        },
+        {
+          "left": "நெய்தல்",
+          "right": "கடலும் கடல் சார்ந்த இடமும்"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 130,
+      "question": "தொண்டகப் பறை எத்திணைக்குரிய கருப்பொருள்?",
+      "options": {
+        "A": "முல்லை",
+        "B": "நெய்தல்",
+        "C": "பாலை",
+        "D": "குறிஞ்சி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 131,
+      "question": "போரில் நல்ல நிமித்தம் கூறியவருக்குப் பரிசுகளை வழங்கும் புறத்துறை",
+      "options": {
+        "A": "புலனறி சிறப்பு",
+        "B": "பிள்ளை வழக்கு",
+        "C": "கொடை",
+        "D": "பாதீடு"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 132,
+      "question": "நம்பியகப்பொருள் அன்பின் ஐந்திணைகளை இவ்வாறு வரிசைப்படுத்துகிறது",
+      "options": {
+        "A": "குறிஞ்சி, முல்லை, மருதம், நெய்தல், பாலை",
+        "B": "குறிஞ்சி, முல்லை, பாலை, மருதம், நெய்தல்",
+        "C": "குறிஞ்சி, பாலை, முல்லை, மருதம், நெய்தல்",
+        "D": "குறிஞ்சி, முல்லை, மருதம், பாலை, நெய்தல்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 133,
+      "question": "மதிலை முற்றுகையிடுதலும் அழித்தலும் இத்திணைக்குரியது",
+      "options": {
+        "A": "வெட்சி",
+        "B": "வஞ்சி",
+        "C": "உழிஞை",
+        "D": "தும்பை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 134,
+      "question": "கடவுள் வாழ்த்தொடு கண்ணிய வருமம் எவை?",
+      "options": {
+        "A": "கொற்றவள்ளை",
+        "B": "செவியறிவுறூஉ",
+        "C": "புறநிலை வாழ்த்து",
+        "D": "கந்தழி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 135,
+      "question": "உச்சமாகவும் மந்தமாகவும் சமமாகவும் இசை பாடிய புலவர்க்குப் பரிசில் கொடுப்பது எது?",
+      "options": {
+        "A": "குறுவஞ்சி",
+        "B": "மழவுலவஞ்சி",
+        "C": "கொடை வஞ்சி",
+        "D": "உழபுலவஞ்சி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 136,
+      "question": "'கைகோள்' எனும் சொல்லின் பொருள்",
+      "options": {
+        "A": "களவு",
+        "B": "கற்பு",
+        "C": "இயற்கைப் புணர்ச்சி",
+        "D": "ஒழுக்கம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 137,
+      "question": "'இன்னார்க்கு இன்னது இயைக என்றுதாம் முன்னியது கிளத்தல்' - அணியின் பெயரைச் சுட்டுக",
+      "options": {
+        "A": "நுட்ப அணி",
+        "B": "வாழ்த்தணி",
+        "C": "விரோத அணி",
+        "D": "பரியாய அணி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 138,
+      "question": "'நம்பியகப்பொருள் விளக்கம்' என்ற நூலில் இயல்களின் வைப்பு முறை",
+      "options": {
+        "A": "அகத்திணை இயல், களவியல், வரைவியல், கற்பியல், ஒழிபியல்",
+        "B": "அகத்திணை இயல், வரைவியல், கற்பியல், களவியல், ஒழிபியல்",
+        "C": "அகத்திணை இயல், ஒழிபியல், கற்பியல், வரைவியல், களவியல்",
+        "D": "அகத்திணை இயல், கற்பியல், வரைவியல், ஒழிபியல், களவியல்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 139,
+      "question": "அழகிய ஆபரணத்தையுடையாளை எனக்குத் தருக வெனச் சொல்லும் அரசனோடு மாறுபட நின்றது",
+      "options": {
+        "A": "மகட்பாற்காஞ்சி",
+        "B": "ஆஞ்சிக் காஞ்சி",
+        "C": "கட் காஞ்சி",
+        "D": "தொடாக் காஞ்சி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 140,
+      "question": "கைக்கிளையை அகப்புறக் கைக்கிளை எனவும், பெருந்திணையை அகப்புறப் பெருந்திணை எனவும் குறிப்பிடும் இலக்கண நூல் எது?",
+      "options": {
+        "A": "தொல்காப்பியம்",
+        "B": "நம்பியகப்பொருள்",
+        "C": "வீர சோழியம்",
+        "D": "நேமிநாதம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 141,
+      "question": "வெட்சி, கரந்தை, வஞ்சி, காஞ்சி, உழிஞை, நொச்சி, தும்பை ஆகிய ஏழு திணைகளும் புறத்திணைகள் என்றும், வாகை, பாடாண், பொதுவியல் ஆகிய மூன்று திணைகளும் புறத்திணைகள் என்றும் கூறும் நூல் எது?",
+      "options": {
+        "A": "தொல்காப்பியம்",
+        "B": "வீர சோழியம்",
+        "C": "புறப்பொருள் வெண்பாமாலை",
+        "D": "நேமிநாதம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 142,
+      "question": "கூற்று (A): ஐயனாரிதனார் புறப்பொருள் வெண்பாமாலை என்ற நூலை இயற்றினார். காரணம் (R): பன்னிரு திணைகளாகப் பிரித்துப் புறத்திணையை இந்நூல் விளக்குகிறது.",
+      "options": {
+        "A": "(A) சரி மற்றும் (R) தவறு",
+        "B": "(A) சரி மற்றும் (R) சரி (A) வுக்கு சரியான விளக்கம் (R) ஆகும்",
+        "C": "(A) தவறு ஆனால் (R) சரி",
+        "D": "(A) மற்றும் (R) தவறு"
+      },
+      "answer": null,
+      "type": "statement",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 143,
+      "question": "யாப்பருங்கலம் குறிப்பிடாத 'பா'",
+      "options": {
+        "A": "மருட்பா",
+        "B": "வஞ்சிப்பா",
+        "C": "வெண்பா",
+        "D": "கலிப்பா"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 144,
+      "question": "'குடுதுறு என்னும் குற்றியலுகரமோடு அல்அன் என்ஏன் ஆகும் ஈற்ற' எனும் அடிகள் உணர்த்துவது.",
+      "options": {
+        "A": "பலவின்பால் படர்க்கை வினைமுற்று",
+        "B": "இருதிணைப் பொதுவினை",
+        "C": "ஒன்றன் பால் படர்க்கை வினைமுற்று",
+        "D": "தன்மை ஒருமை வினைமுற்று"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 145,
+      "question": "'அச்சமும் நாணும் மடனும் முந்துறுதல் நிச்சமும் பெண்பாற் குரிய' இந்நூற்பாவை இயற்றியவர்",
+      "options": {
+        "A": "வீரமாமுனிவர்",
+        "B": "பவணந்தியார்",
+        "C": "அமிதசாகரர்",
+        "D": "தொல்காப்பியர்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 146,
+      "question": "கீழே கொடுக்கப்பட்டுள்ள சொற்களைச் சரியாகப் பொருத்துக:",
+      "options": {
+        "A": "(a) 4, (b) 3, (c) 1, (d) 2",
+        "B": "(a) 4, (b) 1, (c) 2, (d) 3",
+        "C": "(a) 1, (b) 3, (c) 2, (d) 4",
+        "D": "(a) 1, (b) 2, (c) 3, (d) 4"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "(a) சாத்தன் வந்தான்",
+          "right": "1. ஐந்தாம் வேற்றுமை"
+        },
+        {
+          "left": "(b) அரசனாலாகிய கோயில்",
+          "right": "2. ஏழாம் வேற்றுமை"
+        },
+        {
+          "left": "(c) மலையின் வீழருவி",
+          "right": "3. மூன்றாம் வேற்றுமை"
+        },
+        {
+          "left": "(d) ஆடற்கணுள்ளது சதி",
+          "right": "4. முதல் வேற்றுமை"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 147,
+      "question": "\"தொல்காப்பியம் ஓர் ஒளிவிளக்கம் இப்பேரொளி கொண்டு எந்நூலைப் பயின்றாலும் ஏற்படும் இன்பமே தனி\" என்று பாராட்டியவர்",
+      "options": {
+        "A": "உ.வே.சாமிநாதையர்",
+        "B": "வ.சுப. மாணிக்கனார்",
+        "C": "ப.வே. மாணிக்க நாயக்கர்",
+        "D": "அரசஞ்சண்முகனார்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 148,
+      "question": "கீழ்வருவனவற்றுள் நான்கறிவு உடைய உயிர்கள்",
+      "options": {
+        "A": "சிதலும் எறும்பும்",
+        "B": "நண்டும் தும்பியும்",
+        "C": "மாவும் புள்ளும்",
+        "D": "நந்தும் முரளும்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 149,
+      "question": "மகாபாரதம் தமிழ்ப்படுத்தும் மதுராபுரிச் சங்கம் வைத்தும் - எனச் சங்கம் இருந்தமையைச் சுட்டியது",
+      "options": {
+        "A": "கல்வெட்டுகள்",
+        "B": "சின்னமனூர்ச் செப்பேடு",
+        "C": "குகைக்கோயில்கள்",
+        "D": "பாறைச் சிற்பங்கள்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 150,
+      "question": "கீழே கொடுக்கப்பட்டுள்ள புலவர் பெயர்களை நூல்களோடு பொருத்துக:",
+      "options": {
+        "A": "(a) 3, (b) 2, (c) 1, (d) 4",
+        "B": "(a) 3, (b) 4, (c) 1, (d) 2",
+        "C": "(a) 2, (b) 4, (c) 3, (d) 1",
+        "D": "(a) 3, (b) 2, (c) 4, (d) 1"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "(a) நக்கீரர்",
+          "right": "1. சிறுபாணாற்றுப்படை"
+        },
+        {
+          "left": "(b) முடத்தாமக்கண்ணியார்",
+          "right": "2. பெரும்பாணாற்றுப்படை"
+        },
+        {
+          "left": "(c) இடைக்கழி நாட்டு நல்லூர் நத்தத்தனார்",
+          "right": "3. திருமுருகாற்றுப்படை"
+        },
+        {
+          "left": "(d) கடியலூர் உருத்திரங்கண்ணனார்",
+          "right": "4. பொருநராற்றுப்படை"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 151,
+      "question": "'ஈரும் பேனும் இருந்து இறைகூடி வேரொடு நனைந்து வேற்றிழை நுழைந்த துன்னல் சிதாஅர்' என வறிஞரின் நிலையை வருணிக்கும் நூல்",
+      "options": {
+        "A": "பெரும்பாணாற்றுப்படை",
+        "B": "சிறுபாணாற்றுப்படை",
+        "C": "பொருநராற்றுப்படை",
+        "D": "கூத்தராற்றுப்படை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 152,
+      "question": "பின்வரும் பாடலடிகளுக்குரிய நூல்களுள் எது தவறாகப் பொருத்தப்பட்டுள்ளது?",
+      "options": {
+        "A": "நஞ்சும் உண்பர் நனிநா கரிகர் - நற்றிணை",
+        "B": "வினையே ஆடவர்க்கு உயிரே - புறநானூறு",
+        "C": "அறம்நனி சிறக்க அல்லது கெடுக - ஐங்குறுநூறு",
+        "D": "பண்பெனப் படுவது பாடறிந் தொழுகுதல் - கலித்தொகை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 153,
+      "question": "தலையாலங்கானத்துச் செருவென்ற பாண்டியன் நெடுஞ்செழியன் பற்றிப் பாடிய நூல்",
+      "options": {
+        "A": "சிறுபாணாற்றுப்படை",
+        "B": "பட்டினப்பாலை",
+        "C": "பொருநராற்றுப்படை",
+        "D": "மதுரைக்காஞ்சி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 154,
+      "question": "கீழ்காணும் நூல்களையும் புலவர்களையும் பொருத்துக:",
+      "options": {
+        "A": "(a) 4, (b) 1, (c) 3, (d) 2",
+        "B": "(a) 4, (b) 1, (c) 2, (d) 3",
+        "C": "(a) 4, (b) 2, (c) 1, (d) 3",
+        "D": "(a) 4, (b) 3, (c) 2, (d) 1"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "(a) குறிஞ்சிப்பாட்டு",
+          "right": "1. நப்பூதனார்"
+        },
+        {
+          "left": "(b) முல்லைப்பாட்டு",
+          "right": "2. நக்கீரர்"
+        },
+        {
+          "left": "(c) பட்டினப்பாலை",
+          "right": "3. உருத்திரங்கண்ணனார்"
+        },
+        {
+          "left": "(d) நெடுநல்வாடை",
+          "right": "4. கபிலர்"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 155,
+      "question": "சேரமன்னர்களின் வரலாற்றினைக் கூறும் புறநூல்",
+      "options": {
+        "A": "பதிற்றுப்பத்து",
+        "B": "புறநானூறு",
+        "C": "பரிபாடல்",
+        "D": "நெடுநல்வாடை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 156,
+      "question": "'இனிப் பாடுநரும் இல்லை பாடுநர்க்கு ஒன்று ஈகுநரும் இல்லை' - யாரை யார் பாடியது?",
+      "options": {
+        "A": "ஆடுகோட்பாட்டுச் சேரலாதனைக் காக்கைப் பாடினியார்",
+        "B": "அதியமானை ஒளவை",
+        "C": "கபிலரை வெள்ளிவீதியார்",
+        "D": "பாரியைப் பாணர் ஒருவர்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 157,
+      "question": "நெடுந்தொகை என்று சிறப்பிக்கப்படும் தொகை நூல்",
+      "options": {
+        "A": "புறநானூறு",
+        "B": "கலித்தொகை",
+        "C": "நற்றிணை",
+        "D": "அகநானூறு"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 158,
+      "question": "பதிற்றுப் பத்தில் அந்தாதித் தொடையில் அமைந்த பத்து எது?",
+      "options": {
+        "A": "இரண்டாம் பத்து",
+        "B": "மூன்றாம் பத்து",
+        "C": "ஐந்தாம் பத்து",
+        "D": "நான்காம் பத்து"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 159,
+      "question": "பின்வருவனவற்றுள் எது தவறாகப் பொருத்தப்பட்டுள்ளது?",
+      "options": {
+        "A": "கல்வி அழகே அழகு - நாலடியார்",
+        "B": "கருமமே கண்ணாயினார் - நீதிநெறி விளக்கம்",
+        "C": "குற்றம் பார்க்கிற் சுற்றமில்லை - கொன்றை வேந்தன்",
+        "D": "கெட்டாலும் மேன்மக்கள் மேன்மக்களே - நல்வழி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 160,
+      "question": "\"நெல்லுக் கிறைத்தநீர் வாய்க்கால் வழியோடிப் புல்லுக்கு மாங்கே பொசியுமாம் - தொல்லுலகில் நல்லா ரொருவர் உளரேல் அவர்பொருட் டெல்லார்க்கும் பெய்யு மழை\" - என்ற இப்பாடல் வழி ஒளவையார் சொல்வது.",
+      "options": {
+        "A": "மழைவளம் குறித்தது",
+        "B": "நீர்ப்பாசனம் குறித்தது",
+        "C": "நல்லாரால் எல்லார்க்கும் நலம் பற்றியது",
+        "D": "நெல் பயிர் சாகுபடி பற்றியது"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 161,
+      "question": "\"அணுவைத் துளைத்து ஏழ் கடலைப் புகட்டிக் குறுகத் தறித்த குறள்\"",
+      "options": {
+        "A": "பாரதிதாசன்",
+        "B": "ஒளவையார்",
+        "C": "பாரதியார்",
+        "D": "மணக்குடவர்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 162,
+      "question": "\"சங்கு சுட்டாலும் வெண்மை தரும்\" என்ற மூதுரைப் பாடலடியில் பெறப்படும் கருத்து",
+      "options": {
+        "A": "கல்வியின் மேன்மை",
+        "B": "கல்லாதவனின் இழிவு",
+        "C": "மேன்மக்கள் உயர்வு",
+        "D": "கீழ்மக்கள் இழிவு"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 163,
+      "question": "\"வாழ்வுக்கு உரிய அன்பு நெறியைக் கூறும் உயர்ந்த நூல்\" என்று ஆல்பர்ட் ஸ்வைட்சரால் போற்றப்படும் நூல்",
+      "options": {
+        "A": "சிலப்பதிகாரம்",
+        "B": "பெரியபுராணம்",
+        "C": "திருக்குறள்",
+        "D": "கம்பராமாயணம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 164,
+      "question": "இம்மையிற் செய்த வினை இம்மையிலேயே பலன் அளிக்கும் என்று கூறும் நூல்",
+      "options": {
+        "A": "திணைமாலை நூற்றைம்பது",
+        "B": "சிறுபஞ்சமூலம்",
+        "C": "திணை மாலை ஐம்பது",
+        "D": "இனியவை நாற்பது"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 165,
+      "question": "திருக்குறளுக்கு இவர்களுடைய உரை மட்டுமே இப்போது கிடைக்கிறது?",
+      "options": {
+        "A": "தருமர், மணக்குடவர், நச்சர்",
+        "B": "பரிதியார், பரிப்பெருமாள், தருமர்",
+        "C": "காலிங்கர், தருமர், மணக்குடவர்",
+        "D": "பரிமேல் அழகர், மணக்குடவர், காலிங்கர்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 166,
+      "question": "'ஆலும் வேலும் பல்லுக்குறுதி, நாலும் இரண்டும் சொல்லுக்குறுதி' என்ற சிறப்புக்குரிய நான்கடிகளை உடைய நூல் எது?",
+      "options": {
+        "A": "ஆசாரக்கோவை",
+        "B": "சிறுபஞ்ச மூலம்",
+        "C": "ஏலாதி",
+        "D": "நாலடியார்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 167,
+      "question": "திருக்குறளை மொழிபெயர்த்துள்ள மேனாட்டறிஞர்கள் எந்த மொழியில் மொழிபெயர்த்துள்ளனர் என்பதைப் பொருத்துக:",
+      "options": {
+        "A": "(a) 2, (b) 4, (c) 1, (d) 3",
+        "B": "(a) 3, (b) 2, (c) 4, (d) 1",
+        "C": "(a) 4, (b) 1, (c) 2, (d) 3",
+        "D": "(a) 3, (b) 4, (c) 1, (d) 2"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "(a) வீரமாமுனிவர்",
+          "right": "1. பிரெஞ்சு"
+        },
+        {
+          "left": "(b) ஏ.எப்.காம்மர்ஸ்",
+          "right": "2. ஆங்கிலம்"
+        },
+        {
+          "left": "(c) ஏரியல்",
+          "right": "3. இலத்தின்"
+        },
+        {
+          "left": "(d) ஜி.யு.போப்",
+          "right": "4. ஜெர்மன்"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 168,
+      "question": "உமறுப்புலவரை ஆதரித்தவர்",
+      "options": {
+        "A": "சீதக்காதி",
+        "B": "சடையப்பர்",
+        "C": "பராந்தகர்",
+        "D": "தத்துவ போதகர்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 169,
+      "question": "'பக்திச் சுவை நனி சொட்டப் பாடிய கவிவலவ\" என்று சேக்கிழாரைப் பாராட்டியவர் யார்?",
+      "options": {
+        "A": "நாவலர் சோம சுந்தரப் பாரதி",
+        "B": "மகா வித்துவான் மீனாட்சி சுந்தரம்",
+        "C": "பரிதிமாற் கலைஞர்",
+        "D": "டாக்டர் உ.வே.சா"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 170,
+      "question": "தாம் எழுதிய இராமாயணத்திற்கு கம்பர் இட்ட பெயர்",
+      "options": {
+        "A": "இராமாயண வெண்பா",
+        "B": "கம்பராமாயணம்",
+        "C": "இராமாவதாரம்",
+        "D": "இராவணகாவியம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 171,
+      "question": "முற்பிறவியில் பரதன் என்ற பெயருடன் வாழ்ந்த கோவலன் யாரைக் கொலை செய்தான்?",
+      "options": {
+        "A": "வசு",
+        "B": "குமரன்",
+        "C": "பராசரன்",
+        "D": "சங்கமன்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 172,
+      "question": "மணி பல்லவத் தீவு காவிரிப்பூம்பட்டினத்திற்கு இந்தத் திசையில் உள்ளது",
+      "options": {
+        "A": "வடக்கு",
+        "B": "தெற்கு",
+        "C": "மேற்கு",
+        "D": "கிழக்கு"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 173,
+      "question": "சிலம்பு கூறும் மாதவியின் முற்பிறவி",
+      "options": {
+        "A": "இரம்பை",
+        "B": "ஊர்வசி",
+        "C": "மேனகை",
+        "D": "திலோத்தமை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 174,
+      "question": "கண்ணகியின் கதையைத் திருமா உண்ணி என்று குறிப்பிடும் இலக்கியம்",
+      "options": {
+        "A": "நற்றிணை",
+        "B": "பெருங்கதை",
+        "C": "மணிமேகலை வெண்பா",
+        "D": "தமிழச்சியின் கத்தி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 175,
+      "question": "கண்ணகி குறித்த கீழ்வரும் கூற்றுக்களில் தவறான இணை எது?",
+      "options": {
+        "A": "யாழிடைப் பிறவா இசையே - கோவலன்",
+        "B": "தென்தமிழ்ப்பாவை செய்த தவக்கொழுந்து - சாலினி",
+        "C": "கற்புக்கடம் பூண்ட இத்தெய்வம் - கவுந்தி",
+        "D": "'பொன்னிற் பொதிந்தேன் புனைபூங்கோதை' - ஐயை"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 176,
+      "question": "ஐம்பெருங்காப்பியங்களில் பௌத்த சமயம் சார்ந்தவை",
+      "options": {
+        "A": "சிலப்பதிகாரம், மணிமேகலை",
+        "B": "சீவகசிந்தாமணி, வளையாபதி",
+        "C": "மணிமேகலை, குண்டலகேசி",
+        "D": "சிலப்பதிகாரம், வளையாபதி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 177,
+      "question": "நாளும் நாம் சாகின்றோமால், நமக்கு நாம் அழாதது என்னோ? என்று நிலையாமையைச் சுட்டும் காப்பியம் எது?",
+      "options": {
+        "A": "குண்டலகேசி",
+        "B": "நீலகேசி",
+        "C": "சூளாமணி",
+        "D": "வளையாபதி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 178,
+      "question": "வடக்கில் தோன்றிய சமண சமயம், கி.பி 3 ஆம் நூற்றாண்டில் சந்திரகுப்தன் காலத்தில் யாரால் தமிழகத்திற்கு வந்தது?",
+      "options": {
+        "A": "பத்திரபாகு",
+        "B": "அறவண அடிகள்",
+        "C": "கவுந்தியடிகள்",
+        "D": "மண்முக முனிவன்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 179,
+      "question": "பொருத்துக:",
+      "options": {
+        "A": "(a) 1, (b) 3, (c) 4, (d) 2",
+        "B": "(a) 2, (b) 1, (c) 4, (d) 3",
+        "C": "(a) 3, (b) 1, (c) 4, (d) 2",
+        "D": "(a) 4, (b) 3, (c) 1, (d) 2"
+      },
+      "answer": null,
+      "type": "match",
+      "pairs": [
+        {
+          "left": "(a) சிலப்பதிகாரம்",
+          "right": "1. சீர்திருத்தக் காப்பியம்"
+        },
+        {
+          "left": "(b) மணிமேகலை",
+          "right": "2. சொற்போர் காப்பியம்"
+        },
+        {
+          "left": "(c) சீவகசிந்தாமணி",
+          "right": "3. குடிமக்கள் காப்பியம்"
+        },
+        {
+          "left": "(d) குண்டலகேசி",
+          "right": "4. வருணனைக் காப்பியம்"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": 180,
+      "question": "'ராம டங்கா' எனப்பட்ட தங்க நாணயங்களை வெளியிட்ட அரசு",
+      "options": {
+        "A": "சேரப் பேரரசு",
+        "B": "சோழப் பேரரசு",
+        "C": "பாண்டியப் பேரரசு",
+        "D": "விஜயநகரப் பேரரசு"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 181,
+      "question": "அசோகரின் கல்வெட்டுகள் எவ்வடிவ எழுத்து முறையில் எழுதப்பட்டுள்ளன?",
+      "options": {
+        "A": "கரோஷ்டி லிபி",
+        "B": "திராவிடி லிபி",
+        "C": "பிராமி லிபி",
+        "D": "தட்சண லிபி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 182,
+      "question": "தெலுங்கு மொழியில் தோன்றிய மிகத் தொன்மையான கல்வெட்டு கிடைத்த பகுதி",
+      "options": {
+        "A": "ரேணாடு",
+        "B": "கடப்பை",
+        "C": "அனந்தபூர்",
+        "D": "ரேணிகுண்டா"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 183,
+      "question": "'நா நாமோன எழுத்து' என்றழைக்கப்படும் பழமையான எழுத்து எது?",
+      "options": {
+        "A": "பிராமி",
+        "B": "உருவெழுத்து",
+        "C": "வட்டெழுத்து",
+        "D": "கருத்தெழுத்து"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 184,
+      "question": "மலையாளத்தில் 'தெக்கன் மலையாளம்' என்றும் 'கோலெழுத்து' என்றும் அழைக்கப்பட்ட எழுத்து வடிவம்",
+      "options": {
+        "A": "பிராமி",
+        "B": "வட்டெழுத்து",
+        "C": "கரோஷ்டி",
+        "D": "கிரந்தம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 185,
+      "question": "சரியான கூற்றினைத் தேர்ந்தெடுக்கவும்: (i) தமிழ்க்குகைக் கல்வெட்டுகளில் காணப்படும் பிராமி வரிவடிவத்திற்குரிய சரியான தமிழ் ஒலி வடிவத்தைக் கண்டறிந்தது முதல் கட்ட வளர்ச்சியாகும். (ii) ழ, ள, ற, ன ஆகிய எழுத்துக்களைக் கண்டறிந்தது இரண்டாவது கட்ட வளர்ச்சியாகும். (iii) அசோகர் பிராமிக்கு மாற்றாக தமிழ் மொழியை எழுதியது மூன்றாவது கட்ட வளர்ச்சியாகும்.",
+      "options": {
+        "A": "(i) சரி, (ii), (iii) தவறானது",
+        "B": "(i), (ii), (iii) சரி",
+        "C": "(i), (ii), (iii) தவறானது",
+        "D": "(ii), (iii) சரி, (i) தவறானது"
+      },
+      "answer": null,
+      "type": "statement",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 186,
+      "question": "சமண முனிவர்கள் தங்குமிடத்தைப் புகளூர் கல்வெட்டு எவ்வாறு குறிப்பிடுகிறது?",
+      "options": {
+        "A": "கரண்டை",
+        "B": "கல்காஞ்சனம்",
+        "C": "உறை",
+        "D": "அறுபிதகல்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 187,
+      "question": "'கொடுமணல்' என்ற வரலாற்றுச் சிறப்புமிக்க ஊர் அமைந்துள்ள மாவட்டம் எது?",
+      "options": {
+        "A": "கோவை",
+        "B": "திருச்சி",
+        "C": "நாமக்கல்",
+        "D": "ஈரோடு"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 188,
+      "question": "சித்தன்னவாசலில் குடவரைக் கோயில் இருக்குமிடம்",
+      "options": {
+        "A": "ஆர்மாமலை",
+        "B": "சிறு அண்ணல் வாயில்",
+        "C": "ஏழடிப் பட்டம்",
+        "D": "கந்தக் குடி"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 189,
+      "question": "இந்தியத் தொல்பொருள் ஆய்வுத்துறை தொடங்கப்பட்ட ஆண்டு",
+      "options": {
+        "A": "1861",
+        "B": "1851",
+        "C": "1871",
+        "D": "1881"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 190,
+      "question": "இந்தியாவில் பாறை ஓவியங்கள் அதிகம் காணப்படும் இடம் எது?",
+      "options": {
+        "A": "குஜராத்",
+        "B": "கர்நாடகா",
+        "C": "மத்தியப் பிரதேசம்",
+        "D": "தமிழ்நாடு"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 191,
+      "question": "பழங்கற்காலக் கருவிகள் செய்யப் பயன்படுத்தப்பட்ட கற்கள் எவை?",
+      "options": {
+        "A": "பசால்ட்",
+        "B": "டோலரெட்",
+        "C": "குவார்ட்சைட்",
+        "D": "டிராப்டைக்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 192,
+      "question": "தென்னிந்தியாவில் கண்டெடுக்கப்பட்ட பழங்கற்கால கைக்கோடாரி, எந்த நாட்டில் கண்டெடுக்கப்பட்ட கைக்கோடாரியைப் போல் உள்ளது?",
+      "options": {
+        "A": "தென் அமெரிக்கா",
+        "B": "எகிப்து",
+        "C": "ரோமாபுரி",
+        "D": "தென்னாப்பிரிக்கா"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 193,
+      "question": "கீழ்க்கண்டவற்றுள் புதிய கற்காலப் பகுதியைச் சாராத செய்தி எது?",
+      "options": {
+        "A": "பல வடிவ வீடுகள்",
+        "B": "யானை வழிபாடு",
+        "C": "இறந்தவரைப் புதைத்தல்",
+        "D": "கையால் செய்யப்பட்ட மட்பாண்டம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 194,
+      "question": "மொகஞ்சதாரோவைக் கண்டுபிடித்த அறிஞர்",
+      "options": {
+        "A": "சர். ஜான் மார்ஷல்",
+        "B": "S.R.",
+        "C": "R.D. பானர்ஜி",
+        "D": "B.K. தாபர்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 195,
+      "question": "இந்தியாவில் முதன்முதலாகப் பழங்கற்காலக் கருவி கண்டுபிடிக்கப்பட்ட இடம் எது?",
+      "options": {
+        "A": "சென்னை",
+        "B": "காஞ்சிபுரம்",
+        "C": "மதுரை",
+        "D": "பல்லாவரம்"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 196,
+      "question": "பழம்பொருள் மற்றும் கலைப்பொருட்கள் சட்டம் 1972 -இன் படி தொன்மை வாய்ந்த பொருள் என்பது: 1. கலைநுணுக்க வேலைப்பாடுடன் கூடிய நாணயம், சிற்பம், ஓவியம் மற்றும் கல்வெட்டுக்கள். 2. தொன்மை வாய்ந்த கட்டிடம் மற்றும் குகையிலிருந்து பிரிக்கப்பட்ட பொருட்கள். 3. கலை, அறிவியல், கைவினைப் பொருட்கள், இலக்கியம், சமயம் தொடர்புடைய எந்த ஒரு பொருளும். 4. வரலாற்றுச் சிறப்புமிக்க எந்த ஒரு பொருளும்.",
+      "options": {
+        "A": "1 மட்டும் சரி",
+        "B": "2 மட்டும் சரி",
+        "C": "3 மட்டும் சரி",
+        "D": "1, 2, 3, 4 அனைத்தும் சரி"
+      },
+      "answer": null,
+      "type": "statement",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 197,
+      "question": "தொல்பொருள்கள் மற்றும் கலைக் கருவூலங்கள் சட்டம், இந்தியக் குடியரசின் எத்தனையாவது ஆண்டில் நாடாளுமன்றத்தில் இயற்றப்பட்டது?",
+      "options": {
+        "A": "16",
+        "B": "23",
+        "C": "20",
+        "D": "24"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 198,
+      "question": "யாருக்காக நடுகல் அமைக்கப்பட்டது?",
+      "options": {
+        "A": "அரசனுக்காக",
+        "B": "போர் புரியும் மறவனுக்காக",
+        "C": "போரைச் சந்து செய்யும் புலவனுக்காக",
+        "D": "வீரமரணமடைந்த வீரனுக்காக"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 199,
+      "question": "சென்னை அருங்காட்சியகம் உருவாக்கப்பட்ட ஆண்டு",
+      "options": {
+        "A": "1857",
+        "B": "1851",
+        "C": "1887",
+        "D": "1824"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    },
+    {
+      "id": 200,
+      "question": "அகழாய்வுப் பதிவுகள் எத்தனை முறைகளில் பின்பற்றப்படுகின்றது?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "4"
+      },
+      "answer": null,
+      "type": "mcq",
+      "pairs": [],
+      "statements": []
+    }
+  ],
+  "schema_note": "Updated for gemini-code-1798698017710.py: match questions use type='match' and 'pairs' for table rendering."
+}

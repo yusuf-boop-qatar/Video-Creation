@@ -41,7 +41,7 @@ POST_QUIZ_BEEP_SECONDS = 0     # Keep 0 (no long beep tail)
 END_VIDEO_BEEP_SECONDS = 0     # Keep 0 (no 5-minute beep at end)
 
 # Choose one or both: ["9:16", "16:9"], ["16:9"], or ["9:16"]
-EXPORT_FORMATS = ["16:9","9:16"]
+EXPORT_FORMATS = ["9:16"]
 
 FORMAT_PRESETS = {
     "9:16": {"width": 1080, "height": 1920, "aspect": "9:16", "tag": "9x16"},

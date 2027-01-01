@@ -23,8 +23,8 @@ OUTPUT_DIR = os.environ.get("OUTPUT_DIR", os.path.join(REPO_ROOT, "output"))
 LOGO_FILE = os.environ.get("LOGO_FILE", os.path.join(BG_FOLDER, "Icon.png"))
 
 # Per-quiz background rotation across bg_1 .. bg_32 in BG_FOLDER (starting at 1)
-START_QUIZ_INDEX = 1          # 1-based start (1 = Quiz #1 / bg_1)
-QUIZZES_COUNT = 100             # Total number of quiz questions to process (1..32)
+START_QUIZ_INDEX = 101          # 1-based start (1 = Quiz #1 / bg_1)
+QUIZZES_COUNT = 200             # Total number of quiz questions to process (1..32)
 MAX_FOLDER_BG_INDEX = 32
 BG_EXTENSIONS = (".png", ".jpg", ".jpeg", ".webp")
 
@@ -48,7 +48,7 @@ FORMAT_PRESETS = {
     "16:9": {"width": 1920, "height": 1080, "aspect": "16:9", "tag": "16x9"},
 }
 
-VERTICAL_CHUNK_SIZE = 7        # 9:16 split size (32 / 8 = 4 videos of 8 quizzes each)
+VERTICAL_CHUNK_SIZE = 10        # 9:16 split size (32 / 8 = 4 videos of 8 quizzes each)
 CLEANUP_TEMP_ON_ERROR = False  # Set True once your batch pipeline is verified
 
 LANGUAGES_10 = {
@@ -149,7 +149,7 @@ def normalize_quiz_item(raw: dict, index: int, lang_code: str) -> dict:
     if correct not in {"A", "B", "C", "D"}:
         correct = "A"
 
-    subject = str(raw.get("subject") or raw.get("Subject") or "PYQ-பொதுத்தமிழ்-2020").strip()
+    subject = str(raw.get("subject") or raw.get("Subject") or "TNPSC PYQ தமிழ் மொழி மற்றும் இலக்கியம்-2020").strip()
     pairs = raw.get("pairs") if isinstance(raw.get("pairs"), list) else []
     statements = raw.get("statements") if isinstance(raw.get("statements"), list) else []
 

@@ -23,8 +23,8 @@ OUTPUT_DIR = os.environ.get("OUTPUT_DIR", os.path.join(REPO_ROOT, "output"))
 LOGO_FILE = os.environ.get("LOGO_FILE", os.path.join(BG_FOLDER, "Icon.png"))
 
 # Per-quiz background rotation across bg_1 .. bg_32 in BG_FOLDER (starting at 1)
-START_QUIZ_INDEX = 101          # 1-based start (1 = Quiz #1 / bg_1)
-QUIZZES_COUNT = 200             # Total number of quiz questions to process (1..32)
+START_QUIZ_INDEX = 1          # 1-based start (1 = Quiz #1 / bg_1)
+QUIZZES_COUNT = 120             # Total number of quiz questions to process (1..32)
 MAX_FOLDER_BG_INDEX = 32
 BG_EXTENSIONS = (".png", ".jpg", ".jpeg", ".webp")
 

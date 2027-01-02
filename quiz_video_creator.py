@@ -17,14 +17,14 @@ from gtts import gTTS
 # GitHub Actions / local configuration. Put backgrounds and logo in assets/.
 REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
 BG_FOLDER = os.environ.get("BG_FOLDER", os.path.join(REPO_ROOT, "assets"))
-JSON_FILE = os.environ.get("QUIZ_JSON_PATH") or os.path.join(REPO_ROOT, "quiz.json")
+JSON_FILE = os.environ.get("QUIZ_JSON_PATH", os.path.join(REPO_ROOT, "input", "quiz.json"))
 CSV_FILE = os.environ.get("QUIZ_CSV_PATH", os.path.join(REPO_ROOT, "input", "quiz.csv"))  # Optional fallback
 OUTPUT_DIR = os.environ.get("OUTPUT_DIR", os.path.join(REPO_ROOT, "output"))
 LOGO_FILE = os.environ.get("LOGO_FILE", os.path.join(BG_FOLDER, "Icon.png"))
 
 # Per-quiz background rotation across bg_1 .. bg_32 in BG_FOLDER (starting at 1)
-START_QUIZ_INDEX = 101          # 1-based start (1 = Quiz #1 / bg_1)
-QUIZZES_COUNT = 200             # Total number of quiz questions to process (1..32)
+START_QUIZ_INDEX = 1          # 1-based start (1 = Quiz #1 / bg_1)
+QUIZZES_COUNT = 20             # Total number of quiz questions to process (1..32)
 MAX_FOLDER_BG_INDEX = 32
 BG_EXTENSIONS = (".png", ".jpg", ".jpeg", ".webp")
 
@@ -48,7 +48,7 @@ FORMAT_PRESETS = {
     "16:9": {"width": 1920, "height": 1080, "aspect": "16:9", "tag": "16x9"},
 }
 
-VERTICAL_CHUNK_SIZE = 10        # 9:16 split size (32 / 8 = 4 videos of 8 quizzes each)
+VERTICAL_CHUNK_SIZE = 10        # 9:16 split size
 CLEANUP_TEMP_ON_ERROR = False  # Set True once your batch pipeline is verified
 
 LANGUAGES_10 = {
@@ -149,7 +149,7 @@ def normalize_quiz_item(raw: dict, index: int, lang_code: str) -> dict:
     if correct not in {"A", "B", "C", "D"}:
         correct = "A"
 
-    subject = str(raw.get("subject") or raw.get("Subject") or "TNPSC PYQ தமிழ் மொழி மற்றும் இலக்கியம்-2020").strip()
+    subject = str(raw.get("subject") or raw.get("Subject") or "PYQ-தமிழ் மொழி மற்றும் இலக்கியம்-2020").strip()
     pairs = raw.get("pairs") if isinstance(raw.get("pairs"), list) else []
     statements = raw.get("statements") if isinstance(raw.get("statements"), list) else []
 
@@ -370,22 +370,158 @@ def build_bg_html(bg_data_uri=None):
     return f'<div class="bg-image-layer" style="background-image:url(\'{bg_data_uri}\');"></div>'
 
 
+def compute_layout_metrics(fmt_key, question, opt_a, opt_b, opt_c, opt_d, q_type="mcq", pairs=None, statements=None):
+    q_len = len(str(question or ""))
+    opts_len = sum(len(str(x or "")) for x in (opt_a, opt_b, opt_c, opt_d))
+    extra_len = 0
+    if q_type == "match" and pairs:
+        extra_len = sum(
+            len(str(p.get("left", ""))) + len(str(p.get("right", "")))
+            for p in pairs if isinstance(p, dict)
+        ) * 2
+    elif q_type == "statement" and statements:
+        extra_len = sum(len(str(s)) for s in statements) * 2
+
+    total_score = q_len + int(opts_len * 0.7) + extra_len
+
+    if fmt_key == "16:9":
+        if total_score > 420 or q_type == "match":
+            return {
+                "body_pad": "32px 60px 36px 60px",
+                "gap": "14px",
+                "q_pad": "20px 30px",
+                "q_fs": 30,
+                "q_lh": 1.28,
+                "opt_pad": "14px 20px",
+                "opt_min_h": 88,
+                "opt_fs": 26,
+                "opt_lh": 1.28,
+                "badge": 52,
+                "badge_fs": 28,
+                "timer_pad": "8px 14px 8px 22px",
+                "timer_badge": 64,
+                "timer_fs": 38,
+            }
+        if total_score > 260:
+            return {
+                "body_pad": "36px 66px 42px 66px",
+                "gap": "18px",
+                "q_pad": "24px 34px",
+                "q_fs": 35,
+                "q_lh": 1.32,
+                "opt_pad": "18px 24px",
+                "opt_min_h": 102,
+                "opt_fs": 30,
+                "opt_lh": 1.32,
+                "badge": 56,
+                "badge_fs": 30,
+                "timer_pad": "9px 14px 9px 25px",
+                "timer_badge": 70,
+                "timer_fs": 41,
+            }
+        return {
+            "body_pad": "42px 72px 48px 72px",
+            "gap": "20px",
+            "q_pad": "28px 38px",
+            "q_fs": 40,
+            "q_lh": 1.38,
+            "opt_pad": "22px 28px",
+            "opt_min_h": 118,
+            "opt_fs": 33,
+            "opt_lh": 1.35,
+            "badge": 60,
+            "badge_fs": 32,
+            "timer_pad": "10px 14px 10px 28px",
+            "timer_badge": 74,
+            "timer_fs": 44,
+        }
+
+    # 9:16 vertical layout metrics
+    if total_score > 460 or q_type == "match":
+        return {
+            "body_pad": "40px 44px 48px 44px",
+            "gap": "14px",
+            "q_pad": "24px 28px",
+            "q_fs": 30,
+            "q_lh": 1.30,
+            "opt_pad": "16px 22px",
+            "opt_min_h": 0,
+            "opt_fs": 27,
+            "opt_lh": 1.30,
+            "badge": 56,
+            "badge_fs": 30,
+            "timer_pad": "14px 26px",
+            "timer_badge": 78,
+            "timer_fs": 44,
+        }
+    if total_score > 300:
+        return {
+            "body_pad": "44px 48px 54px 48px",
+            "gap": "16px",
+            "q_pad": "28px 32px",
+            "q_fs": 35,
+            "q_lh": 1.35,
+            "opt_pad": "20px 26px",
+            "opt_min_h": 0,
+            "opt_fs": 31,
+            "opt_lh": 1.35,
+            "badge": 60,
+            "badge_fs": 32,
+            "timer_pad": "18px 30px",
+            "timer_badge": 88,
+            "timer_fs": 50,
+        }
+    if total_score < 140:
+        return {
+            "body_pad": "56px 52px 68px 52px",
+            "gap": "22px",
+            "q_pad": "40px 42px",
+            "q_fs": 46,
+            "q_lh": 1.45,
+            "opt_pad": "28px 32px",
+            "opt_min_h": 0,
+            "opt_fs": 37,
+            "opt_lh": 1.40,
+            "badge": 68,
+            "badge_fs": 36,
+            "timer_pad": "22px 36px",
+            "timer_badge": 104,
+            "timer_fs": 58,
+        }
+    return {
+        "body_pad": "50px 50px 60px 50px",
+        "gap": "18px",
+        "q_pad": "34px 36px",
+        "q_fs": 40,
+        "q_lh": 1.40,
+        "opt_pad": "22px 28px",
+        "opt_min_h": 0,
+        "opt_fs": 34,
+        "opt_lh": 1.38,
+        "badge": 64,
+        "badge_fs": 34,
+        "timer_pad": "20px 34px",
+        "timer_badge": 96,
+        "timer_fs": 54,
+    }
+
+
 def shared_bg_css():
     return """
         .bg-image-layer { position: absolute; inset: 0; z-index: 0; background-size: cover; background-position: center; background-repeat: no-repeat; pointer-events: none; }
         .bg-solid-fallback { background-color: #0b1120; }
         body > :not(.bg-image-layer) { position: relative; z-index: 2; }
-        .match-table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 25px; background: rgba(30, 41, 59, 0.58); border-radius: 14px; overflow: hidden; }
-        .match-table td { padding: 8px 14px; border: 1.5px solid rgba(250, 204, 21, 0.30); color: #f8fafc; vertical-align: middle; }
+        .match-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 24px; background: rgba(30, 41, 59, 0.58); border-radius: 14px; overflow: hidden; }
+        .match-table td { padding: 7px 12px; border: 1.5px solid rgba(250, 204, 21, 0.30); color: #f8fafc; vertical-align: middle; }
         .match-table td:first-child { width: 48%; color: #fde047; font-weight: 700; }
-        .stmt-list { margin-top: 6px; padding-left: 24px; display: flex; flex-direction: column; gap: 6px; font-size: 28px; color: #e2e8f0; }
-        body.is-match .question-card { padding: 26px 32px; gap: 10px; }
-        body.is-match .question-text { font-size: 36px; line-height: 1.32; }
-        body.is-match .options-stack { gap: 12px; }
-        body.is-match .option-card { padding: 16px 22px; }
-        body.is-match .option-text { font-size: 30px; }
-        body.is-match .timer-strip { padding: 14px 28px; }
-        body.is-match .timer-badge { width: 78px; height: 78px; font-size: 44px; }
+        .stmt-list { margin-top: 6px; padding-left: 24px; display: flex; flex-direction: column; gap: 6px; font-size: 26px; color: #e2e8f0; }
+        body.is-match .question-card { padding: 22px 28px; gap: 8px; }
+        body.is-match .question-text { font-size: 32px; line-height: 1.28; }
+        body.is-match .options-stack { gap: 10px; }
+        body.is-match .option-card { padding: 14px 20px; }
+        body.is-match .option-text { font-size: 27px; }
+        body.is-match .timer-strip { padding: 14px 26px; }
+        body.is-match .timer-badge { width: 76px; height: 76px; font-size: 42px; }
     """
 
 
@@ -421,6 +557,7 @@ def generate_html_9x16(
     opt_d_esc = html.escape(str(opt_d))
     subject_esc = html.escape(str(subject))
     extra_html = build_extra_body_html(q_type, pairs, statements)
+    m = compute_layout_metrics("9:16", question, opt_a, opt_b, opt_c, opt_d, q_type, pairs, statements)
 
     def get_option_classes(opt_letter):
         return "option-card option-correct" if highlight_opt == opt_letter else "option-card"
@@ -444,26 +581,26 @@ def generate_html_9x16(
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@500;700;800&family=Noto+Sans+Arabic:wght@500;700;800&family=Noto+Sans+Bengali:wght@500;700;800&family=Noto+Sans+Devanagari:wght@500;700;800&family=Noto+Sans+Malayalam:wght@500;700;800&family=Noto+Sans+Kannada:wght@500;700;800&family=Noto+Sans:wght@500;700;800&display=swap" rel="stylesheet">
     <style>
         * {{ box-sizing: border-box; margin: 0; padding: 0; font-family: 'Noto Sans Tamil', 'Noto Sans Arabic', 'Noto Sans Bengali', 'Noto Sans Devanagari', 'Noto Sans Malayalam', 'Noto Sans Kannada', 'Noto Sans', sans-serif; }}
-        body {{ position: relative; width: 1080px; height: 1920px; background-color: #0b1120; color: #f8fafc; display: flex; flex-direction: column; padding: 54px 52px 68px 52px; gap: 30px; overflow: hidden; }}
+        body {{ position: relative; width: 1080px; height: 1920px; background-color: #0b1120; color: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; padding: {m["body_pad"]}; gap: {m["gap"]}; overflow: hidden; }}
         {shared_bg_css()}
-        .top-header {{ display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 92px; padding: 8px 4px; }}
+        .top-header {{ flex: 0 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 84px; padding: 4px; }}
         .top-bar-logo {{ flex: 0 0 auto; background: rgba(15, 23, 42, 0.84); padding: 10px 16px; border-radius: 18px; border: 2px solid rgba(250, 204, 21, 0.55); display: flex; align-items: center; justify-content: center; }}
-        .top-bar-logo img {{ max-height: 76px; max-width: 190px; object-fit: contain; display: block; }}
-        .top-bar-spacer {{ width: 4px; height: 76px; }}
-        .subject-pill {{ flex: 1 1 auto; text-align: {subj_align}; font-size: 34px; font-weight: 800; color: #fde047; text-shadow: 0 3px 14px rgba(0, 0, 0, 0.95); }}
-        .question-card {{ width: 100%; background: rgba(15, 23, 42, 0.90); backdrop-filter: blur(10px); border: 3px solid rgba(250, 204, 21, 0.36); border-radius: 28px; padding: 38px 40px; box-shadow: 0 16px 38px rgba(0, 0, 0, 0.45); display: flex; flex-direction: column; gap: 16px; }}
-        .question-tag {{ display: inline-block; align-self: flex-start; background: rgba(250, 204, 21, 0.20); color: #fde047; border: 1.5px solid rgba(250, 204, 21, 0.55); border-radius: 999px; padding: 8px 22px; font-size: 26px; font-weight: 800; letter-spacing: 1px; }}
-        .question-text {{ font-size: 42px; font-weight: 800; line-height: 1.46; color: #ffffff; text-align: {text_align}; }}
-        .options-stack {{ width: 100%; display: flex; flex-direction: column; gap: 20px; }}
-        .option-card {{ width: 100%; background: rgba(15, 23, 42, 0.88); border: 2.5px solid rgba(226, 232, 240, 0.32); border-radius: 24px; padding: 26px 30px; display: flex; align-items: center; gap: 24px; }}
-        .option-letter {{ flex: 0 0 64px; height: 64px; border-radius: 18px; background: rgba(30, 41, 59, 0.95); border: 2px solid rgba(250, 204, 21, 0.55); color: #facc15; font-size: 34px; font-weight: 800; display: flex; align-items: center; justify-content: center; }}
-        .option-text {{ flex: 1 1 auto; font-size: 35px; font-weight: 700; line-height: 1.4; text-align: {text_align}; color: #f8fafc; }}
+        .top-bar-logo img {{ max-height: 70px; max-width: 190px; object-fit: contain; display: block; }}
+        .top-bar-spacer {{ width: 4px; height: 70px; }}
+        .subject-pill {{ flex: 1 1 auto; text-align: {subj_align}; font-size: 32px; font-weight: 800; color: #fde047; text-shadow: 0 3px 14px rgba(0, 0, 0, 0.95); }}
+        .question-card {{ flex: 0 1 auto; min-height: 0; width: 100%; background: rgba(15, 23, 42, 0.90); backdrop-filter: blur(10px); border: 3px solid rgba(250, 204, 21, 0.36); border-radius: 28px; padding: {m["q_pad"]}; box-shadow: 0 16px 38px rgba(0, 0, 0, 0.45); display: flex; flex-direction: column; gap: 12px; }}
+        .question-tag {{ display: inline-block; align-self: flex-start; background: rgba(250, 204, 21, 0.20); color: #fde047; border: 1.5px solid rgba(250, 204, 21, 0.55); border-radius: 999px; padding: 6px 20px; font-size: 24px; font-weight: 800; letter-spacing: 1px; }}
+        .question-text {{ font-size: {m["q_fs"]}px; font-weight: 800; line-height: {m["q_lh"]}; color: #ffffff; text-align: {text_align}; }}
+        .options-stack {{ flex: 0 1 auto; min-height: 0; width: 100%; display: flex; flex-direction: column; gap: {m["gap"]}; }}
+        .option-card {{ min-height: 0; width: 100%; background: rgba(15, 23, 42, 0.88); border: 2.5px solid rgba(226, 232, 240, 0.32); border-radius: 24px; padding: {m["opt_pad"]}; display: flex; align-items: center; gap: 22px; }}
+        .option-letter {{ flex: 0 0 {m["badge"]}px; height: {m["badge"]}px; border-radius: 16px; background: rgba(30, 41, 59, 0.95); border: 2px solid rgba(250, 204, 21, 0.55); color: #facc15; font-size: {m["badge_fs"]}px; font-weight: 800; display: flex; align-items: center; justify-content: center; }}
+        .option-text {{ flex: 1 1 auto; font-size: {m["opt_fs"]}px; font-weight: 700; line-height: {m["opt_lh"]}; text-align: {text_align}; color: #f8fafc; }}
         .option-correct {{ background: rgba(34, 197, 94, 0.97); border: 4px solid #15803d; }}
         .option-correct .option-letter {{ background: #052e16; border-color: #052e16; color: #86efac; }}
         .option-correct .option-text {{ color: #052e16; font-weight: 800; }}
-        .timer-strip {{ margin-top: auto; width: 100%; background: rgba(15, 23, 42, 0.92); border: 3px solid #f59e0b; border-radius: 26px; padding: 22px 36px; display: flex; align-items: center; justify-content: space-between; }}
-        .timer-caption {{ font-size: 32px; font-weight: 800; letter-spacing: 2.5px; color: #fbbf24; }}
-        .timer-badge {{ width: 104px; height: 104px; border-radius: 50%; background: #f59e0b; color: #0f172a; font-size: 58px; font-weight: 800; display: flex; align-items: center; justify-content: center; }}
+        .timer-strip {{ flex: 0 0 auto; margin-top: auto; width: 100%; background: rgba(15, 23, 42, 0.92); border: 3px solid #f59e0b; border-radius: 26px; padding: {m["timer_pad"]}; display: flex; align-items: center; justify-content: space-between; }}
+        .timer-caption {{ font-size: 30px; font-weight: 800; letter-spacing: 2.5px; color: #fbbf24; }}
+        .timer-badge {{ width: {m["timer_badge"]}px; height: {m["timer_badge"]}px; border-radius: 50%; background: #f59e0b; color: #0f172a; font-size: {m["timer_fs"]}px; font-weight: 800; display: flex; align-items: center; justify-content: center; }}
     </style>
 </head>
 <body class="{body_cls}">
@@ -505,6 +642,7 @@ def generate_html_16x9(
     opt_d_esc = html.escape(str(opt_d))
     subject_esc = html.escape(str(subject))
     extra_html = build_extra_body_html(q_type, pairs, statements)
+    m = compute_layout_metrics("16:9", question, opt_a, opt_b, opt_c, opt_d, q_type, pairs, statements)
 
     def get_option_classes(opt_letter):
         return "option-card option-correct" if highlight_opt == opt_letter else "option-card"
@@ -528,24 +666,24 @@ def generate_html_16x9(
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@500;700;800&family=Noto+Sans+Arabic:wght@500;700;800&family=Noto+Sans+Bengali:wght@500;700;800&family=Noto+Sans+Devanagari:wght@500;700;800&family=Noto+Sans+Malayalam:wght@500;700;800&family=Noto+Sans+Kannada:wght@500;700;800&family=Noto+Sans:wght@500;700;800&display=swap" rel="stylesheet">
     <style>
         * {{ box-sizing: border-box; margin: 0; padding: 0; font-family: 'Noto Sans Tamil', 'Noto Sans Arabic', 'Noto Sans Bengali', 'Noto Sans Devanagari', 'Noto Sans Malayalam', 'Noto Sans Kannada', 'Noto Sans', sans-serif; }}
-        body {{ position: relative; width: 1920px; height: 1080px; background-color: #0b1120; color: #f8fafc; display: flex; flex-direction: column; padding: 42px 72px 48px 72px; gap: 22px; overflow: hidden; }}
+        body {{ position: relative; width: 1920px; height: 1080px; background-color: #0b1120; color: #f8fafc; display: flex; flex-direction: column; justify-content: space-between; padding: {m["body_pad"]}; gap: {m["gap"]}; overflow: hidden; }}
         {shared_bg_css()}
-        .top-header {{ display: flex; align-items: center; justify-content: space-between; gap: 28px; min-height: 84px; }}
+        .top-header {{ flex: 0 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 28px; min-height: 78px; }}
         .top-left {{ display: flex; align-items: center; gap: 24px; }}
         .top-bar-logo {{ background: rgba(15, 23, 42, 0.84); padding: 8px 14px; border-radius: 16px; border: 2px solid rgba(250, 204, 21, 0.55); display: flex; align-items: center; justify-content: center; }}
-        .top-bar-logo img {{ max-height: 66px; max-width: 170px; object-fit: contain; display: block; }}
-        .top-bar-spacer {{ width: 4px; height: 66px; }}
-        .subject-pill {{ font-size: 32px; font-weight: 800; color: #fde047; text-shadow: 0 3px 14px rgba(0, 0, 0, 0.95); }}
-        .timer-pill {{ display: flex; align-items: center; gap: 18px; background: rgba(15, 23, 42, 0.92); border: 3px solid #f59e0b; border-radius: 999px; padding: 10px 14px 10px 28px; }}
-        .timer-caption {{ font-size: 26px; font-weight: 800; letter-spacing: 2px; color: #fbbf24; }}
-        .timer-badge {{ width: 74px; height: 74px; border-radius: 50%; background: #f59e0b; color: #0f172a; font-size: 44px; font-weight: 800; display: flex; align-items: center; justify-content: center; }}
-        .question-card {{ width: 100%; background: rgba(15, 23, 42, 0.90); border: 3px solid rgba(250, 204, 21, 0.36); border-radius: 26px; padding: 28px 38px; display: flex; flex-direction: column; gap: 12px; }}
-        .question-tag {{ display: inline-block; align-self: flex-start; background: rgba(250, 204, 21, 0.20); color: #fde047; border: 1.5px solid rgba(250, 204, 21, 0.55); border-radius: 999px; padding: 6px 20px; font-size: 22px; font-weight: 800; }}
-        .question-text {{ font-size: 40px; font-weight: 800; line-height: 1.38; color: #ffffff; text-align: {text_align}; }}
-        .options-grid {{ width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }}
-        .option-card {{ background: rgba(15, 23, 42, 0.88); border: 2.5px solid rgba(226, 232, 240, 0.32); border-radius: 22px; padding: 22px 28px; display: flex; align-items: center; gap: 22px; min-height: 118px; }}
-        .option-letter {{ flex: 0 0 60px; height: 60px; border-radius: 16px; background: rgba(30, 41, 59, 0.95); border: 2px solid rgba(250, 204, 21, 0.55); color: #facc15; font-size: 32px; font-weight: 800; display: flex; align-items: center; justify-content: center; }}
-        .option-text {{ flex: 1 1 auto; font-size: 33px; font-weight: 700; line-height: 1.35; text-align: {text_align}; color: #f8fafc; }}
+        .top-bar-logo img {{ max-height: 62px; max-width: 170px; object-fit: contain; display: block; }}
+        .top-bar-spacer {{ width: 4px; height: 62px; }}
+        .subject-pill {{ font-size: 30px; font-weight: 800; color: #fde047; text-shadow: 0 3px 14px rgba(0, 0, 0, 0.95); }}
+        .timer-pill {{ flex: 0 0 auto; display: flex; align-items: center; gap: 18px; background: rgba(15, 23, 42, 0.92); border: 3px solid #f59e0b; border-radius: 999px; padding: {m["timer_pad"]}; }}
+        .timer-caption {{ font-size: 24px; font-weight: 800; letter-spacing: 2px; color: #fbbf24; }}
+        .timer-badge {{ width: {m["timer_badge"]}px; height: {m["timer_badge"]}px; border-radius: 50%; background: #f59e0b; color: #0f172a; font-size: {m["timer_fs"]}px; font-weight: 800; display: flex; align-items: center; justify-content: center; }}
+        .question-card {{ flex: 0 1 auto; min-height: 0; width: 100%; background: rgba(15, 23, 42, 0.90); border: 3px solid rgba(250, 204, 21, 0.36); border-radius: 26px; padding: {m["q_pad"]}; display: flex; flex-direction: column; gap: 10px; }}
+        .question-tag {{ display: inline-block; align-self: flex-start; background: rgba(250, 204, 21, 0.20); color: #fde047; border: 1.5px solid rgba(250, 204, 21, 0.55); border-radius: 999px; padding: 5px 18px; font-size: 21px; font-weight: 800; }}
+        .question-text {{ font-size: {m["q_fs"]}px; font-weight: 800; line-height: {m["q_lh"]}; color: #ffffff; text-align: {text_align}; }}
+        .options-grid {{ flex: 0 1 auto; min-height: 0; width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: {m["gap"]}; }}
+        .option-card {{ min-height: {m["opt_min_h"]}px; background: rgba(15, 23, 42, 0.88); border: 2.5px solid rgba(226, 232, 240, 0.32); border-radius: 22px; padding: {m["opt_pad"]}; display: flex; align-items: center; gap: 20px; }}
+        .option-letter {{ flex: 0 0 {m["badge"]}px; height: {m["badge"]}px; border-radius: 16px; background: rgba(30, 41, 59, 0.95); border: 2px solid rgba(250, 204, 21, 0.55); color: #facc15; font-size: {m["badge_fs"]}px; font-weight: 800; display: flex; align-items: center; justify-content: center; }}
+        .option-text {{ flex: 1 1 auto; font-size: {m["opt_fs"]}px; font-weight: 700; line-height: {m["opt_lh"]}; text-align: {text_align}; color: #f8fafc; }}
         .option-correct {{ background: rgba(34, 197, 94, 0.97); border: 4px solid #15803d; }}
         .option-correct .option-letter {{ background: #052e16; border-color: #052e16; color: #86efac; }}
         .option-correct .option-text {{ color: #052e16; font-weight: 800; }}
@@ -689,6 +827,51 @@ async def render_frame(page, html_str, img_path):
         await asyncio.wait_for(page.evaluate("async () => { await document.fonts.ready; }"), timeout=5.0)
     except asyncio.TimeoutError:
         pass
+
+    await page.evaluate("""() => {
+        const body = document.body;
+        const qText = document.querySelector('.question-text');
+        const qCard = document.querySelector('.question-card');
+        const optCards = [...document.querySelectorAll('.option-card')];
+        const optTexts = [...document.querySelectorAll('.option-text')];
+        const stacks = [...document.querySelectorAll('.options-stack, .options-grid')];
+        const matchCells = [...document.querySelectorAll('.match-table td')];
+
+        let guard = 0;
+        while (body.scrollHeight > body.clientHeight + 2 && guard < 22) {
+            guard += 1;
+            if (qText) {
+                const cur = parseFloat(getComputedStyle(qText).fontSize);
+                if (cur > 24) qText.style.fontSize = (cur - 2) + 'px';
+            }
+            for (const el of optTexts) {
+                const cur = parseFloat(getComputedStyle(el).fontSize);
+                if (cur > 22) el.style.fontSize = (cur - 1.5) + 'px';
+            }
+            for (const el of matchCells) {
+                const cur = parseFloat(getComputedStyle(el).fontSize);
+                if (cur > 18) el.style.fontSize = (cur - 1.5) + 'px';
+            }
+            for (const el of optCards) {
+                const curPad = parseFloat(getComputedStyle(el).paddingTop);
+                if (curPad > 10) {
+                    el.style.paddingTop = (curPad - 2) + 'px';
+                    el.style.paddingBottom = (curPad - 2) + 'px';
+                }
+            }
+            for (const el of stacks) {
+                const curGap = parseFloat(getComputedStyle(el).gap);
+                if (curGap > 8) el.style.gap = (curGap - 2) + 'px';
+            }
+            if (qCard) {
+                const curPad = parseFloat(getComputedStyle(qCard).paddingTop);
+                if (curPad > 14) {
+                    qCard.style.paddingTop = (curPad - 3) + 'px';
+                    qCard.style.paddingBottom = (curPad - 3) + 'px';
+                }
+            }
+        }
+    }""")
     await page.screenshot(path=img_path)
 
 

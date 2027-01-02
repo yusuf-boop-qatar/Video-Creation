@@ -149,7 +149,7 @@ def normalize_quiz_item(raw: dict, index: int, lang_code: str) -> dict:
     if correct not in {"A", "B", "C", "D"}:
         correct = "A"
 
-    subject = str(raw.get("subject") or raw.get("Subject") or "TNPSC PYQ தமிழ் மொழி மற்றும் இலக்கியம்-2020").strip()
+    subject = str(raw.get("subject") or raw.get("Subject") or "இந்தியாவில் ஐரோப்பியர்களின் வருகை").strip()
     pairs = raw.get("pairs") if isinstance(raw.get("pairs"), list) else []
     statements = raw.get("statements") if isinstance(raw.get("statements"), list) else []
 

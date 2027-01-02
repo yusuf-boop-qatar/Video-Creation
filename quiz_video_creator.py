@@ -231,6 +231,19 @@ def get_tamil_voice_for_index(index):
         return "ta-IN-ValluvarNeural"
     return TAMIL_EDGE_VOICES[index % len(TAMIL_EDGE_VOICES)]
 
+def clean_tamil_for_tts(text: str) -> str:
+    t = str(text or "")
+    # Fix hyphenated Tamil number suffixes so TTS reads naturally (e.g., பதினொன்றால்)
+    t = re.sub(r"\b11-ஆல்\b|\b11-ஆல\b", "பதினொன்றால்", t)
+    t = re.sub(r"\b7-ஆல்\b|\b7-ஆல\b", "ஏழால்", t)
+    t = re.sub(r"(\d+)-ஆல்", r"\1 ஆல்", t)
+    t = re.sub(r"(\d+)-ஆல", r"\1 ஆல", t)
+    t = re.sub(r"(\d+)-ஐ", r"\1 ஐ", t)
+    t = re.sub(r"(\d+)-ல", r"\1 ல", t)
+    t = t.replace("÷", " வகுத்தல் ")
+    t = t.replace("-", " ")
+    return re.sub(r"\s+", " ", t).strip()
+
 
 def has_arabic_text(*texts):
     joined = " ".join(str(t or "") for t in texts)
